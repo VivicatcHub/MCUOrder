@@ -9896,8 +9896,7 @@
       { "characterId": "he_who_remains", "actorId": "jonathan_majors" },
       { "characterId": "hunter_d_90", "actorId": "neil_ellice" },
       { "characterId": "minuteman", "actorId": "ilan_muallem" },
-      { "characterId": "minuteman", "actorId": "daniel_chung" },
-      { "characterId": "lady_sif", "actorId": "jaimie_alexander" }
+      { "characterId": "minuteman", "actorId": "daniel_chung" }
     ],
     "poster": "/posters/loki_season_1.jpg",
     "imdbId": "tt9140554"
@@ -12075,8 +12074,7 @@
       { "characterId": "errol_louis", "actorId": "errol_louis" },
       { "characterId": "ottertrail_drummer", "actorId": "al_santos" },
       { "characterId": "chafa", "actorId": "julia_jones" },
-      { "characterId": "matt_murdock", "actorId": "charlie_cox" },
-      { "characterId": "pat_kiernan", "actorId": "pat_kiernan" }
+      { "characterId": "matt_murdock", "actorId": "charlie_cox" }
     ],
     "poster": "/posters/echo.jpg",
     "imdbId": "tt13966962"
