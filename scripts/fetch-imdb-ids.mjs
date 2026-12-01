@@ -163,7 +163,7 @@ for (const [index, title] of pending.entries()) {
 
 function patch(raw, ids, already) {
   const eol = raw.includes("\r\n") ? "\r\n" : "\n";
-  const lines = raw.split(oel);
+  const lines = raw.split(eol);
   const out = [];
   let current = null;
 
@@ -192,7 +192,7 @@ function patch(raw, ids, already) {
 
     out.push(line);
   }
-  return out.join(oel);
+  return out.join(eol);
 }
 
 if (!dryRun && found.size > 0) {

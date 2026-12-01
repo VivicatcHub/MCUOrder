@@ -1,9 +1,9 @@
-import { mkdir, readFile, writeFile, access } from "node:fs/promises";
+import { readFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "./lib/tmdb.mjs";
 
-const { flags, options } = parseArgs(process.argv.slice(2), ["id"]);
+const { options } = parseArgs(process.argv.slice(2), ["id"]);
 
 const id = options.has("id") ? options.get("id") : null;
 
@@ -25,7 +25,7 @@ function doubleTitles() {
   for (const title of titles) {
     let casts = title.cast;
     temp = [];
-    if (casts == []) continue;
+    if (!casts.length) continue;
     for (const cast of casts) {
       if (cast.characterId == null || (title.id != id && id != null)) continue;
       if (temp.includes(cast.characterId)) {
