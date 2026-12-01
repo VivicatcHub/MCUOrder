@@ -23,7 +23,11 @@ dist-ssr
 *.sln
 *.sw?
 
-.env
+.env*
+!.env.example
 
 *.md
 !README.md
+!LICENSE.md
+!CONTRIBUTING.md
+AVIS.md
