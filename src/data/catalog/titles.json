@@ -348,7 +348,6 @@
         "characterId": "student_at_xavier_school",
         "actorId": "quentin_wright"
       },
-      { "characterId": "xavier", "actorId": "patrick_stewart" },
       { "characterId": "young_magneto", "actorId": "brett_morris" },
       { "characterId": "hot_dog_vendor", "actorId": "stan_lee" }
     ],
@@ -549,8 +548,6 @@
       { "characterId": "popcorn_thrower", "actorId": "sam_raimi" },
       { "characterId": "man_with_bike", "actorId": "craig_radio_man_castaldo" },
       { "characterId": "enrique", "actorId": "lou_torres" },
-      { "characterId": "joseph_robbie_robertson_2", "actorId": "bill_nunn" },
-      { "characterId": "teacher", "actorId": "shan_omar_huey" },
       { "characterId": "man_in_fair", "actorId": "stan_lee" }
     ],
     "poster": "/posters/spider_man.jpg",
@@ -1019,7 +1016,6 @@
       { "characterId": "mrs_jameson", "actorId": "christine_estabrook" },
       { "characterId": "mrs_watson", "actorId": "taylor_gilbert" },
       { "characterId": "passenger", "actorId": "sho_brown" },
-      { "characterId": "joseph_robbie_robertson_2", "actorId": "bill_nunn" },
       { "characterId": "man_dodging_debris", "actorId": "stan_lee" }
     ],
     "poster": "/posters/spider_man_2.jpg",
@@ -1343,10 +1339,7 @@
       { "characterId": "arclight", "actorId": "omahyra_mota" },
       { "characterId": "glob_herman", "actorId": "clayton_watmough" },
       { "characterId": "kid_omega", "actorId": "ken_leung" },
-      {
-        "characterId": "prison_truck_guard",
-        "actorId": "julian_christopher"
-      },
+      { "characterId": "prison_truck_guard", "actorId": "julian_christopher" },
       { "characterId": "prison_truck_guard", "actorId": "brad_kelly" },
       { "characterId": "prison_truck_little_girl", "actorId": "makenzie_vega" },
       { "characterId": "newscaster", "actorId": "mi_jung_lee" },
@@ -1364,7 +1357,6 @@
       { "characterId": "alcatraz_lieutenant", "actorId": "emy_aneke" },
       { "characterId": "omega_mutie", "actorId": "david_smith" },
       { "characterId": "dr_moira_mactaggert", "actorId": "olivia_williams" },
-      { "characterId": "erik_lehnsherr", "actorId": "ian_mckellen" },
       { "characterId": "waterhose_man", "actorId": "stan_lee" }
     ],
     "poster": "/posters/x_men_the_last_stand.jpg",
@@ -1578,7 +1570,6 @@
         "characterId": "cop_at_the_rescue_if_mary_jane_watson",
         "actorId": "claude_jay"
       },
-      { "characterId": "joseph_robbie_robertson_2", "actorId": "bill_nunn" },
       { "characterId": "man_in_times_square", "actorId": "stan_lee" }
     ],
     "poster": "/posters/spider_man_3.jpg",
@@ -2323,8 +2314,6 @@
       { "characterId": "russian_soldier", "actorId": "johnny_otto" },
       { "characterId": "mafia_boss", "actorId": "john_snowden" },
       { "characterId": "porter", "actorId": "leonardo_castro_sitiriche" },
-      { "characterId": "erik_lehnsherr", "actorId": "michael_fassbender" },
-      { "characterId": "william_stryker", "actorId": "don_creech" },
       { "characterId": "mystique_older", "actorId": "rebecca_romijn" },
       { "characterId": "mr_lensherr", "actorId": "georg_nikoloff" }
     ],
@@ -3000,9 +2989,7 @@
       },
       { "characterId": "erik_lensherr", "actorId": "ian_mckellen" },
       { "characterId": "sharon_s_bodyguard", "actorId": "benjamin_wang" },
-      { "characterId": "allied_p_o_w", "actorId": "jeremy_costello" },
-      { "characterId": "shingen_harada", "actorId": "hiroyuki_sanada" },
-      { "characterId": "erik_lehnsherr", "actorId": "ian_mckellen" }
+      { "characterId": "allied_p_o_w", "actorId": "jeremy_costello" }
     ],
     "poster": "/posters/the_wolverine.jpg",
     "imdbId": "tt1430132"
@@ -3590,10 +3577,7 @@
       { "characterId": "airport_backpacker", "actorId": "sean_curley" },
       { "characterId": "flight_attendant", "actorId": "susanna_fournier" },
       { "characterId": "reporter", "actorId": "andrew_peplowski" },
-      {
-        "characterId": "reporter",
-        "actorId": "john_sanford_moore"
-      },
+      { "characterId": "reporter", "actorId": "john_sanford_moore" },
       {
         "characterId": "white_house_ticket_man",
         "actorId": "moe_jeudy_lamour"
@@ -3613,10 +3597,7 @@
         "characterId": "man_with_small_film_camera",
         "actorId": "bryan_singer"
       },
-      { "characterId": "dr_henry_hank_mccoy", "actorId": "kelsey_grammer" },
-      { "characterId": "erik_lehnsherr", "actorId": "michael_fassbender" },
-      { "characterId": "bobby", "actorId": "shawn_ashmore" },
-      { "characterId": "peter", "actorId": "evan_peters" }
+      { "characterId": "dr_henry_hank_mccoy", "actorId": "kelsey_grammer" }
     ],
     "poster": "/posters/x_men_days_of_future_past.jpg",
     "imdbId": "tt1877832"
@@ -3804,8 +3785,6 @@
       { "characterId": "cashier", "actorId": "brittnee_garza" },
       { "characterId": "dr_list", "actorId": "henry_goodman" },
       { "characterId": "agent_cal", "actorId": "kyle_maclachlan" },
-      { "characterId": "the_doctor", "actorId": "kyle_maclachlan" },
-      { "characterId": "skye_s_father", "actorId": "kyle_maclachlan" },
       { "characterId": "trip_s_mom", "actorId": "donzaleigh_abernathy" },
       { "characterId": "lieutenant_decker", "actorId": "parisa_fakhri" },
       { "characterId": "senator_s_aide", "actorId": "parisa_fakhri" },
@@ -3982,7 +3961,6 @@
       { "characterId": "elderly_woman", "actorId": "sandra_lee_gimpel" },
       { "characterId": "prendergast", "actorId": "glenn_taranto" },
       { "characterId": "radio_announcer", "actorId": "ralph_garman" },
-      { "characterId": "announcer", "actorId": "ralph_garman" },
       { "characterId": "walt_cooper", "actorId": "john_prosky" },
       { "characterId": "officer_pike", "actorId": "dajuan_johnson" },
       { "characterId": "agent_fisher", "actorId": "kevin_ashworth" },
@@ -4395,8 +4373,6 @@
         "characterId": "young_daughter",
         "actorId": "darcie_isabella_cottrell"
       },
-      { "characterId": "emt", "actorId": "michael_a_cook" },
-      { "characterId": "dale_loki", "actorId": "gregg_turkington" },
       { "characterId": "bartender", "actorId": "stan_lee" }
     ],
     "poster": "/posters/ant_man.jpg",
@@ -4451,7 +4427,6 @@
       },
       { "characterId": "polly_hinton", "actorId": "lola_glaudini" },
       { "characterId": "tina_adams", "actorId": "katie_hilliard" },
-      { "characterId": "tina", "actorId": "katie_hilliard" },
       { "characterId": "kevin", "actorId": "rob_silverman" },
       { "characterId": "will_daniels", "actorId": "dillon_casey" },
       { "characterId": "rosalind_price", "actorId": "constance_zimmer" },
@@ -5169,10 +5144,7 @@
       { "characterId": "choir", "actorId": "jacob_sung" },
       { "characterId": "choir", "actorId": "caden_wilkinson" },
       { "characterId": "newscaster", "actorId": "jin_shijia" },
-      {
-        "characterId": "newscaster",
-        "actorId": "jessica_walther_gabory"
-      },
+      { "characterId": "newscaster", "actorId": "jessica_walther_gabory" },
       { "characterId": "newscaster", "actorId": "beniamino_brogi" },
       { "characterId": "reporter", "actorId": "silvina_buchbauer" },
       { "characterId": "busboy", "actorId": "henry_amadi" },
@@ -5204,7 +5176,6 @@
       },
       { "characterId": "funeral_mourner", "actorId": "kevin_christenson" },
       { "characterId": "waiter", "actorId": "ugochukwu_ani" },
-      { "characterId": "security_chief", "actorId": "florence_kasumba" },
       { "characterId": "fedex_driver", "actorId": "stan_lee" }
     ],
     "poster": "/posters/captain_america_civil_war.jpg",
@@ -5348,8 +5319,7 @@
       { "characterId": "mystery_man", "actorId": "james_malloch" },
       { "characterId": "logan", "actorId": "hugh_jackman" },
       { "characterId": "salesperson", "actorId": "vladimir_alexis" },
-      { "characterId": "pentagon_tech", "actorId": "jason_deline" },
-      { "characterId": "erik_lehnsherr", "actorId": "michael_fassbender" }
+      { "characterId": "pentagon_tech", "actorId": "jason_deline" }
     ],
     "poster": "/posters/x_men_apocalypse.jpg",
     "imdbId": "tt3385516"
@@ -5430,7 +5400,6 @@
       { "characterId": "piper", "actorId": "briana_venskus" },
       { "characterId": "hugo", "actorId": "ward_roberts" },
       { "characterId": "gabriel_reyes", "actorId": "lorenzo_james_henrie" },
-      { "characterId": "gabe_reyes", "actorId": "lorenzo_james_henrie" },
       { "characterId": "airman_richardson", "actorId": "j_michael_evans" },
       { "characterId": "motel_clerk", "actorId": "tom_virtue" },
       { "characterId": "aida", "actorId": "mallory_jansen" },
@@ -5625,7 +5594,6 @@
       { "characterId": "amos", "actorId": "r_marcos_taylor" },
       { "characterId": "manny", "actorId": "robert_m_jimenez" },
       { "characterId": "teenage_carl_lucas", "actorId": "clifton_cutrary" },
-      { "characterId": "teenage_carl", "actorId": "clifton_cutrary" },
       { "characterId": "reporter", "actorId": "qurrat_ann_kadwani" },
       { "characterId": "darnell", "actorId": "j_alphonse_nicholson" },
       { "characterId": "cop", "actorId": "tyler_evans" },
@@ -5976,9 +5944,7 @@
       { "characterId": "casino_patron", "actorId": "julia_holt" },
       { "characterId": "special_forces_solider", "actorId": "paul_adkins" },
       { "characterId": "fbi_agent", "actorId": "michael_love_toliver" },
-      { "characterId": "pastor", "actorId": "john_raymond" },
-      { "characterId": "charles", "actorId": "patrick_stewart" },
-      { "characterId": "bobby", "actorId": "bryant_tardy" }
+      { "characterId": "pastor", "actorId": "john_raymond" }
     ],
     "poster": "/posters/logan.jpg",
     "imdbId": "tt3315342"
@@ -6302,11 +6268,7 @@
         "characterId": "flash_s_prom_date",
         "actorId": "cassidy_alexandra_kahler"
       },
-      { "characterId": "inmate", "actorId": "josh_turner" },
-      { "characterId": "michelle", "actorId": "zendaya" },
-      { "characterId": "flash", "actorId": "tony_revolori" },
-      { "characterId": "tour_guide", "actorId": "martha_kelly" },
-      { "characterId": "betty", "actorId": "angourie_rice" }
+      { "characterId": "inmate", "actorId": "josh_turner" }
     ],
     "poster": "/posters/spider_man_homecoming.jpg",
     "imdbId": "tt2250912"
@@ -6546,8 +6508,7 @@
       { "characterId": "asgardian_woman", "actorId": "katie_anderson" },
       { "characterId": "gladiator", "actorId": "sam_hargrave" },
       { "characterId": "asgardian", "actorId": "garreth_hadfield" },
-      { "characterId": "asgardian_child", "actorId": "braden_lewis" },
-      { "characterId": "warden", "actorId": "jasper_bagg" }
+      { "characterId": "asgardian_child", "actorId": "braden_lewis" }
     ],
     "synopsis": "Thor is imprisoned on the other side of the universe and finds himself in a race against time to get back to Asgard to stop Ragnarok, the destruction of his home_world and the end of Asgardian civilization, at the hands of a powerful new threat, the ruthless Hela.",
     "poster": "/posters/thor_ragnarok.jpg",
@@ -6961,8 +6922,6 @@
       { "characterId": "jabari_woman", "actorId": "zenzi_williams" },
       { "characterId": "jabari_warrior", "actorId": "t_love" },
       { "characterId": "bucky_barnes", "actorId": "sebastian_stan" },
-      { "characterId": "erik_killmonger_2", "actorId": "michael_b_jordan" },
-      { "characterId": "nakia_marvel", "actorId": "lupita_nyong_o" },
       { "characterId": "thirsty_gambler", "actorId": "stan_lee" }
     ],
     "poster": "/posters/black_panther.jpg",
@@ -7346,7 +7305,6 @@
     "episodes": 10,
     "cast": [
       { "characterId": "tyrone_johnson", "actorId": "aubrey_joseph" },
-      { "characterId": "red_dagger", "actorId": "olivia_holt" },
       { "characterId": "adina_johnson", "actorId": "gloria_reuben" },
       { "characterId": "melissa_bowen", "actorId": "andrea_roth" },
       { "characterId": "michael_johnson", "actorId": "miles_mussenden" },
@@ -7570,7 +7528,6 @@
       { "characterId": "styler", "actorId": "jamal_warren" },
       { "characterId": "goon_one", "actorId": "jamar_greene" },
       { "characterId": "connie_lin", "actorId": "jade_wu" },
-      { "characterId": "goon", "actorId": "jamar_greene" },
       { "characterId": "torre", "actorId": "camrus_johnson" },
       { "characterId": "young_botanist", "actorId": "justin_ruff" },
       { "characterId": "man", "actorId": "barron_bass" },
@@ -7711,19 +7668,10 @@
       { "characterId": "burch_s_goon", "actorId": "simon_potter" },
       { "characterId": "burch_s_suv_driver", "actorId": "jon_wurster" },
       { "characterId": "burch_s_suv_driver", "actorId": "tom_scharpling" },
-      {
-        "characterId": "newscaster",
-        "actorId": "virginia_hamilton"
-      },
-      {
-        "characterId": "newscaster",
-        "actorId": "jessica_castro"
-      },
+      { "characterId": "newscaster", "actorId": "virginia_hamilton" },
+      { "characterId": "newscaster", "actorId": "jessica_castro" },
       { "characterId": "newscaster", "actorId": "reggie_aqui" },
-      {
-        "characterId": "newscaster",
-        "actorId": "natasha_zouves"
-      },
+      { "characterId": "newscaster", "actorId": "natasha_zouves" },
       { "characterId": "newscaster", "actorId": "mike_nicco" },
       { "characterId": "newscaster", "actorId": "alexis_smith" },
       { "characterId": "tourist", "actorId": "mika_kubo" },
@@ -7761,8 +7709,6 @@
       { "characterId": "uc_berkeley_student", "actorId": "tanya_wheelock" },
       { "characterId": "pier_39_pedestrian", "actorId": "corey_seaver" },
       { "characterId": "tourist", "actorId": "travis_neal" },
-      { "characterId": "ava", "actorId": "hannah_john_kamen" },
-      { "characterId": "cassie", "actorId": "abby_ryder_fortson" },
       { "characterId": "ava", "actorId": "raelynn_bratten" },
       { "characterId": "shrinking_car_owner", "actorId": "stan_lee" }
     ],
@@ -7814,7 +7760,6 @@
       { "characterId": "clerk", "actorId": "michael_tow" },
       { "characterId": "mr_ho", "actorId": "marcus_ho" },
       { "characterId": "golden_tiger_soldier", "actorId": "james_tam" },
-      { "characterId": "golden_tiger", "actorId": "james_tam" },
       { "characterId": "stan", "actorId": "paul_salvatoriello" },
       { "characterId": "hai_qing_yang", "actorId": "henry_yuk" },
       { "characterId": "hatchet_soldier", "actorId": "kelvin_li" },
@@ -7903,10 +7848,7 @@
       { "characterId": "drake_interview_guard", "actorId": "deen_brooksher" },
       { "characterId": "drake_interview_guard", "actorId": "david_jones" },
       { "characterId": "village_eel_shop_owner", "actorId": "roger_yuan" },
-      {
-        "characterId": "malaysia_village_tough",
-        "actorId": "woon_young_park"
-      },
+      { "characterId": "malaysia_village_tough", "actorId": "woon_young_park" },
       {
         "characterId": "malaysia_village_tough",
         "actorId": "patrick_chundah_chu"
@@ -7950,7 +7892,6 @@
       { "characterId": "jack", "actorId": "ron_cephas_jones" },
       { "characterId": "joey_8_year_old_boy", "actorId": "christian_convery" },
       { "characterId": "trolly_teen", "actorId": "boston_rush_freeman" },
-      { "characterId": "prison_guard", "actorId": "wade_williams" },
       { "characterId": "jacob", "actorId": "martin_bats_bradford" },
       { "characterId": "dapper_dog_walker", "actorId": "stan_lee" }
     ],
@@ -8032,7 +7973,6 @@
       { "characterId": "thug", "actorId": "bryan_reynoso" },
       { "characterId": "lanky_thug", "actorId": "jonathan_iglesias" },
       { "characterId": "cabbie", "actorId": "jake_eavey" },
-      { "characterId": "aunt_jeanie", "actorId": "anne_carney" },
       { "characterId": "aunt_jeanie_nelson", "actorId": "anne_carney" },
       { "characterId": "dr_eileen_mercer", "actorId": "heidi_armbruster" },
       { "characterId": "dex", "actorId": "cameron_mann" },
@@ -8060,7 +8000,6 @@
         "characterId": "uncle_timmy_nelson",
         "actorId": "john_francis_mcnamara"
       },
-      { "characterId": "uncle_timmy", "actorId": "john_francis_mcnamara" },
       { "characterId": "mr_gerlach", "actorId": "bill_buell" },
       { "characterId": "mikey", "actorId": "brett_eidman" },
       { "characterId": "nypd_bridge_cop", "actorId": "angel_rosa" },
@@ -8092,7 +8031,6 @@
       { "characterId": "benjamin_donovan", "actorId": "danny_johnson" },
       { "characterId": "agent_wellers", "actorId": "matthew_mccurdy" },
       { "characterId": "agent_winn", "actorId": "andrew_sensenig" },
-      { "characterId": "opr_agent_winn", "actorId": "andrew_sensenig" },
       { "characterId": "reporter", "actorId": "marlie_hall" },
       { "characterId": "officer_minelli", "actorId": "carleton_king" },
       { "characterId": "nypd_captain_strieber", "actorId": "ron_simons" },
@@ -8499,7 +8437,6 @@
         "actorId": "gralen_bryant_banks"
       },
       { "characterId": "officer_fuchs", "actorId": "lane_miller" },
-      { "characterId": "office_fuchs", "actorId": "lane_miller" },
       { "characterId": "brett_latour", "actorId": "jon_eyez" },
       { "characterId": "edwin_dunlap", "actorId": "jon_eyez" },
       { "characterId": "lia", "actorId": "dilshad_vadsaria" },
@@ -9227,11 +9164,7 @@
       { "characterId": "yearbook_student", "actorId": "sean_coleman" },
       { "characterId": "obadiah_stane", "actorId": "jeff_bridges" },
       { "characterId": "venice_fish_seller", "actorId": "pierre_bergman" },
-      { "characterId": "traveler", "actorId": "annie_pisapia" },
-      { "characterId": "passerby", "actorId": "victoria_coburn" },
-      { "characterId": "passerby", "actorId": "kristianne_kaith_domingo" },
-      { "characterId": "passerby", "actorId": "bradley_wj_miller" },
-      { "characterId": "passerby", "actorId": "mike_ray" }
+      { "characterId": "traveler", "actorId": "annie_pisapia" }
     ],
     "poster": "/posters/spider_man_far_from_home.jpg",
     "imdbId": "tt6320628"
@@ -9546,7 +9479,6 @@
       { "characterId": "tanya", "actorId": "leah_hennessey" },
       { "characterId": "keith_spivey", "actorId": "daniel_cudmore" },
       { "characterId": "mechanic", "actorId": "arkie_kandola" },
-      { "characterId": "finn", "actorId": "david_meunier" },
       { "characterId": "finn_miller", "actorId": "david_meunier" },
       { "characterId": "guard", "actorId": "leo_chiang" },
       { "characterId": "jolene_spivey", "actorId": "samantha_sloyan" },
@@ -9686,7 +9618,6 @@
       { "characterId": "sword_agent", "actorId": "zac_henry" },
       { "characterId": "tommy_maximoff", "actorId": "jett_klyne" },
       { "characterId": "billy_maximoff", "actorId": "julian_hilliard" },
-      { "characterId": "emt", "actorId": "chase_yi" },
       { "characterId": "agent_rodriguez", "actorId": "selena_anduze" }
     ],
     "synopsis": "Wanda Maximoff and Vision—two super-powered beings living idealized suburban lives—begin to suspect that everything is not as it seems.",
@@ -9802,8 +9733,7 @@
       { "characterId": "the_bartender", "actorId": "forrest_conoly" },
       { "characterId": "young_womans", "actorId": "antonie_formanova" },
       { "characterId": "woman", "actorId": "jennifer_christa_palmer" },
-      { "characterId": "the_warden", "actorId": "michael_maccauley" },
-      { "characterId": "teacher", "actorId": "adam_vacula" }
+      { "characterId": "the_warden", "actorId": "michael_maccauley" }
     ],
     "synopsis": "Following the events of “Avengers: Endgame”, the Falcon, Sam Wilson and the Winter Soldier, Bucky Barnes team up in a global adventure that tests their abilities, and their patience.",
     "poster": "/posters/the_falcon_and_the_winter_soldier.jpg",
@@ -10669,11 +10599,7 @@
       { "characterId": "construction_worker", "actorId": "jay_gomez_adams" },
       { "characterId": "kite_flyer", "actorId": "robert_ryan" },
       { "characterId": "ny_businessman", "actorId": "philip_gascoyne" },
-      {
-        "characterId": "nobel_prize_tuxedo_guest",
-        "actorId": "pierre_bergman"
-      },
-      { "characterId": "bobby", "actorId": "archie_renaux" }
+      { "characterId": "nobel_prize_tuxedo_guest", "actorId": "pierre_bergman" }
     ],
     "poster": "/posters/morbius.jpg",
     "imdbId": "tt5108870"
@@ -10748,10 +10674,7 @@
       { "characterId": "rag_tag_student", "actorId": "victoria_sterling" },
       { "characterId": "office_worker", "actorId": "jordan_alexandra" },
       { "characterId": "scared_woman", "actorId": "bobbie_little" },
-      {
-        "characterId": "scared_woman",
-        "actorId": "gabriella_cooper_parsons"
-      },
+      { "characterId": "scared_woman", "actorId": "gabriella_cooper_parsons" },
       { "characterId": "sanctuary_guard", "actorId": "andre_layne" },
       { "characterId": "charlie_s_best_man", "actorId": "michael_waldron" },
       { "characterId": "kamar_taj_defender", "actorId": "stephen_samson" },
@@ -10759,8 +10682,7 @@
       { "characterId": "kamar_taj_warrior", "actorId": "alan_leong" },
       { "characterId": "kamar_taj_warrior", "actorId": "ella_bardot" },
       { "characterId": "man_on_street", "actorId": "ivan_moy" },
-      { "characterId": "kamar_taj_warrior", "actorId": "sanj_surati" },
-      { "characterId": "dr_nic_west", "actorId": "michael_stuhlbarg" }
+      { "characterId": "kamar_taj_warrior", "actorId": "sanj_surati" }
     ],
     "poster": "/posters/doctor_strange_in_the_multiverse_of_madness.jpg",
     "imdbId": "tt9419884"
@@ -11027,8 +10949,7 @@
       { "characterId": "asgardian_kid", "actorId": "xander_mouradian" },
       { "characterId": "asgardian_kid", "actorId": "jacob_yee" },
       { "characterId": "asgardian", "actorId": "zhang_chongwei" },
-      { "characterId": "asgardian_parent", "actorId": "nana_miya" },
-      { "characterId": "darcy", "actorId": "kat_dennings" }
+      { "characterId": "asgardian_parent", "actorId": "nana_miya" }
     ],
     "poster": "/posters/thor_love_and_thunder.jpg",
     "imdbId": "tt10648342"
@@ -11121,18 +11042,9 @@
       { "characterId": "prison_counsellor", "actorId": "jennifer_van_horn" },
       { "characterId": "lauren_jesper", "actorId": "ruth_kaufman" },
       { "characterId": "newscaster", "actorId": "bob_decastro" },
-      {
-        "characterId": "newscaster",
-        "actorId": "jessica_rodriguez"
-      },
-      {
-        "characterId": "newscaster",
-        "actorId": "raul_gonzalez"
-      },
-      {
-        "characterId": "newscaster",
-        "actorId": "karla_martinez"
-      },
+      { "characterId": "newscaster", "actorId": "jessica_rodriguez" },
+      { "characterId": "newscaster", "actorId": "raul_gonzalez" },
+      { "characterId": "newscaster", "actorId": "karla_martinez" },
       { "characterId": "madisynn", "actorId": "patty_guggenheim" },
       { "characterId": "donny_blaze", "actorId": "rhys_coiro" },
       { "characterId": "married_guy", "actorId": "britt_george" },
@@ -11162,7 +11074,6 @@
       { "characterId": "ex_wife", "actorId": "heidi_rew" },
       { "characterId": "ex_wife", "actorId": "lucia_scarano" },
       { "characterId": "eugene_patilio", "actorId": "brandon_stanley" },
-      { "characterId": "leapfrog", "actorId": "brandon_stanley" },
       { "characterId": "ex_wife", "actorId": "bree_shannon" },
       { "characterId": "ex_wife", "actorId": "schwanda_winston" },
       { "characterId": "ex_husband", "actorId": "gregory_nassif_st_john" },
@@ -11362,8 +11273,7 @@
         "characterId": "haitian_taxi_passenger",
         "actorId": "jonathan_gonzalez_collins"
       },
-      { "characterId": "toussaint", "actorId": "divine_love_konadu_sun" },
-      { "characterId": "nakia_marvel", "actorId": "lupita_nyong_o" }
+      { "characterId": "toussaint", "actorId": "divine_love_konadu_sun" }
     ],
     "poster": "/posters/black_panther_wakanda_forever.jpg",
     "imdbId": "tt9114286"
@@ -11402,7 +11312,6 @@
       { "characterId": "tourist_mom", "actorId": "michelle_gunn" },
       { "characterId": "bartender", "actorId": "flula_borg" },
       { "characterId": "handsome_man", "actorId": "matthew_withers" },
-      { "characterId": "sara", "actorId": "rusty_schwimmer" },
       { "characterId": "officier_fitzgibbon", "actorId": "tinashe_kajese" },
       { "characterId": "officer_r_bobbitt", "actorId": "barry_curtis" },
       { "characterId": "upside_down_cop", "actorId": "rachel_luttrell" },
@@ -11531,9 +11440,7 @@
       { "characterId": "n_brij", "actorId": "tom_scharpling" },
       { "characterId": "loki", "actorId": "tom_hiddleston" },
       { "characterId": "mobius_m_mobius", "actorId": "owen_wilson" },
-      { "characterId": "dairy_queen_employee", "actorId": "kelsey_toussant" },
-      { "characterId": "m_o_d_o_k", "actorId": "corey_stoll" },
-      { "characterId": "dale_loki", "actorId": "gregg_turkington" }
+      { "characterId": "dairy_queen_employee", "actorId": "kelsey_toussant" }
     ],
     "poster": "/posters/ant_man_and_the_wasp_quantumania.jpg",
     "imdbId": "tt10954600"
@@ -12352,8 +12259,7 @@
       { "characterId": "the_general", "actorId": "martin_mcdougall" },
       { "characterId": "army_medic", "actorId": "angie_hsu" },
       { "characterId": "lab_tech", "actorId": "jade_nicholson_lamb" },
-      { "characterId": "steve_rogers_double", "actorId": "cristo_fernandez" },
-      { "characterId": "young_paine", "actorId": "brooke_carter" }
+      { "characterId": "steve_rogers_double", "actorId": "cristo_fernandez" }
     ],
     "poster": "/posters/venom_the_last_dance.jpg",
     "imdbId": "tt16366836"
@@ -12624,10 +12530,7 @@
       { "characterId": "nicky_torres", "actorId": "nick_jordan" },
       { "characterId": "reporter", "actorId": "john_squires" },
       { "characterId": "woman_in_court", "actorId": "desi_waters" },
-      {
-        "characterId": "reporter",
-        "actorId": "najat_arkadan_washington"
-      },
+      { "characterId": "reporter", "actorId": "najat_arkadan_washington" },
       { "characterId": "soledad_ayala", "actorId": "ashley_marie_ortiz" },
       { "characterId": "chief_gallo", "actorId": "michael_gaston" },
       { "characterId": "dot_foreman", "actorId": "aaron_berg" },
@@ -12737,7 +12640,6 @@
       { "characterId": "young_matt", "actorId": "eli_d_goss" },
       { "characterId": "male_dancer", "actorId": "alex_nordin" },
       { "characterId": "bastian", "actorId": "hunter_doohan" },
-      { "characterId": "muse", "actorId": "hunter_doohan" },
       { "characterId": "new_yorker", "actorId": "colin_buckingham" },
       { "characterId": "new_yorker", "actorId": "reggie_alvin_green" },
       { "characterId": "con_ed_controller", "actorId": "alexis_suarez" },
@@ -12829,8 +12731,7 @@
       { "characterId": "flight_attendant", "actorId": "asia_rogers" },
       { "characterId": "nypd_uniform", "actorId": "sean_michael_harrison" },
       { "characterId": "task_force_freddy", "actorId": "luciano_acuna_jr" },
-      { "characterId": "task_force_myung", "actorId": "erin_e_clyne" },
-      { "characterId": "dale_loki", "actorId": "hank_strong" }
+      { "characterId": "task_force_myung", "actorId": "erin_e_clyne" }
     ],
     "poster": "/posters/daredevil_born_again.jpg",
     "imdbId": "tt18923754"
@@ -13389,8 +13290,7 @@
       { "characterId": "flight_attendant", "actorId": "asia_rogers" },
       { "characterId": "nypd_uniform", "actorId": "sean_michael_harrison" },
       { "characterId": "task_force_freddy", "actorId": "luciano_acuna_jr" },
-      { "characterId": "task_force_myung", "actorId": "erin_e_clyne" },
-      { "characterId": "dale_loki", "actorId": "hank_strong" }
+      { "characterId": "task_force_myung", "actorId": "erin_e_clyne" }
     ],
     "poster": "/posters/daredevil_born_again_season_2.jpg",
     "imdbId": "tt18923754"
@@ -13508,7 +13408,6 @@
       { "characterId": "male_shop_owner", "actorId": "jim_hanna" },
       { "characterId": "newsie", "actorId": "micah_howard" },
       { "characterId": "newsie", "actorId": "david_de_la_barcena" },
-      { "characterId": "diner_newsie", "actorId": "david_de_la_barcena" },
       { "characterId": "bellhop", "actorId": "asante_deshon" },
       { "characterId": "assistant_in_dress_shop", "actorId": "jude_salazar" },
       { "characterId": "patrolman_jones", "actorId": "kevin_stidham" },

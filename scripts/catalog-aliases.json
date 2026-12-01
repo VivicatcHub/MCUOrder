@@ -596,7 +596,24 @@
     "marshall_1": "marshall",
     "marshall_2": "marshall",
     "smithsonian_guard": "stan_lee",
-    "xandarian_ladies_man": "stan_lee"
+    "xandarian_ladies_man": "stan_lee",
+    "erik_lehnsherr": "erik_lensherr",
+    "erik_killmonger": "erik_killmonger",
+    "dr_nic_west": "dr_nicodemus_west",
+    "office_fuchs": "officer_fuchs",
+    "gabe_reyes": "gabriel_reyes",
+    "opr_agent_winn": "agent_winn",
+    "aunt_jeanie": "aunt_jeanie_nelson",
+    "uncle_timmy": "uncle_timmy_nelson",
+    "m_o_d_o_k": "darren_cross",
+    "leapfrog": "eugene_patilio",
+    "teenage_carl": "teenage_carl_lucas",
+    "young_paine": "young_teddy_paine",
+    "cassie": "cassie_lang",
+    "darcy": "darcy_lewis",
+    "flash": "flash_thompson",
+    "muse": "bastian",
+    "skye_s_father": "agent_cal"
   },
   "skip": []
 }

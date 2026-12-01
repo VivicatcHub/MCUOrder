@@ -3239,10 +3239,6 @@
     "name": "Goon"
   },
   {
-    "id": "announcer",
-    "name": "Announcer"
-  },
-  {
     "id": "mrs_carter",
     "name": "Mrs. Carter"
   },
@@ -5329,10 +5325,6 @@
     "name": "Kevin Bacon"
   },
   {
-    "id": "sara",
-    "name": "Sara"
-  },
-  {
     "id": "sobbing_woman",
     "name": "Sobbing Woman"
   },
@@ -5939,10 +5931,6 @@
     "name": "Jackson"
   },
   {
-    "id": "tour_guide",
-    "name": "Tour Guide"
-  },
-  {
     "id": "warden",
     "name": "Warden"
   },
@@ -6061,10 +6049,6 @@
   {
     "id": "young_witch",
     "name": "Young Witch"
-  },
-  {
-    "id": "young_paine",
-    "name": "Young Paine"
   },
   {
     "id": "lead_guard",
@@ -6275,10 +6259,6 @@
   {
     "id": "canadian",
     "name": "Canadian"
-  },
-  {
-    "id": "joseph_robbie_robertson_2",
-    "name": "Joseph 'Robbie' Robertson"
   },
   {
     "id": "william_stryker",
@@ -7973,14 +7953,6 @@
   {
     "id": "pastor",
     "name": "Pastor"
-  },
-  {
-    "id": "michelle",
-    "name": "Michelle"
-  },
-  {
-    "id": "flash",
-    "name": "Flash"
   },
   {
     "id": "erik_killmonger",
@@ -10966,10 +10938,6 @@
     "name": "Eugene Patilio"
   },
   {
-    "id": "leapfrog",
-    "name": "Leapfrog"
-  },
-  {
     "id": "ex_husband",
     "name": "Ex-Husband"
   },
@@ -13027,10 +12995,6 @@
   {
     "id": "bastian",
     "name": "Bastian"
-  },
-  {
-    "id": "muse",
-    "name": "Muse"
   },
   {
     "id": "con_ed_controller",
@@ -15168,10 +15132,6 @@
   {
     "id": "general",
     "name": "General"
-  },
-  {
-    "id": "erik_lehnsherr",
-    "name": "Erik Lehnsherr"
   },
   {
     "id": "mystique_older",
@@ -17982,10 +17942,6 @@
     "name": "Chad"
   },
   {
-    "id": "skye_s_father",
-    "name": "Skye's Father"
-  },
-  {
     "id": "trip_s_mom",
     "name": "Trip’s mom"
   },
@@ -18516,10 +18472,6 @@
   {
     "id": "gabriel_reyes",
     "name": "Gabriel Reyes"
-  },
-  {
-    "id": "gabe_reyes",
-    "name": "Gabe Reyes"
   },
   {
     "id": "airman_richardson",
@@ -19702,10 +19654,6 @@
     "name": "Lanky Thug"
   },
   {
-    "id": "aunt_jeanie",
-    "name": "Aunt Jeanie"
-  },
-  {
     "id": "aunt_jeanie_nelson",
     "name": "Aunt Jeanie Nelson"
   },
@@ -19776,10 +19724,6 @@
   {
     "id": "uncle_timmy_nelson",
     "name": "Uncle Timmy Nelson"
-  },
-  {
-    "id": "uncle_timmy",
-    "name": "Uncle Timmy"
   },
   {
     "id": "mr_gerlach",
@@ -19864,10 +19808,6 @@
   {
     "id": "agent_winn",
     "name": "Agent Winn"
-  },
-  {
-    "id": "opr_agent_winn",
-    "name": "OPR Agent Winn"
   },
   {
     "id": "officer_minelli",
@@ -21671,10 +21611,6 @@
     "name": "Mikayla"
   },
   {
-    "id": "office_fuchs",
-    "name": "Office Fuchs"
-  },
-  {
     "id": "edwin_dunlap",
     "name": "Edwin Dunlap"
   },
@@ -22219,11 +22155,6 @@
     "name": "School Librarian"
   },
   {
-    "id": "shingen_harada",
-    "name": "Shingen Harada",
-    "aka": "Lord Shingen"
-  },
-  {
     "id": "graduation_guest",
     "name": "Graduation Guest"
   },
@@ -22721,10 +22652,6 @@
     "name": "Teenage Carl Lucas"
   },
   {
-    "id": "teenage_carl",
-    "name": "Teenage Carl"
-  },
-  {
     "id": "darnell",
     "name": "Darnell"
   },
@@ -22877,14 +22804,6 @@
     "name": "Watcher Informant"
   },
   {
-    "id": "betty",
-    "name": "Betty"
-  },
-  {
-    "id": "erik_killmonger_2",
-    "name": "Erik Killmonger"
-  },
-  {
     "id": "thirsty_gambler",
     "name": "Thirsty Gambler"
   },
@@ -22893,28 +22812,12 @@
     "name": "On_Set Rocket"
   },
   {
-    "id": "cassie",
-    "name": "Cassie"
-  },
-  {
     "id": "shrinking_car_owner",
     "name": "Shrinking Car Owner"
   },
   {
     "id": "dapper_dog_walker",
     "name": "Dapper Dog Walker"
-  },
-  {
-    "id": "dr_nic_west",
-    "name": "Dr. Nic West"
-  },
-  {
-    "id": "darcy",
-    "name": "Darcy"
-  },
-  {
-    "id": "m_o_d_o_k",
-    "name": "M.O.D.O.K."
   },
   {
     "id": "martin_li",
