@@ -6,34 +6,34 @@
 :root {
   --radius: 0.75rem;
 
-  /* Palette drawn from the logo: crimson, gold trim, near-black. */
-  --background: oklch(0.14 0.014 25);
-  --foreground: oklch(0.97 0.01 80);
-  --card: oklch(0.19 0.02 25);
-  --card-foreground: oklch(0.97 0.01 80);
-  --popover: oklch(0.19 0.02 25);
-  --popover-foreground: oklch(0.97 0.01 80);
-  --primary: oklch(0.53 0.2 27);
-  --primary-foreground: oklch(0.98 0.01 80);
-  --secondary: oklch(0.25 0.03 25);
-  --secondary-foreground: oklch(0.97 0.01 80);
-  --muted: oklch(0.25 0.03 25);
-  --muted-foreground: oklch(0.73 0.03 60);
-  --accent: oklch(0.27 0.045 28);
-  --accent-foreground: oklch(0.97 0.01 80);
+  /* Palette drawn from the logo: cloak emerald, neon outline, green-black. */
+  --background: oklch(0.14 0.012 155);
+  --foreground: oklch(0.97 0.008 150);
+  --card: oklch(0.19 0.016 155);
+  --card-foreground: oklch(0.97 0.008 150);
+  --popover: oklch(0.19 0.016 155);
+  --popover-foreground: oklch(0.97 0.008 150);
+  --primary: oklch(0.48 0.1 154);
+  --primary-foreground: oklch(0.98 0.008 150);
+  --secondary: oklch(0.25 0.022 155);
+  --secondary-foreground: oklch(0.97 0.008 150);
+  --muted: oklch(0.25 0.022 155);
+  --muted-foreground: oklch(0.73 0.025 150);
+  --accent: oklch(0.27 0.035 154);
+  --accent-foreground: oklch(0.97 0.008 150);
   --destructive: oklch(0.704 0.191 22.216);
   --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(0.85 0.09 75 / 14%);
-  --input: oklch(0.85 0.09 75 / 18%);
-  --ring: oklch(0.78 0.14 72);
+  --border: oklch(0.8 0.13 153 / 14%);
+  --input: oklch(0.8 0.13 153 / 18%);
+  --ring: oklch(0.8 0.13 153);
 
   /* Brand tokens, straight from the logo */
-  --crimson: oklch(0.53 0.2 27);
-  --gold: oklch(0.78 0.14 72);
+  --emerald: oklch(0.48 0.1 154);
+  --neon: oklch(0.8 0.13 153);
 
   /* Marvel Order domain tokens */
-  --watched: oklch(0.78 0.14 72);
-  --watched-soft: oklch(0.78 0.14 72 / 35%);
+  --watched: oklch(0.8 0.13 153);
+  --watched-soft: oklch(0.8 0.13 153 / 35%);
 }
 
 @theme inline {
@@ -61,8 +61,8 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --color-crimson: var(--crimson);
-  --color-gold: var(--gold);
+  --color-emerald: var(--emerald);
+  --color-neon: var(--neon);
   --color-watched: var(--watched);
   --color-watched-soft: var(--watched-soft);
 }

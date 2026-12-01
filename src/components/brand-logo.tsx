@@ -15,7 +15,13 @@ export function BrandLogo({
       src={size === "lg" ? LARGE : SMALL}
       alt=""
       draggable={false}
-      className={cn("aspect-square shrink-0 select-none", className)}
+      className={cn(
+        "aspect-square shrink-0 select-none",
+        // The mark is near-black: at header size a faint neon halo is what separates it from the bar.
+        size === "sm" &&
+          "drop-shadow-[0_0_6px_color-mix(in_oklch,var(--neon)_40%,transparent)]",
+        className,
+      )}
     />
   );
 }

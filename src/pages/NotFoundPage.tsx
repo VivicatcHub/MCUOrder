@@ -10,15 +10,15 @@ export function NotFoundPage() {
         className="pointer-events-none absolute inset-0"
         style={{
           background:
-            "radial-gradient(60% 50% at 50% 40%, color-mix(in oklch, var(--crimson) 28%, transparent) 0%, transparent 100%)",
+            "radial-gradient(60% 50% at 50% 40%, color-mix(in oklch, var(--emerald) 30%, transparent) 0%, transparent 100%)",
         }}
       />
       <div className="relative flex flex-col items-center">
         <BrandLogo
           size="lg"
-          className="w-40 drop-shadow-[0_0_32px_color-mix(in_oklch,var(--gold)_35%,transparent)] sm:w-52"
+          className="w-40 drop-shadow-[0_0_32px_color-mix(in_oklch,var(--neon)_35%,transparent)] sm:w-52"
         />
-        <h1 className="-mt-2 bg-gradient-to-b from-gold via-crimson to-[oklch(0.35_0.15_27)] bg-clip-text text-8xl font-black tracking-tighter text-transparent sm:text-9xl">
+        <h1 className="-mt-2 bg-gradient-to-b from-neon via-emerald to-[oklch(0.3_0.06_155)] bg-clip-text text-8xl font-black tracking-tighter text-transparent sm:text-9xl">
           404
         </h1>
         <p className="mt-2 text-muted-foreground">
