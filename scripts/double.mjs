@@ -1,6 +1,11 @@
 import { mkdir, readFile, writeFile, access } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { parseArgs } from "./lib/tmdb.mjs";
+
+const { flags, options } = parseArgs(process.argv.slice(2), ["id"]);
+
+const id = options.has("id") ? options.get("id") : null;
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const titlesPath = resolve(root, "src/data/catalog/titles.json");
@@ -22,7 +27,7 @@ function doubleTitles() {
     temp = [];
     if (casts == []) continue;
     for (const cast of casts) {
-      if (cast.characterId == null) continue;
+      if (cast.characterId == null || (title.id != id && id != null)) continue;
       if (temp.includes(cast.characterId)) {
         double.push(title.id + ":character:" + cast.characterId);
       }
@@ -30,7 +35,7 @@ function doubleTitles() {
     }
     temp = [];
     for (const cast of casts) {
-      if (cast.actorId == null) continue;
+      if (cast.actorId == null || (title.id != id && id != null)) continue;
       if (temp.includes(cast.actorId)) {
         double.push(title.id + ":actor:" + cast.actorId);
       }
@@ -76,10 +81,10 @@ function doubleCharacters() {
 
   temp = [];
   for (const character of characters) {
-    if (character.name == null) continue;
-    if (temp.includes(character.name)) {
-      double.push(character.name);
-    }
+    if (character.name == null)
+      if (temp.includes(character.name)) {
+        double.push(character.name);
+      }
     temp.push(character.name);
   }
 
@@ -148,10 +153,10 @@ function doubleFranchises() {
 
   temp = [];
   for (const franchise of franchises) {
-    if (franchise.name == null) continue;
-    if (temp.includes(franchise.name)) {
-      double.push(franchise.name);
-    }
+    if (franchise.name == null)
+      if (temp.includes(franchise.name)) {
+        double.push(franchise.name);
+      }
     temp.push(franchise.name);
   }
 
