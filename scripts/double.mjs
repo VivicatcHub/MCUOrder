@@ -81,10 +81,10 @@ function doubleCharacters() {
 
   temp = [];
   for (const character of characters) {
-    if (character.name == null)
-      if (temp.includes(character.name)) {
-        double.push(character.name);
-      }
+    if (character.name == null) continue;
+    if (temp.includes(character.name)) {
+      double.push(character.name);
+    }
     temp.push(character.name);
   }
 
@@ -153,10 +153,10 @@ function doubleFranchises() {
 
   temp = [];
   for (const franchise of franchises) {
-    if (franchise.name == null)
-      if (temp.includes(franchise.name)) {
-        double.push(franchise.name);
-      }
+    if (franchise.name == null) continue;
+    if (temp.includes(franchise.name)) {
+      double.push(franchise.name);
+    }
     temp.push(franchise.name);
   }
 
