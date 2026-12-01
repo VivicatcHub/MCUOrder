@@ -59,7 +59,7 @@
   { "subject": "character", "id": "quentin_beck", "weight": "principal" },
   { "subject": "character", "id": "gorr_s_daughter", "weight": "principal" },
   { "subject": "character", "id": "flint_marko", "weight": "principal" },
-  { "subject": "character", "id": "sif", "weight": "principal" },
+  { "subject": "character", "id": "lady_sif", "weight": "principal" },
   { "subject": "character", "id": "frigga", "weight": "principal" },
   { "subject": "character", "id": "clint_barton", "weight": "principal" },
   { "subject": "character", "id": "billy_maximoff", "weight": "principal" },
@@ -75,11 +75,9 @@
   { "subject": "character", "id": "asian_prisoner", "weight": "secondary" },
   { "subject": "character", "id": "bar_monkey", "weight": "secondary" },
   { "subject": "character", "id": "inmate_prisoner", "weight": "secondary" },
-  { "subject": "character", "id": "robber_1", "weight": "secondary" },
-  { "subject": "character", "id": "robber_2", "weight": "secondary" },
+  { "subject": "character", "id": "robber", "weight": "secondary" },
   { "subject": "character", "id": "night_waitress", "weight": "secondary" },
   { "subject": "character", "id": "prison_inmate", "weight": "secondary" },
-  { "subject": "character", "id": "reporter", "weight": "secondary" },
   { "subject": "character", "id": "soldier", "weight": "secondary" },
   { "subject": "character", "id": "guard", "weight": "secondary" },
   { "subject": "character", "id": "shield_agent", "weight": "secondary" },
@@ -95,6 +93,7 @@
   { "subject": "character", "id": "puppeteer", "weight": "secondary" },
   { "subject": "character", "id": "the_flaming_tuba", "weight": "secondary" },
   { "subject": "character", "id": "jimmy", "weight": "secondary" },
+  { "subject": "character", "id": "richie", "weight": "secondary" },
   { "subject": "character", "id": "heather", "weight": "secondary" },
   {
     "subject": "character",
@@ -102,11 +101,12 @@
     "weight": "secondary"
   },
   { "subject": "character", "id": "alien_band", "weight": "secondary" },
+  { "subject": "character", "id": "police_officer", "weight": "secondary" },
   { "subject": "character", "id": "sobbing_woman", "weight": "secondary" },
   { "subject": "character", "id": "kipnap_pilot", "weight": "secondary" },
   { "subject": "character", "id": "cafe_patron", "weight": "secondary" },
-  { "subject": "character", "id": "cop_2", "weight": "secondary" },
   { "subject": "character", "id": "flight_attendant", "weight": "secondary" },
+  { "subject": "character", "id": "scientist", "weight": "secondary" },
   {
     "subject": "character",
     "id": "french_photographer",
@@ -118,8 +118,30 @@
     "weight": "secondary"
   },
   { "subject": "character", "id": "commander", "weight": "secondary" },
+  {
+    "subject": "character",
+    "id": "new_york_pedestrian",
+    "weight": "secondary"
+  },
+  { "subject": "character", "id": "principal", "weight": "secondary" },
+  {
+    "subject": "character",
+    "id": "communications_officer",
+    "weight": "secondary"
+  },
+  { "subject": "character", "id": "cab_driver", "weight": "secondary" },
+  { "subject": "character", "id": "pete", "weight": "secondary" },
+  { "subject": "character", "id": "orderly", "weight": "secondary" },
+  { "subject": "character", "id": "gunner", "weight": "secondary" },
+  { "subject": "character", "id": "little_boy", "weight": "secondary" },
   { "subject": "character", "id": "bus_driver", "weight": "secondary" },
   { "subject": "character", "id": "man", "weight": "secondary" },
+  {
+    "subject": "character",
+    "id": "steve_rogers_double",
+    "weight": "secondary"
+  },
+  { "subject": "character", "id": "hydra_guard", "weight": "secondary" },
   { "subject": "character", "id": "fbi_agent", "weight": "secondary" },
   { "subject": "character", "id": "security_guard", "weight": "secondary" },
   { "subject": "character", "id": "taxi_driver", "weight": "secondary" },
@@ -127,11 +149,6 @@
   { "subject": "character", "id": "tourist", "weight": "secondary" },
   { "subject": "character", "id": "nyc_pedestrian", "weight": "secondary" },
   { "subject": "character", "id": "john", "weight": "secondary" },
-  {
-    "subject": "character",
-    "id": "czech_tv_news_anchor",
-    "weight": "secondary"
-  },
   { "subject": "character", "id": "writer", "weight": "secondary" },
   { "subject": "character", "id": "emt", "weight": "secondary" },
   { "subject": "character", "id": "waiter", "weight": "secondary" },
@@ -143,23 +160,16 @@
   { "subject": "character", "id": "prison_guard", "weight": "secondary" },
   { "subject": "character", "id": "ny_firefighter", "weight": "secondary" },
   { "subject": "character", "id": "fireman", "weight": "secondary" },
-  { "subject": "character", "id": "reporter_1", "weight": "secondary" },
-  { "subject": "character", "id": "reporter_2", "weight": "secondary" },
   { "subject": "character", "id": "woman", "weight": "secondary" },
   { "subject": "character", "id": "gobi_villager", "weight": "secondary" },
   { "subject": "character", "id": "french_boy", "weight": "secondary" },
-  { "subject": "character", "id": "minuteman_4", "weight": "secondary" },
+  { "subject": "character", "id": "minuteman", "weight": "secondary" },
   { "subject": "character", "id": "traffic_warden", "weight": "secondary" },
   { "subject": "character", "id": "history_teacher", "weight": "secondary" },
   { "subject": "character", "id": "bartender", "weight": "secondary" },
   { "subject": "character", "id": "statue_guy", "weight": "secondary" },
   { "subject": "character", "id": "guatemalan_trucker", "weight": "secondary" },
   { "subject": "character", "id": "pageant_emcee", "weight": "secondary" },
-  {
-    "subject": "character",
-    "id": "german_newscaster_1",
-    "weight": "secondary"
-  },
   { "subject": "character", "id": "jack", "weight": "secondary" },
   {
     "subject": "character",
@@ -173,7 +183,6 @@
   { "subject": "character", "id": "teacher", "weight": "secondary" },
   { "subject": "character", "id": "waitress", "weight": "secondary" },
   { "subject": "character", "id": "police_officer", "weight": "secondary" },
-  { "subject": "character", "id": "news_reporter", "weight": "secondary" },
   { "subject": "character", "id": "lab_tech", "weight": "secondary" },
   { "subject": "character", "id": "cop", "weight": "secondary" },
   { "subject": "character", "id": "dr_highland", "weight": "secondary" },
@@ -181,5 +190,7 @@
   { "subject": "character", "id": "helicopter_pilot", "weight": "secondary" },
   { "subject": "character", "id": "prisoner", "weight": "secondary" },
   { "subject": "character", "id": "passerby", "weight": "secondary" },
-  { "subject": "character", "id": "tap_dancer", "weight": "secondary" }
+  { "subject": "character", "id": "tap_dancer", "weight": "secondary" },
+  { "subject": "character", "id": "newscaster", "weight": "supporting" },
+  { "subject": "character", "id": "reporter", "weight": "supporting" }
 ]
