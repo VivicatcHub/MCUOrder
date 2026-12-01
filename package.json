@@ -9,6 +9,7 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "catalog:add": "node scripts/add-title.mjs",
+    "catalog:new": "bash scripts/new-title.sh",
     "catalog:cast": "node scripts/sync-cast.mjs",
     "catalog:photos": "node scripts/fetch-actor-photos.mjs",
     "catalog:imdb": "node scripts/fetch-imdb-ids.mjs",
