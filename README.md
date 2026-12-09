@@ -6,7 +6,7 @@
 
 **Every Marvel film and series on one wall, in release or story order.**
 
-[![Live site](https://img.shields.io/badge/live-mcus--order.vercel.app-e23636?logo=vercel&logoColor=white)](https://mcus-order.vercel.app)
+[![Live site](https://img.shields.io/badge/live-mcu.fdh.lol-e23636?logo=vercel&logoColor=white)](https://mcu.fdh.lol)
 ![React](https://img.shields.io/badge/React_19-20232a?logo=react&logoColor=61dafb)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646cff?logo=vite&logoColor=white)
