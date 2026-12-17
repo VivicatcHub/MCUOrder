@@ -21,5 +21,11 @@
       "thunderbolts",
       "the_fantastic_four_first_steps"
     ]
+  },
+  {
+    "filmId": "avengers_secret_wars",
+    "label": "Road to Avengers Secret Wars",
+    "description": "Films you need to watch to understand Avengers Secret Wars",
+    "prerequisites": ["avengers_doomsday"]
   }
 ]

@@ -2318,7 +2318,6 @@
       { "characterId": "russian_soldier", "actorId": "johnny_otto" },
       { "characterId": "mafia_boss", "actorId": "john_snowden" },
       { "characterId": "porter", "actorId": "leonardo_castro_sitiriche" },
-      { "characterId": "mystique_older", "actorId": "rebecca_romijn" },
       { "characterId": "mr_lensherr", "actorId": "georg_nikoloff" }
     ],
     "poster": "/posters/x_men_first_class.jpg",
@@ -4072,7 +4071,7 @@
       { "characterId": "mr_rance", "actorId": "craig_henningsen" },
       { "characterId": "first_cop", "actorId": "dean_neistat" },
       { "characterId": "pageant_judge", "actorId": "kit_flanagan" },
-      { "characterId": "alexei_shostakov", "actorId": "ray_defeis" },
+      { "characterId": "alexei", "actorId": "ray_defeis" },
       { "characterId": "marcel", "actorId": "alexander_blaise" },
       { "characterId": "cop", "actorId": "dennis_duswalt" },
       { "characterId": "pyotr", "actorId": "paul_mann" },
@@ -7289,7 +7288,8 @@
       { "characterId": "logan", "actorId": "hugh_jackman" }
     ],
     "poster": "/posters/deadpool_2.jpg",
-    "imdbId": "tt5463162"
+    "imdbId": "tt5463162",
+    "tmdbId": 383498
   },
   {
     "id": "cloak_and_dagger_season_1",
@@ -13623,6 +13623,7 @@
     "loreEnd": "2028",
     "cast": [
       { "characterId": "victor_von_doom", "actorId": "robert_downey_jr" },
+      { "characterId": "tony_stark", "actorId": "robert_downey_jr" },
       { "characterId": "steve_rogers", "actorId": "chris_evans" },
       { "characterId": "thor", "actorId": "chris_hemsworth" },
       { "characterId": "reed_richards", "actorId": "pedro_pascal" },
@@ -13760,7 +13761,23 @@
       { "characterId": "bruce_banner", "actorId": "mark_ruffalo" },
       { "characterId": "shuri", "actorId": "letitia_wright" },
       { "characterId": "steve_rogers", "actorId": "chris_evans" },
-      { "characterId": "not_communicated", "actorId": "noah_jupe" }
+      { "characterId": "not_communicated", "actorId": "noah_jupe" },
+      { "characterId": "wanda_maximoff", "actorId": "elizabeth_olsen" },
+      { "characterId": "peter_parker", "actorId": "tom_holland" },
+      {
+        "characterId": "dr_stephen_strange",
+        "actorId": "benedict_cumberbatch"
+      },
+      { "characterId": "carol_danvers", "actorId": "brie_larson" },
+      { "characterId": "kamala_khan", "actorId": "iman_vellani" },
+      { "characterId": "kate_bishop", "actorId": "hailee_steinfeld" },
+      { "characterId": "cassie_lang", "actorId": "kathryn_newton" },
+      { "characterId": "vision", "actorId": "paul_bettany" },
+      { "characterId": "peter_quill", "actorId": "chris_pratt" },
+      { "characterId": "tommy_maximoff", "actorId": "ruaridh_mollica" },
+      { "characterId": "billy_maximoff", "actorId": "joe_locke" },
+      { "characterId": "jennifer_walters", "actorId": "tatiana_maslany" },
+      { "characterId": "thaddeus_ross", "actorId": "harrison_ford" }
     ],
     "synopsis": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga.",
     "poster": "/posters/avengers_secret_wars.jpg",

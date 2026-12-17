@@ -2889,8 +2889,13 @@
     "name": "Shuri"
   },
   {
+    "id": "alexei",
+    "name": "Alexei"
+  },
+  {
     "id": "robert_reynolds",
-    "name": "Robert Reynolds"
+    "name": "Robert Reynolds",
+    "aka": "Sentry / The Void"
   },
   {
     "id": "dr_henry_hank_mccoy",
@@ -15132,10 +15137,6 @@
   {
     "id": "general",
     "name": "General"
-  },
-  {
-    "id": "mystique_older",
-    "name": "Mystique — Older"
   },
   {
     "id": "deathbird",

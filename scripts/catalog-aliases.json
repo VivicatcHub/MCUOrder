@@ -613,7 +613,9 @@
     "darcy": "darcy_lewis",
     "flash": "flash_thompson",
     "muse": "bastian",
-    "skye_s_father": "agent_cal"
+    "skye_s_father": "agent_cal",
+    "ms_marvel": "kamala_khan",
+    "mystique_older": "raven_darkholme"
   },
   "skip": [
     "Doom Performance Double",
