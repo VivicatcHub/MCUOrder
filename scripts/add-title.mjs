@@ -204,19 +204,20 @@ function studioOf() {
 const studio = studioOf();
 
 const UNIVERSE = {
-  "20th Century Fox": "Earth_10005 (Fox X-Men)",
-  "Sony Pictures": "Earth_688 (SSU)",
-  "Marvel Animation": "Earth_616 (Sacred Timeline)",
-  "Marvel Studios": "Earth_616 (Sacred Timeline)",
+  "20th Century Fox": "Earth-10005 (Fox X-Men)",
+  "Sony Pictures": "Earth-688 (SSU)",
+  "Marvel Animation": "Earth-616 (Sacred Timeline)",
+  "Marvel Studios": "Earth-616 (Sacred Timeline)",
 };
 const universe = options.has("universe")
   ? text(options.get("universe"))
   : UNIVERSE[studio];
 
+// TMDB sends "" rather than null for a show with no air date yet.
 const releaseDate =
-  seasonRecord?.air_date ??
-  record.release_date ??
-  record.first_air_date ??
+  seasonRecord?.air_date ||
+  record.release_date ||
+  record.first_air_date ||
   null;
 
 function phaseOf() {
