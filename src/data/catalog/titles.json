@@ -7193,7 +7193,6 @@
         "actorId": "tanya_wheelock"
       },
       { "characterId": "sanitation_worker", "actorId": "robert_tinsley" },
-      { "characterId": "on_set_rocket", "actorId": "sean_gunn" },
       { "characterId": "bus_driver", "actorId": "stan_lee" }
     ],
     "poster": "/posters/avengers_infinity_war.jpg",
@@ -7214,6 +7213,7 @@
     "runtimeMinutes": 119,
     "synopsis": "Wade assembles X-Force to keep a furious mutant boy away from Cable, a soldier from the future who came back to kill him.",
     "cast": [
+      { "characterId": "wade_wilson", "actorId": "ryan_reynolds" },
       { "characterId": "cable", "actorId": "josh_brolin" },
       { "characterId": "vanessa", "actorId": "morena_baccarin" },
       { "characterId": "firefist", "actorId": "julian_dennison" },
@@ -8611,7 +8611,6 @@
       { "characterId": "teenage_groot_reader", "actorId": "olaniyan_thurmon" },
       { "characterId": "on_set_reader", "actorId": "jennifer_elmore" },
       { "characterId": "on_set_reader", "actorId": "mike_lutz" },
-      { "characterId": "on_set_rocket", "actorId": "sean_gunn" },
       { "characterId": "driver", "actorId": "stan_lee" },
       { "characterId": "scott_lang", "actorId": "jackson_a_dunn" },
       { "characterId": "scott_lang", "actorId": "lee_moore" },
@@ -11555,7 +11554,8 @@
       },
       { "characterId": "crying_krylorian_citizen", "actorId": "clare_grant" },
       { "characterId": "crying_krylorian_citizen", "actorId": "grace_gunn" },
-      { "characterId": "crying_krylorian_citizen", "actorId": "will_gunn" }
+      { "characterId": "crying_krylorian_citizen", "actorId": "will_gunn" },
+      { "characterId": "kraglin", "actorId": "sean_gunn" }
     ],
     "poster": "/posters/guardians_of_the_galaxy_vol_3.jpg",
     "imdbId": "tt6791350"
