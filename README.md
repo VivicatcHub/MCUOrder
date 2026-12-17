@@ -29,7 +29,7 @@ and tick off what you have already watched.
 
 - 🧱 **Wall**: pan and zoom across the whole catalog. On a phone it becomes a vertical thread you scroll.
 - 🔀 **Two orders**: release date, or chronological (in-universe) order.
-- 🎯 **Filters**: follow a character or an actor (recasts included), or filter by studio, type, phase, universe, watched status, or *Road to…* (what to watch before a given film).
+- 🎯 **Filters**: follow a character or an actor (recasts included), or filter by studio, type, phase, universe, watched status, released or upcoming, or *Road to…* (what to watch before a given film).
 - 🔎 **Search** by title, franchise, phase, studio or year.
 - ✅ **Watched list**, stored in your browser.
 - 🙈 **Spoiler guard**: the newest live-action film and the newest Marvel Studios live-action series ask once whether you have seen them. Until you mark one as watched, its cast stays hidden and it is left out of character and actor filters. When a newer one comes out, the previous one is shown to everyone.

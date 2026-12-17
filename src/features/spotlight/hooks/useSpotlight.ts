@@ -3,12 +3,19 @@ import { useSearchParams } from "react-router-dom";
 import type { ActorId, CharacterId, TitleId } from "@/domain/entities/title";
 import { isSpotlightActive, type Spotlight } from "@/domain/services/spotlight";
 import { ALL_PHASES, type PhaseFilter } from "@/domain/services/phase-filter";
-import { ALL_STUDIOS, type StudioFilter } from "@/domain/services/studio-filter";
+import {
+  ALL_STUDIOS,
+  type StudioFilter,
+} from "@/domain/services/studio-filter";
 import { isTypeFilter, type TypeFilter } from "@/domain/services/type-filter";
 import {
   ALL_UNIVERSES,
   type UniverseFilter,
 } from "@/domain/services/universe-filter";
+import {
+  isReleaseFilter,
+  type ReleaseFilter,
+} from "@/domain/services/release-filter";
 import {
   isWatchedFilter,
   type WatchedFilter,
@@ -22,6 +29,7 @@ const TYPE = "type";
 const PHASE = "phase";
 const UNIVERSE = "universe";
 const WATCHED = "watched";
+const RELEASE = "release";
 const ROAD_TO = "road";
 
 export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
@@ -34,6 +42,7 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
   const phase: PhaseFilter = searchParams.get(PHASE) || ALL_PHASES;
   const universe: UniverseFilter = searchParams.get(UNIVERSE) || ALL_UNIVERSES;
   const rawWatched = searchParams.get(WATCHED);
+  const rawRelease = searchParams.get(RELEASE);
   const roadTo: TitleId | null = searchParams.get(ROAD_TO) || null;
 
   const spotlight: Spotlight = useMemo(
@@ -45,6 +54,7 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
       phase,
       universe,
       watched: isWatchedFilter(rawWatched) ? rawWatched : "all",
+      release: isReleaseFilter(rawRelease) ? rawRelease : "all",
       roadTo,
     }),
     [
@@ -55,6 +65,7 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
       phase,
       universe,
       rawWatched,
+      rawRelease,
       roadTo,
     ],
   );
@@ -161,6 +172,14 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
     [patch],
   );
 
+  const setRelease = useCallback(
+    (value: ReleaseFilter) =>
+      patch((params) =>
+        value === "all" ? params.delete(RELEASE) : params.set(RELEASE, value),
+      ),
+    [patch],
+  );
+
   const setRoadTo = useCallback(
     (filmId: TitleId | null) =>
       patch((params) =>
@@ -179,6 +198,7 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
         params.delete(PHASE);
         params.delete(UNIVERSE);
         params.delete(WATCHED);
+        params.delete(RELEASE);
         params.delete(ROAD_TO);
       }),
     [patch],
@@ -193,6 +213,7 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
     setPhase,
     setUniverse,
     setWatched,
+    setRelease,
     setRoadTo,
     clear,
     isActive: isSpotlightActive(spotlight),

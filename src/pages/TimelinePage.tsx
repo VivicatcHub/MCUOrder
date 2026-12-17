@@ -25,6 +25,7 @@ import { TypeToggle } from "@/features/spotlight/components/TypeToggle";
 import { PhasePicker } from "@/features/spotlight/components/PhasePicker";
 import { UniversePicker } from "@/features/spotlight/components/UniversePicker";
 import { WatchedToggle } from "@/features/spotlight/components/WatchedToggle";
+import { ReleaseToggle } from "@/features/spotlight/components/ReleaseToggle";
 import { useSpotlight } from "@/features/spotlight/hooks/useSpotlight";
 import { RoadToPicker } from "@/features/road-to/components/RoadToPicker";
 import { TitleSearch } from "@/features/search/components/TitleSearch";
@@ -50,6 +51,7 @@ export function TimelinePage() {
     setPhase,
     setUniverse,
     setWatched,
+    setRelease,
     setRoadTo,
     clear,
     isActive,
@@ -186,6 +188,7 @@ export function TimelinePage() {
                 onChange={setUniverse}
               />
               <WatchedToggle value={spotlight.watched} onChange={setWatched} />
+              <ReleaseToggle value={spotlight.release} onChange={setRelease} />
               <RoadToPicker
                 dependencies={catalog.dependencies}
                 titles={catalog.titles}

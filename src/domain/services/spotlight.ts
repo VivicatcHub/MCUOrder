@@ -2,6 +2,7 @@ import type { ActorId, CharacterId, Title, TitleId } from "../entities/title";
 import { featuresActor } from "./actor-filter";
 import { featuresCharacter } from "./character-filter";
 import { matchesPhase, type PhaseFilter } from "./phase-filter";
+import { matchesRelease, type ReleaseFilter } from "./release-filter";
 import { matchesRoadTo } from "./road-to-filter";
 import { matchesStudio, type StudioFilter } from "./studio-filter";
 import { matchesType, type TypeFilter } from "./type-filter";
@@ -16,6 +17,7 @@ export interface Spotlight {
   readonly phase: PhaseFilter;
   readonly universe: UniverseFilter;
   readonly watched: WatchedFilter;
+  readonly release: ReleaseFilter;
   readonly roadTo: TitleId | null;
 }
 
@@ -27,6 +29,7 @@ export const NO_SPOTLIGHT: Spotlight = {
   phase: "all",
   universe: "all",
   watched: "all",
+  release: "all",
   roadTo: null,
 };
 
@@ -44,6 +47,7 @@ export function isSpotlit(
     matchesPhase(title, spotlight.phase) &&
     matchesUniverse(title, spotlight.universe) &&
     matchesWatchedFilter(isWatched, spotlight.watched) &&
+    matchesRelease(title, spotlight.release) &&
     matchesRoadTo(title.id, roadToPrerequisites)
   );
 }
@@ -57,6 +61,7 @@ export function isSpotlightActive(spotlight: Spotlight): boolean {
     spotlight.phase !== "all" ||
     spotlight.universe !== "all" ||
     spotlight.watched !== "all" ||
+    spotlight.release !== "all" ||
     spotlight.roadTo !== null
   );
 }
