@@ -140,5 +140,6 @@
     "name": "Moon Girl and Devil Dinosaur",
     "accent": "#c026d3"
   },
-  { "id": "spider_noir", "name": "Spider-Noir", "accent": "#525252" }
+  { "id": "spider_noir", "name": "Spider-Noir", "accent": "#525252" },
+  { "id": "zodiac", "name": "Zodiac", "accent": "#3f5f8a" }
 ]
