@@ -109,6 +109,7 @@ function toTitle(
     title: dto.title,
     type: dto.type,
     studio: dto.studio,
+    animated: dto.animated ?? false,
     universe: dto.universe,
     franchise,
     franchiseIndex: dto.franchiseIndex,

@@ -176,6 +176,12 @@ if (!franchise) {
   console.log(`+ franchise ${franchise.id} (${franchise.accent})`);
 }
 
+// TMDB tags cartoons with the Animation genre. Animated titles never trigger
+// the spoiler prompt, which is only for films and shows with real actors.
+const animated = (record.genres ?? []).some(
+  (genre) => genre.name === "Animation",
+);
+
 function studioOf() {
   if (options.has("studio")) return text(options.get("studio"));
   const companies = (record.production_companies ?? [])
@@ -184,9 +190,6 @@ function studioOf() {
   const networks = (record.networks ?? [])
     .map((network) => network.name)
     .join(" ");
-  const animated = (record.genres ?? []).some(
-    (genre) => genre.name === "Animation",
-  );
 
   if (/20th century|fox 2000/.test(companies)) return "20th Century Fox";
   if (/sony|columbia|arad/.test(companies)) return "Sony Pictures";
@@ -295,6 +298,7 @@ const entry = {
   title: baseTitle,
   type: kind,
   studio,
+  ...(animated ? { animated: true } : {}),
   universe,
   franchiseId,
   franchiseIndex,

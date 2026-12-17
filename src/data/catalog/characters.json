@@ -22836,5 +22836,37 @@
   {
     "id": "extremis_soldier",
     "name": "Extremis Soldier"
+  },
+  {
+    "id": "james_rogers",
+    "name": "James Rogers"
+  },
+  {
+    "id": "bob_s_mother",
+    "name": "Bob’s Mother"
+  },
+  {
+    "id": "malachi_von_doom",
+    "name": "Malachi Von Doom"
+  },
+  {
+    "id": "haazareth_amethyst",
+    "name": "Haazareth Amethyst"
+  },
+  {
+    "id": "haazareth_heliodor",
+    "name": "Haazareth Heliodor"
+  },
+  {
+    "id": "haazareth_emerald",
+    "name": "Haazareth Emerald"
+  },
+  {
+    "id": "congressional_aide",
+    "name": "Congressional Aide"
+  },
+  {
+    "id": "throne_room_courtier",
+    "name": "Throne Room Courtier"
   }
 ]

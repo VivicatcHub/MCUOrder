@@ -32,6 +32,7 @@ and tick off what you have already watched.
 - 🎯 **Filters**: follow a character or an actor (recasts included), or filter by studio, type, phase, universe, watched status, or *Road to…* (what to watch before a given film).
 - 🔎 **Search** by title, franchise, phase, studio or year.
 - ✅ **Watched list**, stored in your browser.
+- 🙈 **Spoiler guard**: the newest live-action film and the newest Marvel Studios live-action series ask once whether you have seen them. Until you mark one as watched, its cast stays hidden and it is left out of character and actor filters. When a newer one comes out, the previous one is shown to everyone.
 - 🔗 **Shareable links**: every filter lives in the URL.
 
 <p align="center">
@@ -76,6 +77,11 @@ cp .env.example .env   # then set TMDB_API_KEY (or TMDB_ACCESS_TOKEN)
 | `npm run catalog:cast`                                    | fill the cast of entries that have none           |
 | `npm run catalog:sync`                                    | cast, then IMDb ids, then missing actor photos    |
 | `npm run catalog:posters`                                 | download posters into `public/posters/`           |
+
+> [!NOTE]
+> Animated titles carry `"animated": true` in `titles.json` (`catalog:add` sets
+> it from TMDB's Animation genre). The spoiler guard skips them, so check the
+> flag by hand when you add a cartoon.
 
 > [!WARNING]
 > The in-universe dates (`loreStart` / `loreEnd`) are not a TMDB fact. The

@@ -55,6 +55,8 @@ export interface Title {
   readonly title: string;
   readonly type: TitleType;
   readonly studio: string;
+
+  readonly animated: boolean;
   readonly universe: string | null;
   readonly franchise: Franchise;
 

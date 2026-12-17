@@ -4,7 +4,14 @@ import {
   useParams,
   useSearchParams,
 } from "react-router-dom";
-import { ArrowLeft, Check, Clapperboard, ExternalLink, Tv } from "lucide-react";
+import {
+  ArrowLeft,
+  Check,
+  Clapperboard,
+  ExternalLink,
+  EyeOff,
+  Tv,
+} from "lucide-react";
 import { useCatalog } from "@/app/providers/catalog-context";
 import { isUpcoming } from "@/domain/entities/title";
 import {
@@ -29,6 +36,7 @@ import {
 } from "@/domain/services/billing";
 import { useSpotlight } from "@/features/spotlight/hooks/useSpotlight";
 import { useWatched } from "@/features/watched/hooks/watched-context";
+import { useSpoilers } from "@/features/spoilers/hooks/spoiler-context";
 import { PosterArt } from "@/components/poster-art";
 import { ActorAvatar } from "@/components/actor-avatar";
 import { Badge } from "@/components/ui/badge";
@@ -57,6 +65,7 @@ export function TitleDetailsPage() {
   const navigate = useNavigate();
   const { status, catalog, getTitle, getCharacter } = useCatalog();
   const { isWatched, toggle } = useWatched();
+  const { isHidden } = useSpoilers();
   const { setCharacter, setActor } = useSpotlight();
   const [searchParams] = useSearchParams();
   const showSupporting = searchParams.get(FULL_CAST) === "1";
@@ -81,6 +90,7 @@ export function TitleDetailsPage() {
   }
 
   const watched = isWatched(title.id);
+  const castHidden = isHidden(title.id);
   const siblings = sortTitles(
     catalog.titles.filter((other) => other.franchise.id === title.franchise.id),
     "chronological",
@@ -275,7 +285,29 @@ export function TitleDetailsPage() {
           <h2 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
             Cast
           </h2>
-          {principal.length === 0 && supporting.length === 0 && (
+          {castHidden && (
+            <div className="mt-3 flex flex-col items-center gap-3 rounded-xl border border-dashed bg-card/40 px-4 py-6 text-center">
+              <EyeOff className="size-5 text-muted-foreground" />
+              <div>
+                <p className="text-sm font-medium">
+                  Cast hidden to spare you spoilers
+                </p>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  You haven't marked this one as watched yet.
+                </p>
+              </div>
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => toggle(title.id)}
+              >
+                <Check className="size-4" strokeWidth={3} />
+                I've seen it, show the cast
+              </Button>
+            </div>
+          )}
+
+          {!castHidden && principal.length === 0 && supporting.length === 0 && (
             <p className="mt-3 rounded-xl border border-dashed bg-card/40 px-4 py-6 text-center text-sm text-muted-foreground">
               Cast in progress…
             </p>
@@ -384,17 +416,19 @@ export function TitleDetailsPage() {
             </>
           )}
 
-          <Button asChild variant="outline" size="sm" className="mt-6">
-            <a
-              href={imdbCastUrl(title)}
-              target="_blank"
-              rel="noreferrer"
-              aria-label={`Open the full cast of "${title.title}" on IMDb`}
-            >
-              <ExternalLink className="size-4" />
-              More on IMDb
-            </a>
-          </Button>
+          {!castHidden && (
+            <Button asChild variant="outline" size="sm" className="mt-6">
+              <a
+                href={imdbCastUrl(title)}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`Open the full cast of "${title.title}" on IMDb`}
+              >
+                <ExternalLink className="size-4" />
+                More on IMDb
+              </a>
+            </Button>
+          )}
         </section>
       </div>
     </div>

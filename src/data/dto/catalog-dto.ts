@@ -27,6 +27,7 @@ export interface TitleDto {
   title: string;
   type: "movie" | "series" | "oneshot";
   studio: string;
+  animated?: boolean;
   universe: string | null;
   franchiseId: string;
   franchiseIndex: number;

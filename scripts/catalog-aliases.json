@@ -615,5 +615,9 @@
     "muse": "bastian",
     "skye_s_father": "agent_cal"
   },
-  "skip": []
+  "skip": [
+    "Doom Performance Double",
+    "The Thing Performance Double",
+    "Female On-Screen Reader"
+  ]
 }
