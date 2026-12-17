@@ -6,6 +6,7 @@ import {
 } from "react-router-dom";
 import {
   ArrowLeft,
+  Bug,
   Check,
   Clapperboard,
   ExternalLink,
@@ -37,6 +38,8 @@ import {
 import { useSpotlight } from "@/features/spotlight/hooks/useSpotlight";
 import { useWatched } from "@/features/watched/hooks/watched-context";
 import { useSpoilers } from "@/features/spoilers/hooks/spoiler-context";
+import { FeedbackButton } from "@/features/feedback/components/FeedbackButton";
+import { feedbackUrl } from "@/shared/lib/feedback";
 import { PosterArt } from "@/components/poster-art";
 import { ActorAvatar } from "@/components/actor-avatar";
 import { Badge } from "@/components/ui/badge";
@@ -133,13 +136,16 @@ export function TitleDetailsPage() {
               <ArrowLeft className="size-4" />
               Back
             </Button>
-            <Link
-              to="/"
-              className="flex items-center gap-2 rounded-full pr-1 text-sm font-bold tracking-tight transition-opacity hover:opacity-80"
-            >
-              <BrandLogo className="size-8" />
-              <span className="hidden sm:inline">Marvel Order</span>
-            </Link>
+            <div className="flex items-center gap-3">
+              <FeedbackButton context={{ entry: title.title }} />
+              <Link
+                to="/"
+                className="flex items-center gap-2 rounded-full pr-1 text-sm font-bold tracking-tight transition-opacity hover:opacity-80"
+              >
+                <BrandLogo className="size-8" />
+                <span className="hidden sm:inline">Marvel Order</span>
+              </Link>
+            </div>
           </div>
 
           <div className="flex flex-col gap-6 md:flex-row md:gap-8">
@@ -416,19 +422,37 @@ export function TitleDetailsPage() {
             </>
           )}
 
-          {!castHidden && (
-            <Button asChild variant="outline" size="sm" className="mt-6">
+          <div className="mt-6 flex flex-wrap gap-2">
+            {!castHidden && (
+              <Button asChild variant="outline" size="sm">
+                <a
+                  href={imdbCastUrl(title)}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`Open the full cast of "${title.title}" on IMDb`}
+                >
+                  <ExternalLink className="size-4" />
+                  More on IMDb
+                </a>
+              </Button>
+            )}
+            <Button
+              asChild
+              variant="ghost"
+              size="sm"
+              className="text-muted-foreground"
+            >
               <a
-                href={imdbCastUrl(title)}
+                href={feedbackUrl("error", { entry: title.title })}
                 target="_blank"
                 rel="noreferrer"
-                aria-label={`Open the full cast of "${title.title}" on IMDb`}
+                aria-label={`Report a mistake on "${title.title}"`}
               >
-                <ExternalLink className="size-4" />
-                More on IMDb
+                <Bug className="size-4" />
+                Report a mistake
               </a>
             </Button>
-          )}
+          </div>
         </section>
       </div>
     </div>

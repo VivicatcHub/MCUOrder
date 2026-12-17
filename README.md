@@ -34,6 +34,7 @@ and tick off what you have already watched.
 - ✅ **Watched list**, stored in your browser.
 - 🙈 **Spoiler guard**: the newest live-action film and the newest Marvel Studios live-action series ask once whether you have seen them. Until you mark one as watched, its cast stays hidden and it is left out of character and actor filters. When a newer one comes out, the previous one is shown to everyone.
 - 🔗 **Shareable links**: every filter lives in the URL.
+- 💬 **Feedback**: report a mistake or suggest a missing title from the wall or any title page.
 
 <p align="center">
   <img src="docs/screenshots/title.png" alt="A title page with its franchise order and cast" width="80%" />
@@ -91,6 +92,12 @@ cp .env.example .env   # then set TMDB_API_KEY (or TMDB_ACCESS_TOKEN)
 
 Deployed on [Vercel](https://vercel.com) with the Vite preset (`vercel.json`
 adds the SPA rewrite for `/title/:id` and long-term caching for `/assets/*`).
+
+The feedback button opens a pre-filled GitHub issue (templates in
+`.github/ISSUE_TEMPLATE/`). To collect feedback from people without a GitHub
+account, run `scripts/feedback-form.gs` in Google Apps Script: it creates a
+Google Form and prints a `VITE_FEEDBACK_URL` to set in Vercel's environment
+variables before redeploying.
 
 ## Credits
 

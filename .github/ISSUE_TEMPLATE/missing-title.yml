@@ -1,0 +1,27 @@
+name: Suggest a missing title
+description: A film, series or one-shot that should be on the wall.
+labels: ["enhancement"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Title
+      placeholder: "Marvel Zombies: The Winter Soldier"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options: [Movie, Series, One-Shot]
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link (optional)
+      placeholder: https://www.themoviedb.org/movie/1003596
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes

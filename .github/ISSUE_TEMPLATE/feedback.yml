@@ -1,0 +1,9 @@
+name: Other feedback
+description: An idea, a suggestion, an opinion.
+body:
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+    validations:
+      required: true

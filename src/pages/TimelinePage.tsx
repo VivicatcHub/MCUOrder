@@ -29,6 +29,7 @@ import { ReleaseToggle } from "@/features/spotlight/components/ReleaseToggle";
 import { useSpotlight } from "@/features/spotlight/hooks/useSpotlight";
 import { RoadToPicker } from "@/features/road-to/components/RoadToPicker";
 import { TitleSearch } from "@/features/search/components/TitleSearch";
+import { FeedbackButton } from "@/features/feedback/components/FeedbackButton";
 import { WatchedProgress } from "@/features/watched/components/WatchedProgress";
 import { useWatched } from "@/features/watched/hooks/watched-context";
 import { Button } from "@/components/ui/button";
@@ -139,6 +140,8 @@ export function TimelinePage() {
               action={reel ? "open" : "center"}
               onSelect={onSearchSelect}
             />
+
+            <FeedbackButton />
 
             <Button
               variant={isActive ? "default" : "outline"}

@@ -9,13 +9,14 @@ title, a misattributed credit) are just as welcome as code.
 > Please **open a pull request** — don't push directly to `main`.
 
 1. Fork the repo and create a branch: `git checkout -b feat/my-feature`
-2. Make your changes and check that the project still builds and lints:
+2. Make your changes and check that the project still builds, lints and passes the tests:
    ```sh
    npm install
    npm run build   # tsc -b && vite build — this is the type check
    npm run lint    # oxlint
+   npm test        # node --test
    ```
-   There is no test runner: build + lint are the whole verification.
+   Build, lint and the tests in `test/` are the whole verification.
 3. Commit following the convention below.
 4. Open a pull request describing **what** you changed and **why**.
 
@@ -63,5 +64,6 @@ feat(timeline): add a phase filter
 
 ## Reporting a bug
 
-Open an issue with steps to reproduce (a link to the page with its `?…`
+Use the feedback button on the site, or open an issue from one of the
+templates. For a bug, give steps to reproduce (a link to the page with its `?…`
 filters helps), what you expected and what happened.

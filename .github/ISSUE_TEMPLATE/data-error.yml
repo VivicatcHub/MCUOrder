@@ -1,0 +1,22 @@
+name: Report a mistake
+description: A wrong date, a missing or wrong cast member, a typo, a bug.
+labels: ["bug"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Title concerned
+      description: Leave empty if the mistake is not about one title.
+      placeholder: "Avengers: Doomsday"
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      placeholder: "Release date shows December 16, 2026; it should be December 18, 2026."
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (optional)
+      description: A link that backs up the fix (TMDB, IMDb, Marvel.com…).
