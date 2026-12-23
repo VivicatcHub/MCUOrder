@@ -76,7 +76,7 @@ export function FeedbackButton({
                     onClick={() => setOpen(false)}
                     className="flex items-center gap-3 rounded-lg border p-3 transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
                   >
-                    <Icon className="size-4 shrink-0 text-primary" />
+                    <Icon className="size-4 shrink-0 text-primary-text" />
                     <span className="min-w-0 flex-1">
                       <span className="block text-sm font-medium">
                         {FEEDBACK_LABEL[kind]}

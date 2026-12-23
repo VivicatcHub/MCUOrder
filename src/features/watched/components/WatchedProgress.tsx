@@ -1,37 +1,48 @@
-import { Eraser } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { useMemo } from "react";
+import type { Title } from "@/domain/entities/title";
+import { cn } from "@/shared/lib/utils";
 import { useWatched } from "../hooks/watched-context";
 
-export function WatchedProgress({ total }: { total: number }) {
-  const { count, clear } = useWatched();
-  const percent = total === 0 ? 0 : Math.round((count / total) * 100);
+function useSeen(titles: readonly Title[]) {
+  const { isWatched } = useWatched();
+  return useMemo(
+    () => titles.filter((title) => isWatched(title.id)).length,
+    [titles, isWatched],
+  );
+}
+
+/** "12 / 87 watched", counted over the titles on screen. */
+export function WatchedCount({
+  titles,
+  className,
+}: {
+  titles: readonly Title[];
+  className?: string;
+}) {
+  const seen = useSeen(titles);
+  return (
+    <span className={cn("tabular-nums", className)}>
+      <span className="font-semibold text-metal-ink">{seen}</span>
+      {" / "}
+      {titles.length} watched
+    </span>
+  );
+}
+
+/** A hairline along the bottom of the header that fills as titles are watched. */
+export function WatchedBar({ titles }: { titles: readonly Title[] }) {
+  const seen = useSeen(titles);
+  const percent = titles.length === 0 ? 0 : (seen / titles.length) * 100;
 
   return (
-    <div className="flex items-center gap-2">
-      <div className="flex items-center gap-2 rounded-full border bg-card/70 py-1.5 pl-3 pr-3.5 text-xs">
-        <span className="relative h-1.5 w-20 overflow-hidden rounded-full bg-muted">
-          <span
-            className="absolute inset-y-0 left-0 rounded-full bg-watched transition-[width] duration-500"
-            style={{ width: `${percent}%` }}
-          />
-        </span>
-        <span className="tabular-nums text-muted-foreground">
-          <span className="font-medium text-watched">{count}</span> / {total}{" "}
-          watched
-        </span>
-      </div>
-      {count > 0 && (
-        <Button
-          variant="ghost"
-          size="icon"
-          className="size-8 rounded-full"
-          onClick={clear}
-          aria-label="Clear everything marked as watched"
-          title="Clear watched list"
-        >
-          <Eraser className="size-4" />
-        </Button>
-      )}
-    </div>
+    <span
+      aria-hidden
+      className="pointer-events-none absolute inset-x-0 -bottom-px h-[2px] overflow-hidden"
+    >
+      <span
+        className="block h-full bg-watched shadow-(--glow) transition-[width] duration-700 ease-out"
+        style={{ width: `${percent}%` }}
+      />
+    </span>
   );
 }

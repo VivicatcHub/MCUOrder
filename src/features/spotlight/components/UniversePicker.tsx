@@ -23,6 +23,7 @@ export function UniversePicker({
 
   return (
     <ValuePicker
+      label="Universe"
       icon={<Globe className="size-3.5" />}
       title="Follow a universe"
       description="Everything outside it leaves the wall."

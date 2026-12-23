@@ -19,6 +19,7 @@ export function PhasePicker({ titles, value, onChange }: PhasePickerProps) {
 
   return (
     <ValuePicker
+      label="Phase"
       icon={<Layers className="size-3.5" />}
       title="Follow a phase"
       description="Everything outside it leaves the wall."

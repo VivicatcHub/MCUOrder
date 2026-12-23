@@ -18,6 +18,8 @@
     "catalog:sync": "npm run catalog:cast && npm run catalog:imdb && npm run catalog:photos"
   },
   "dependencies": {
+    "@fontsource/saira": "^5.3.1",
+    "@fontsource/saira-condensed": "^5.3.1",
     "@tailwindcss/vite": "^4.3.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",

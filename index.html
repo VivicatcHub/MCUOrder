@@ -11,8 +11,8 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, viewport-fit=cover"
     />
-    <meta name="theme-color" content="#060b07" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#050907" />
+    <meta name="color-scheme" content="light dark" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Marvel Order" />
@@ -101,13 +101,31 @@
       media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)"
     />
     <title>Marvel Order — MCU &amp; Sony chronology</title>
+    <script>
+      // Apply the saved theme before first paint (key: src/features/theme/theme.ts).
+      (function () {
+        var d = document.documentElement;
+        var theme;
+        try {
+          theme = new URLSearchParams(location.search).get("theme") || localStorage.getItem("marvel-order:theme:v1");
+        } catch (e) {}
+        if (theme !== "light" && theme !== "dark")
+          theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        d.classList.toggle("dark", theme === "dark");
+        d.classList.toggle("light", theme === "light");
+        d.style.colorScheme = theme;
+      })();
+    </script>
     <style>
+      html.light .boot-splash {
+        background: #f7f6f2;
+      }
       .boot-splash {
         position: fixed;
         inset: 0;
         display: grid;
         place-items: center;
-        background: #060b07;
+        background: #050907;
       }
       .boot-splash img {
         width: min(40vw, 192px);

@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { cn } from "@/shared/lib/utils";
+import { FilterField } from "./FilterField";
 
 interface SegmentedFilterProps<T extends string> {
   label: string;
@@ -24,23 +25,16 @@ export function SegmentedFilter<T extends string>({
   onChange,
 }: SegmentedFilterProps<T>) {
   return (
-    <div className="flex items-center gap-1.5 rounded-full border bg-card/70 py-1 pl-3 pr-1">
-      <span
-        className={cn(
-          "flex items-center gap-1.5 text-xs font-medium transition-colors",
-          value === neutral ? "text-muted-foreground" : "text-foreground",
-        )}
-      >
-        {icon}
-        <span className="sr-only">{label}</span>
-      </span>
-
+    <FilterField label={label} icon={icon} active={value !== neutral}>
       <ToggleGroup
         type="single"
         value={value}
         onValueChange={(next) => onChange((next as T) || neutral)}
         aria-label={label}
-        className="gap-0.5"
+        className="grid w-full gap-0.5 rounded-[5px] border bg-card/70 p-0.5"
+        style={{
+          gridTemplateColumns: `repeat(${options.length}, minmax(0, 1fr))`,
+        }}
       >
         {options.map((option) => (
           <ToggleGroupItem
@@ -49,16 +43,16 @@ export function SegmentedFilter<T extends string>({
             title={titleFor[option]}
             aria-label={titleFor[option]}
             className={cn(
-              "h-8 rounded-full px-3 text-xs font-medium sm:h-7 sm:px-2.5",
+              "h-9 min-w-0 px-1.5 text-[11px] font-medium sm:h-8",
               option === neutral
-                ? "data-[state=on]:bg-muted data-[state=on]:text-muted-foreground"
+                ? "data-[state=on]:bg-foreground/10 data-[state=on]:text-foreground"
                 : "data-[state=on]:bg-primary data-[state=on]:text-primary-foreground",
             )}
           >
-            {labelFor[option]}
+            <span className="truncate">{labelFor[option]}</span>
           </ToggleGroupItem>
         ))}
       </ToggleGroup>
-    </div>
+    </FilterField>
   );
 }

@@ -42,7 +42,7 @@ export function SpoilerPrompt() {
             <PosterArt title={title} />
           </div>
           <DialogHeader className="min-w-0 text-left">
-            <p className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-primary">
+            <p className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-primary-text">
               <EyeOff className="size-3.5" />
               Spoiler check
             </p>

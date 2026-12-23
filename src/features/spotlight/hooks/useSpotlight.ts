@@ -204,6 +204,34 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
     [patch],
   );
 
+  // Everything but the person followed from the face rail.
+  const clearFilters = useCallback(
+    () =>
+      patch((params) => {
+        for (const key of [
+          STUDIO,
+          TYPE,
+          PHASE,
+          UNIVERSE,
+          WATCHED,
+          RELEASE,
+          ROAD_TO,
+        ])
+          params.delete(key);
+      }),
+    [patch],
+  );
+
+  const filterCount = [
+    studio !== ALL_STUDIOS,
+    spotlight.type !== "all",
+    phase !== ALL_PHASES,
+    universe !== ALL_UNIVERSES,
+    spotlight.watched !== "all",
+    spotlight.release !== "all",
+    roadTo !== null,
+  ].filter(Boolean).length;
+
   return {
     spotlight,
     setCharacter,
@@ -216,6 +244,8 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
     setRelease,
     setRoadTo,
     clear,
+    clearFilters,
+    filterCount,
     isActive: isSpotlightActive(spotlight),
   };
 }

@@ -19,6 +19,7 @@ export function StudioPicker({ titles, value, onChange }: StudioPickerProps) {
 
   return (
     <ValuePicker
+      label="Studio"
       icon={<Building2 className="size-3.5" />}
       title="Follow a studio"
       description="Everything outside it leaves the wall."

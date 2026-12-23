@@ -4,18 +4,21 @@ import { CatalogProvider } from "./providers/CatalogProvider";
 import { WatchedProvider } from "@/features/watched/components/WatchedProvider";
 import { SpoilerProvider } from "@/features/spoilers/components/SpoilerProvider";
 import { SpoilerPrompt } from "@/features/spoilers/components/SpoilerPrompt";
+import { ThemeProvider } from "@/features/theme/ThemeProvider";
 
 export function AppLayout() {
   return (
-    <CatalogProvider>
-      <WatchedProvider>
-        <SpoilerProvider>
-          <TooltipProvider delayDuration={200}>
-            <Outlet />
-            <SpoilerPrompt />
-          </TooltipProvider>
-        </SpoilerProvider>
-      </WatchedProvider>
-    </CatalogProvider>
+    <ThemeProvider>
+      <CatalogProvider>
+        <WatchedProvider>
+          <SpoilerProvider>
+            <TooltipProvider delayDuration={200}>
+              <Outlet />
+              <SpoilerPrompt />
+            </TooltipProvider>
+          </SpoilerProvider>
+        </WatchedProvider>
+      </CatalogProvider>
+    </ThemeProvider>
   );
 }

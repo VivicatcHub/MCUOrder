@@ -47,16 +47,26 @@ import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
 import { BrandLoader, BrandLogo } from "@/components/brand-logo";
 import { cn } from "@/shared/lib/utils";
+import { ThemePicker } from "@/features/theme/ThemePicker";
+import type { ReactNode } from "react";
 
 const FULL_CAST = "cast";
 
+function SectionTitle({ children }: { children: ReactNode }) {
+  return (
+    <h2 className="text-lg font-semibold uppercase tracking-wide text-foreground">
+      {children}
+    </h2>
+  );
+}
+
 function Fact({ label, value }: { label: string; value: string | null }) {
   return (
-    <div>
-      <dt className="text-xs uppercase tracking-wide text-muted-foreground">
+    <div className="border-l border-border pl-3">
+      <dt className="font-display text-xs font-semibold uppercase tracking-[0.12em] text-muted-foreground">
         {label}
       </dt>
-      <dd className="mt-0.5 text-sm font-medium">
+      <dd className="mt-0.5 text-base font-medium tabular-nums">
         {value ?? <span className="text-muted-foreground">Not announced</span>}
       </dd>
     </div>
@@ -119,13 +129,15 @@ export function TitleDetailsPage() {
 
   return (
     <div className="min-h-dvh">
-      <div
-        className="relative border-b"
-        style={{
-          background: `linear-gradient(180deg, ${title.franchise.accent}33 0%, transparent 100%)`,
-        }}
-      >
-        <div className="mx-auto max-w-5xl px-4 py-6 sm:px-6 sm:py-8">
+      <div className="relative overflow-hidden border-b">
+        <div aria-hidden className="absolute inset-0">
+          <PosterArt
+            title={title}
+            className="scale-110 opacity-60 blur-3xl saturate-150"
+          />
+          <span className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/75 to-background" />
+        </div>
+        <div className="relative mx-auto max-w-5xl px-4 py-6 sm:px-6 sm:py-8">
           <div className="mb-4 flex items-center justify-between">
             <Button
               variant="ghost"
@@ -138,6 +150,7 @@ export function TitleDetailsPage() {
             </Button>
             <div className="flex items-center gap-3">
               <FeedbackButton context={{ entry: title.title }} />
+              <ThemePicker />
               <Link
                 to="/"
                 className="flex items-center gap-2 rounded-full pr-1 text-sm font-bold tracking-tight transition-opacity hover:opacity-80"
@@ -150,7 +163,7 @@ export function TitleDetailsPage() {
 
           <div className="flex flex-col gap-6 md:flex-row md:gap-8">
             <div className="w-32 shrink-0 sm:w-40 md:w-64">
-              <div className="aspect-[2/3] overflow-hidden rounded-2xl border shadow-2xl">
+              <div className="aspect-[2/3] overflow-hidden rounded-[6px] border shadow-2xl">
                 <PosterArt title={title} />
               </div>
             </div>
@@ -173,7 +186,7 @@ export function TitleDetailsPage() {
                 <Badge variant="outline">{title.studio}</Badge>
               </div>
 
-              <h1 className="mt-3 text-2xl font-bold tracking-tight text-balance sm:text-3xl">
+              <h1 className="mt-3 text-4xl font-bold leading-[0.95] tracking-tight text-balance sm:text-6xl">
                 {title.title}
               </h1>
               <p className="mt-2 max-w-2xl text-sm text-muted-foreground sm:text-base">
@@ -184,7 +197,7 @@ export function TitleDetailsPage() {
                 <Button
                   className={cn(
                     "w-full sm:w-auto",
-                    watched && "bg-watched text-black hover:bg-watched/90",
+                    watched && "bg-watched text-on-watched hover:bg-watched/90",
                   )}
                   variant={watched ? "default" : "outline"}
                   onClick={() => toggle(title.id)}
@@ -238,7 +251,7 @@ export function TitleDetailsPage() {
         </dl>
 
         {title.loreNote && (
-          <p className="mt-6 rounded-lg border-l-2 border-primary/60 bg-card/60 px-4 py-3 text-sm text-muted-foreground">
+          <p className="mt-6 rounded-[5px] border bg-card/60 px-4 py-3 text-sm text-muted-foreground">
             {title.loreNote}
           </p>
         )}
@@ -247,21 +260,21 @@ export function TitleDetailsPage() {
           <>
             <Separator className="my-8" />
             <section>
-              <h2 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
+              <SectionTitle>
                 {title.franchise.name}, in story order
-              </h2>
+              </SectionTitle>
               <ol className="mt-3 grid gap-1.5">
                 {siblings.map((sibling) => (
                   <li key={sibling.id}>
                     <Link
                       to={`/title/${sibling.id}`}
                       className={cn(
-                        "flex min-h-11 items-baseline gap-3 rounded-lg px-3 py-2 text-sm transition-colors hover:bg-accent",
+                        "flex min-h-11 items-baseline gap-3 rounded-[5px] px-3 py-2 text-[15px] transition-colors hover:bg-accent",
                         sibling.id === title.id && "bg-accent font-medium",
                       )}
                     >
-                      <span className="w-5 shrink-0 tabular-nums text-muted-foreground">
-                        #{sibling.franchiseIndex}
+                      <span className="w-7 shrink-0 font-display text-base font-bold tabular-nums text-muted-foreground">
+                        {`#${sibling.franchiseIndex}`}
                       </span>
                       <span className="min-w-0 flex-1 truncate">
                         {sibling.title}
@@ -288,9 +301,7 @@ export function TitleDetailsPage() {
         <Separator className="my-8" />
 
         <section>
-          <h2 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
-            Cast
-          </h2>
+          <SectionTitle>Cast</SectionTitle>
           {castHidden && (
             <div className="mt-3 flex flex-col items-center gap-3 rounded-xl border border-dashed bg-card/40 px-4 py-6 text-center">
               <EyeOff className="size-5 text-muted-foreground" />
@@ -315,38 +326,43 @@ export function TitleDetailsPage() {
 
           {!castHidden && principal.length === 0 && supporting.length === 0 && (
             <p className="mt-3 rounded-xl border border-dashed bg-card/40 px-4 py-6 text-center text-sm text-muted-foreground">
-              Cast in progress…
+              {title.animated
+                ? "Voice casts of animated titles are not listed."
+                : "Cast in progress…"}
             </p>
           )}
 
           {principal.length > 0 && (
-            <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+            <ul className="mt-4 grid grid-cols-3 gap-x-3 gap-y-4 sm:grid-cols-4 lg:grid-cols-6">
               {credits(principal).map(({ characterId, character, actor }) => (
-                <div
+                <li
                   key={`${characterId}-${actor?.id ?? "unknown"}`}
-                  className="flex items-center gap-3 rounded-xl border bg-card p-2"
+                  className="group/face min-w-0"
                 >
                   {actor ? (
                     <Link
                       to={`/?a=${actor.id}`}
                       onClick={() => setActor(actor.id)}
                       aria-label={`Follow ${actor.name}`}
-                      className="shrink-0 rounded-full transition-opacity hover:opacity-80"
+                      className="block w-full shrink-0 transition-transform duration-300 group-hover/face:-translate-y-0.5"
                     >
-                      <ActorAvatar actor={actor} className="size-16" />
+                      <ActorAvatar
+                        actor={actor}
+                        className="aspect-[3/4] h-auto w-full text-xl"
+                      />
                     </Link>
                   ) : (
                     <span
                       aria-hidden
-                      className="size-16 shrink-0 rounded-full border border-dashed"
+                      className="block aspect-[3/4] w-full shrink-0 rounded-[4px] border border-dashed"
                     />
                   )}
 
-                  <span className="min-w-0 flex-1 py-0.5">
+                  <span className="mt-2 block min-w-0 max-w-full">
                     <Link
                       to={`/?c=${characterId}`}
                       onClick={() => setCharacter(characterId)}
-                      className="block truncate text-sm font-medium transition-colors hover:text-primary"
+                      className="block truncate text-sm font-semibold leading-tight transition-colors hover:text-metal-ink"
                       title={
                         character.aka
                           ? `${character.name} — ${character.aka}`
@@ -364,7 +380,7 @@ export function TitleDetailsPage() {
                       <Link
                         to={`/?a=${actor.id}`}
                         onClick={() => setActor(actor.id)}
-                        className="block truncate text-xs text-muted-foreground transition-colors hover:text-primary"
+                        className="block truncate text-xs text-muted-foreground transition-colors hover:text-foreground"
                       >
                         {actor.name}
                       </Link>
@@ -374,9 +390,9 @@ export function TitleDetailsPage() {
                       </span>
                     )}
                   </span>
-                </div>
+                </li>
               ))}
-            </div>
+            </ul>
           )}
 
           {supporting.length > 0 && showSupporting && (

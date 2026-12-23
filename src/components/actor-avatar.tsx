@@ -31,6 +31,7 @@ export function ActorAvatar({
   if (actor.photo) {
     return (
       <img
+        data-slot="avatar"
         src={actor.photo}
         alt=""
         loading="lazy"
@@ -45,6 +46,7 @@ export function ActorAvatar({
   return (
     <span
       aria-hidden
+      data-slot="avatar"
       className={cn(
         shape,
         "grid place-items-center text-[0.65em] font-semibold text-white/90",

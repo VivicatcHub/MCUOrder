@@ -4,7 +4,7 @@
 
 # Marvel Order
 
-**Every Marvel film and series on one wall, in release or story order.**
+**Every Marvel film and series, year by year, in release or story order.**
 
 [![Live site](https://img.shields.io/badge/live-mcu.fdh.lol-e23636?logo=vercel&logoColor=white)](https://mcu.fdh.lol)
 ![React](https://img.shields.io/badge/React_19-20232a?logo=react&logoColor=61dafb)
@@ -16,25 +16,27 @@
 </div>
 
 Marvel Order lays out the MCU, the Fox and Sony films, the Marvel Television
-shows and the animated series as one wall of posters you can pan and zoom. You can switch between
-release order and story order, filter the wall down to one character or actor,
-and tick off what you have already watched.
+shows and the animated series as annals: one run per year, numbered in the
+order you pick. You can switch between release order and story order, follow
+one character or actor, and tick off what you have already watched.
 
 <p align="center">
-  <img src="docs/screenshots/wall.png" alt="The wall: posters chained in release order" width="68%" />
-  <img src="docs/screenshots/reel.png" alt="The phone view: one vertical thread" width="22%" />
+  <img src="docs/screenshots/list.png" alt="The list, year by year, with the faces to follow and the selected title on the right" width="68%" />
+  <img src="docs/screenshots/phone.png" alt="The phone view in the light theme" width="22%" />
 </p>
 
 ## Features
 
-- 🧱 **Wall**: pan and zoom across the whole catalog. On a phone it becomes a vertical thread you scroll.
+- 📜 **Year by year**: every title numbered in the chosen order, grouped under its year. On wide screens, the title you point at opens on the right with its cast.
 - 🔀 **Two orders**: release date, or chronological (in-universe) order.
-- 🎯 **Filters**: follow a character or an actor (recasts included), or filter by studio, type, phase, universe, watched status, released or upcoming, or *Road to…* (what to watch before a given film).
+- 🧑 **Follow someone**: the faces most often in a lead part sit above the list, for characters or for actors (recasts included). The last tile searches everyone else.
+- 🎯 **Filters**, in a side panel that the *Filters* button shows and hides: order, type, released or upcoming, watched status, *Road to…* (what to watch before a given film), phase, studio and universe. On wide screens the panel takes the place of the title preview; on a phone it slides in from the right.
 - 🔎 **Search** by title, franchise, phase, studio or year.
-- ✅ **Watched list**, stored in your browser.
+- ✅ **Watched list**, stored in your browser. The header counts what you have watched among the titles on screen, filters included, and a thin bar under it fills as you go.
 - 🙈 **Spoiler guard**: the newest live-action film and the newest Marvel Studios live-action series ask once whether you have seen them. Until you mark one as watched, its cast stays hidden and it is left out of character and actor filters. When a newer one comes out, the previous one is shown to everyone.
 - 🔗 **Shareable links**: every filter lives in the URL.
-- 💬 **Feedback**: report a mistake or suggest a missing title from the wall or any title page.
+- 💬 **Feedback**: report a mistake or suggest a missing title from the list or any title page.
+- 🌗 **Two themes**: **light** follows God Emperor Doom (white marble and gold), **dark** follows Doctor Doom (black and green). The theme follows your device until you pick one from the theme button; a link can carry `?theme=light` or `?theme=dark`.
 
 <p align="center">
   <img src="docs/screenshots/title.png" alt="A title page with its franchise order and cast" width="80%" />
@@ -81,8 +83,9 @@ cp .env.example .env   # then set TMDB_API_KEY (or TMDB_ACCESS_TOKEN)
 
 > [!NOTE]
 > Animated titles carry `"animated": true` in `titles.json` (`catalog:add` sets
-> it from TMDB's Animation genre). The spoiler guard skips them, so check the
-> flag by hand when you add a cartoon.
+> it from TMDB's Animation genre). The spoiler guard skips them, and
+> `catalog:cast` leaves their cast empty, so voice actors stay out of the faces
+> and the filters. Check the flag by hand when you add a cartoon.
 
 > [!WARNING]
 > The in-universe dates (`loreStart` / `loreEnd`) are not a TMDB fact. The
