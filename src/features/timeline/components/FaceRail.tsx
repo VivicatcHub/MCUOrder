@@ -24,6 +24,7 @@ import {
   principalCharacterIds,
 } from "@/domain/services/billing";
 import { PortraitAvatar } from "@/components/portrait-avatar";
+import { HoverZoom } from "@/features/image-zoom/HoverZoom";
 import { cn } from "@/shared/lib/utils";
 import {
   PersonSearch,
@@ -308,12 +309,21 @@ export function FaceRail({
                       : "bg-border group-hover:bg-metal/60",
                   )}
                 >
-                  <PortraitAvatar
-                    image={face.image}
-                    actor={face.actor}
-                    name={face.name}
-                    className="h-[4.5rem] w-[3.75rem] border-0"
-                  />
+                  <HoverZoom
+                    src={face.image ?? face.actor?.photo}
+                    label={
+                      face.caption
+                        ? `${face.name} · ${face.caption}`
+                        : face.name
+                    }
+                  >
+                    <PortraitAvatar
+                      image={face.image}
+                      actor={face.actor}
+                      name={face.name}
+                      className="h-[4.5rem] w-[3.75rem] border-0"
+                    />
+                  </HoverZoom>
                   <span
                     aria-label={`${face.count} titles`}
                     className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 rounded-[3px] bg-background px-1 font-display text-[10px] font-bold leading-[1.35] tabular-nums text-metal-ink"

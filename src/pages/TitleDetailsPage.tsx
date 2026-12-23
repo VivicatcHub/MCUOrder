@@ -41,7 +41,11 @@ import { useSpoilers } from "@/features/spoilers/hooks/spoiler-context";
 import { FeedbackButton } from "@/features/feedback/components/FeedbackButton";
 import { feedbackUrl } from "@/shared/lib/feedback";
 import { PosterArt } from "@/components/poster-art";
-import { ActorAvatar } from "@/components/actor-avatar";
+import { PortraitAvatar } from "@/components/portrait-avatar";
+import { CastLensToggle } from "@/features/cast/CastLensToggle";
+import { useCastLens } from "@/features/cast/cast-lens";
+import { usePortraits } from "@/features/cast/use-portraits";
+import { HoverZoom } from "@/features/image-zoom/HoverZoom";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
@@ -80,6 +84,8 @@ export function TitleDetailsPage() {
   const { isWatched, toggle } = useWatched();
   const { isHidden } = useSpoilers();
   const { setCharacter, setActor } = useSpotlight();
+  const [lens] = useCastLens();
+  const portraitOf = usePortraits();
   const [searchParams] = useSearchParams();
   const showSupporting = searchParams.get(FULL_CAST) === "1";
 
@@ -163,9 +169,11 @@ export function TitleDetailsPage() {
 
           <div className="flex flex-col gap-6 md:flex-row md:gap-8">
             <div className="w-32 shrink-0 sm:w-40 md:w-64">
-              <div className="aspect-[2/3] overflow-hidden rounded-[6px] border shadow-2xl">
-                <PosterArt title={title} />
-              </div>
+              <HoverZoom src={title.poster} label={title.title}>
+                <div className="aspect-[2/3] overflow-hidden rounded-[6px] border shadow-2xl">
+                  <PosterArt title={title} />
+                </div>
+              </HoverZoom>
             </div>
 
             <div className="min-w-0 flex-1">
@@ -301,7 +309,12 @@ export function TitleDetailsPage() {
         <Separator className="my-8" />
 
         <section>
-          <SectionTitle>Cast</SectionTitle>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <SectionTitle>Cast</SectionTitle>
+            {!castHidden && (principal.length > 0 || supporting.length > 0) && (
+              <CastLensToggle />
+            )}
+          </div>
           {castHidden && (
             <div className="mt-3 flex flex-col items-center gap-3 rounded-xl border border-dashed bg-card/40 px-4 py-6 text-center">
               <EyeOff className="size-5 text-muted-foreground" />
@@ -340,17 +353,26 @@ export function TitleDetailsPage() {
                   className="group/face min-w-0"
                 >
                   {actor ? (
-                    <Link
-                      to={`/?a=${actor.id}`}
-                      onClick={() => setActor(actor.id)}
-                      aria-label={`Follow ${actor.name}`}
-                      className="block w-full shrink-0 transition-transform duration-300 group-hover/face:-translate-y-0.5"
+                    <HoverZoom
+                      src={
+                        portraitOf(lens, characterId, actor.id) ?? actor.photo
+                      }
+                      label={`${character.name} · ${actor.name}`}
                     >
-                      <ActorAvatar
-                        actor={actor}
-                        className="aspect-[3/4] h-auto w-full text-xl"
-                      />
-                    </Link>
+                      <Link
+                        to={`/?a=${actor.id}`}
+                        onClick={() => setActor(actor.id)}
+                        aria-label={`Follow ${actor.name}`}
+                        className="block w-full shrink-0 transition-transform duration-300 group-hover/face:-translate-y-0.5"
+                      >
+                        <PortraitAvatar
+                          image={portraitOf(lens, characterId, actor.id)}
+                          actor={actor}
+                          name={character.name}
+                          className="aspect-[3/4] h-auto w-full text-xl"
+                        />
+                      </Link>
+                    </HoverZoom>
                   ) : (
                     <span
                       aria-hidden
@@ -408,7 +430,20 @@ export function TitleDetailsPage() {
                       className="flex items-center gap-2 rounded-lg border bg-card/60 p-1.5"
                     >
                       {actor ? (
-                        <ActorAvatar actor={actor} className="size-9" />
+                        <HoverZoom
+                          src={
+                            portraitOf(lens, characterId, actor.id) ??
+                            actor.photo
+                          }
+                          label={`${character.name} · ${actor.name}`}
+                        >
+                          <PortraitAvatar
+                            image={portraitOf(lens, characterId, actor.id)}
+                            actor={actor}
+                            name={character.name}
+                            className="size-9"
+                          />
+                        </HoverZoom>
                       ) : (
                         <span
                           aria-hidden
