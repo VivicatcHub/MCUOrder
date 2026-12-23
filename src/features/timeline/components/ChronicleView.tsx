@@ -28,7 +28,7 @@ import { ActorAvatar } from "@/components/actor-avatar";
 import { useMediaQuery } from "@/shared/hooks/use-media-query";
 import { groupByYear } from "../lib/eras";
 import { ChronicleDossier } from "./ChronicleDossier";
-import { HoverZoom } from "@/features/image-zoom/HoverZoom";
+import { ImageZoom } from "@/features/image-zoom/ImageZoom";
 
 const HIGHLIGHT_MS = 2600;
 
@@ -107,7 +107,7 @@ const ChronicleRow = memo(function ChronicleRow({
         {String(position).padStart(2, "0")}
       </span>
 
-      <HoverZoom src={title.poster} label={title.title}>
+      <ImageZoom src={title.poster} label={title.title}>
         <Link
           to={`/title/${title.id}`}
           tabIndex={-1}
@@ -127,7 +127,7 @@ const ChronicleRow = memo(function ChronicleRow({
             className={cn(upcoming && !watched && "saturate-50")}
           />
         </Link>
-      </HoverZoom>
+      </ImageZoom>
 
       <div className="min-w-0 py-0.5">
         <Link

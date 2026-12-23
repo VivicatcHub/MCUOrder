@@ -45,7 +45,7 @@ import { PortraitAvatar } from "@/components/portrait-avatar";
 import { CastLensToggle } from "@/features/cast/CastLensToggle";
 import { useCastLens } from "@/features/cast/cast-lens";
 import { usePortraits } from "@/features/cast/use-portraits";
-import { HoverZoom } from "@/features/image-zoom/HoverZoom";
+import { ImageZoom } from "@/features/image-zoom/ImageZoom";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
@@ -169,11 +169,11 @@ export function TitleDetailsPage() {
 
           <div className="flex flex-col gap-6 md:flex-row md:gap-8">
             <div className="w-32 shrink-0 sm:w-40 md:w-64">
-              <HoverZoom src={title.poster} label={title.title}>
+              <ImageZoom src={title.poster} label={title.title}>
                 <div className="aspect-[2/3] overflow-hidden rounded-[6px] border shadow-2xl">
                   <PosterArt title={title} />
                 </div>
-              </HoverZoom>
+              </ImageZoom>
             </div>
 
             <div className="min-w-0 flex-1">
@@ -353,7 +353,7 @@ export function TitleDetailsPage() {
                   className="group/face min-w-0"
                 >
                   {actor ? (
-                    <HoverZoom
+                    <ImageZoom
                       src={imageFor(lens, characterId) ?? actor.photo}
                       also={zoomAlso(lens, characterId)}
                       label={`${character.name} · ${actor.name}`}
@@ -371,7 +371,7 @@ export function TitleDetailsPage() {
                           className="aspect-[3/4] h-auto w-full text-xl"
                         />
                       </Link>
-                    </HoverZoom>
+                    </ImageZoom>
                   ) : (
                     <span
                       aria-hidden
@@ -429,7 +429,7 @@ export function TitleDetailsPage() {
                       className="flex items-center gap-2 rounded-lg border bg-card/60 p-1.5"
                     >
                       {actor ? (
-                        <HoverZoom
+                        <ImageZoom
                           src={imageFor(lens, characterId) ?? actor.photo}
                           also={zoomAlso(lens, characterId)}
                           label={`${character.name} · ${actor.name}`}
@@ -440,7 +440,7 @@ export function TitleDetailsPage() {
                             name={character.name}
                             className="size-9"
                           />
-                        </HoverZoom>
+                        </ImageZoom>
                       ) : (
                         <span
                           aria-hidden

@@ -22,7 +22,7 @@ import { useSpotlight } from "@/features/spotlight/hooks/useSpotlight";
 import { CastLensToggle } from "@/features/cast/CastLensToggle";
 import { useCastLens } from "@/features/cast/cast-lens";
 import { usePortraits } from "@/features/cast/use-portraits";
-import { HoverZoom } from "@/features/image-zoom/HoverZoom";
+import { ImageZoom } from "@/features/image-zoom/ImageZoom";
 import { useSpoilers } from "@/features/spoilers/hooks/spoiler-context";
 import { PosterArt } from "@/components/poster-art";
 import { PortraitAvatar } from "@/components/portrait-avatar";
@@ -127,14 +127,14 @@ export function ChronicleDossier({
 
       <div className="relative -mt-32 px-5">
         <div className="flex items-end gap-4">
-          <HoverZoom src={title.poster} label={title.title}>
+          <ImageZoom src={title.poster} label={title.title}>
             <Link
               to={`/title/${title.id}`}
               className="block h-48 w-32 shrink-0 overflow-hidden rounded-[5px] border shadow-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/70"
             >
               <PosterArt title={title} />
             </Link>
-          </HoverZoom>
+          </ImageZoom>
           <div className="min-w-0 pb-1">
             <span className="block font-display text-[56px] font-extrabold leading-[0.8] tabular-nums text-metal-ink">
               {position}
@@ -220,7 +220,7 @@ export function ChronicleDossier({
                 const image = imageFor(lens, character.id);
                 return (
                   <li key={`${character.id}-${actor.id}`} className="min-w-0">
-                    <HoverZoom
+                    <ImageZoom
                       src={image ?? actor.photo}
                       also={zoomAlso(lens, character.id)}
                       label={`${character.name} · ${actor.name}`}
@@ -234,7 +234,7 @@ export function ChronicleDossier({
                           followed && "ring-2 ring-metal-strong",
                         )}
                       />
-                    </HoverZoom>
+                    </ImageZoom>
                     <p className="mt-1 truncate text-[11px] font-semibold leading-tight">
                       {character.name}
                     </p>

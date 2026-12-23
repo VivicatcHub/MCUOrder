@@ -1,7 +1,6 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
-import { Dialog as DialogPrimitive } from "radix-ui";
-
-const DELAY_MS = 2000;
+import { useState, type ReactNode } from "react";
+import { Maximize2 } from "lucide-react";
+import { ContextMenu, Dialog as DialogPrimitive } from "radix-ui";
 
 /** The biggest copy worth asking for: TMDB serves the cast at 185px wide. */
 function largeImage(src: string): string {
@@ -9,11 +8,11 @@ function largeImage(src: string): string {
 }
 
 /**
- * Rest the mouse on the picture for two seconds and it opens almost full
- * screen over a blurred page. A click or Escape closes it. Touch screens
- * never trigger it: a long press is not a hover.
+ * A right-click on the picture (a long press on a touch screen) opens a
+ * small menu instead of the browser's; its one item shows the picture
+ * almost full screen over a blurred page. A click or Escape closes it.
  */
-export function HoverZoom({
+export function ImageZoom({
   src,
   also,
   label,
@@ -26,26 +25,32 @@ export function HoverZoom({
   children: ReactNode;
 }) {
   const [open, setOpen] = useState(false);
-  const timer = useRef<number | undefined>(undefined);
-  const cancel = () => window.clearTimeout(timer.current);
-  useEffect(() => cancel, []);
 
   if (!src) return children;
 
   return (
     <>
-      <span
-        className="contents"
-        onPointerEnter={(event) => {
-          if (event.pointerType !== "mouse") return;
-          cancel();
-          timer.current = window.setTimeout(() => setOpen(true), DELAY_MS);
-        }}
-        onPointerLeave={cancel}
-        onPointerDown={cancel}
-      >
-        {children}
-      </span>
+      <ContextMenu.Root>
+        <ContextMenu.Trigger asChild>
+          <span className="contents">{children}</span>
+        </ContextMenu.Trigger>
+        <ContextMenu.Portal>
+          <ContextMenu.Content className="z-50 min-w-44 rounded-[6px] border bg-popover p-1 text-popover-foreground shadow-xl outline-none data-[state=open]:animate-in data-[state=open]:fade-in-0 data-[state=open]:zoom-in-95">
+            <ContextMenu.Label className="truncate px-2 pb-1 pt-1.5 text-[11px] text-muted-foreground">
+              {label}
+            </ContextMenu.Label>
+            <ContextMenu.Item
+              // Let the menu close and hand focus back before the viewer takes it.
+              onSelect={() => window.setTimeout(() => setOpen(true), 0)}
+              className="flex h-8 cursor-default select-none items-center gap-2 rounded-[4px] px-2 text-sm outline-none data-[highlighted]:bg-accent data-[highlighted]:text-accent-foreground"
+            >
+              <Maximize2 className="size-4" />
+              View full screen
+            </ContextMenu.Item>
+          </ContextMenu.Content>
+        </ContextMenu.Portal>
+      </ContextMenu.Root>
+
       <DialogPrimitive.Root open={open} onOpenChange={setOpen}>
         <DialogPrimitive.Portal>
           <DialogPrimitive.Overlay className="fixed inset-0 z-50 bg-background/45 backdrop-blur-md data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:animate-in data-[state=open]:fade-in-0" />

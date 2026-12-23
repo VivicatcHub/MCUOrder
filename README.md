@@ -30,8 +30,8 @@ one character or actor, and tick off what you have already watched.
 - 📜 **Year by year**: every title numbered in the chosen order, grouped under its year. On wide screens, the title you point at opens on the right with its cast.
 - 🔀 **Two orders**: release date, or chronological (in-universe) order.
 - 🧑 **Follow someone**: the faces most often in a lead part sit above the list, for characters or for actors (recasts included). The last tile searches everyone else. Characters from *Avengers: Doomsday* show their comics art, from the Marvel Database; the others show the actor who played them most.
-- 🔗 **Follow a pair**: one character as played by one actor, such as Johnny Storm by Chris Evans rather than by Joseph Quinn. A pair shows the actor; resting the mouse on it opens the actor beside the character's comics art. The link carries both, as in `?c=johnny_storm&a=chris_evans`.
-- 🔍 **Look closer**: rest the mouse two seconds on a face or a poster and it opens almost full screen. Each cast has its own Characters / Actors / Pairs switch, and whoever you follow comes first in it.
+- 🔗 **Follow a pair**: one character as played by one actor, such as Johnny Storm by Chris Evans rather than by Joseph Quinn. A pair shows the actor; viewed full screen, it shows the actor beside the character's comics art. The link carries both, as in `?c=johnny_storm&a=chris_evans`.
+- 🔍 **Look closer**: right-click a face or a poster (long press on a phone) and pick *View full screen*. Each cast has its own Characters / Actors / Pairs switch, and whoever you follow comes first in it.
 - 🎯 **Filters**, in a side panel that the *Filters* button shows and hides: order, type, released or upcoming, watched status, *Road to…* (what to watch before a given film), phase, studio and universe. On wide screens the panel takes the place of the title preview; on a phone it slides in from the right.
 - 🔎 **Search** by title, franchise, phase, studio or year.
 - ✅ **Watched list**, stored in your browser. The header counts what you have watched among the titles on screen, filters included, and a thin bar under it fills as you go.
