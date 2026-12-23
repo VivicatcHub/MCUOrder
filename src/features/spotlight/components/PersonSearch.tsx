@@ -19,15 +19,9 @@ import type {
   Character,
   CharacterId,
   CharacterPortrait,
-  PairPortrait,
   Title,
 } from "@/domain/entities/title";
-import {
-  indexPairPortraits,
-  pairKey,
-  pairTallies,
-  type Pair,
-} from "@/domain/services/pair-filter";
+import { pairKey, pairTallies, type Pair } from "@/domain/services/pair-filter";
 import { appearanceCounts } from "@/domain/services/character-filter";
 import {
   actorAppearanceCounts,
@@ -53,7 +47,6 @@ interface PersonSearchProps {
   actors: readonly Actor[];
   titles: readonly Title[];
   billingOverrides: readonly BillingOverride[];
-  pairPortraits: readonly PairPortrait[];
   characterPortraits: readonly CharacterPortrait[];
   characterId: CharacterId | null;
   actorId: ActorId | null;
@@ -91,7 +84,6 @@ export function PersonSearch({
   actors,
   titles,
   billingOverrides,
-  pairPortraits,
   characterPortraits,
   characterId,
   actorId,
@@ -131,7 +123,6 @@ export function PersonSearch({
     if (lens === "pair") {
       const characterById = new Map(characters.map((c) => [c.id, c]));
       const actorById = new Map(actors.map((a) => [a.id, a]));
-      const portraits = indexPairPortraits(pairPortraits);
       return pairTallies(titles, 0)
         .filter(
           (pair) =>
@@ -153,7 +144,7 @@ export function PersonSearch({
               appearances: pair.count,
               actor,
               pair: { characterId: pair.characterId, actorId: pair.actorId },
-              image: portraits.get(key)?.image ?? null,
+              image: null,
             },
           ];
         })
@@ -210,7 +201,6 @@ export function PersonSearch({
     titles,
     billingOverrides,
     characterNames,
-    pairPortraits,
     characterPortraits,
   ]);
 

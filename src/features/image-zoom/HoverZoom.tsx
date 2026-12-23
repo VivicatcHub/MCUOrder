@@ -15,10 +15,13 @@ function largeImage(src: string): string {
  */
 export function HoverZoom({
   src,
+  also,
   label,
   children,
 }: {
   src: string | null | undefined;
+  /** A second picture shown beside the first, such as the comics art. */
+  also?: string | null;
   label: string;
   children: ReactNode;
 }) {
@@ -55,12 +58,23 @@ export function HoverZoom({
               {label}
             </DialogPrimitive.Title>
             <figure className="flex max-h-full flex-col items-center gap-3">
-              <img
-                src={largeImage(src)}
-                alt={label}
-                draggable={false}
-                className="max-h-[86vh] max-w-[92vw] rounded-md border bg-white object-contain shadow-2xl"
-              />
+              <div className="flex items-center gap-4">
+                {[src, also].map((image, index) =>
+                  image ? (
+                    <img
+                      key={index}
+                      src={largeImage(image)}
+                      alt={index === 0 ? label : ""}
+                      draggable={false}
+                      className={
+                        also
+                          ? "max-h-[84vh] max-w-[45vw] rounded-md border bg-white object-contain shadow-2xl"
+                          : "max-h-[86vh] max-w-[92vw] rounded-md border bg-white object-contain shadow-2xl"
+                      }
+                    />
+                  ) : null,
+                )}
+              </div>
               <figcaption className="rounded-[4px] bg-background/80 px-2 py-0.5 text-sm font-semibold">
                 {label}
               </figcaption>

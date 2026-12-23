@@ -85,7 +85,7 @@ export function TitleDetailsPage() {
   const { isHidden } = useSpoilers();
   const { setCharacter, setActor } = useSpotlight();
   const [lens] = useCastLens();
-  const portraitOf = usePortraits();
+  const { imageFor, zoomAlso } = usePortraits();
   const [searchParams] = useSearchParams();
   const showSupporting = searchParams.get(FULL_CAST) === "1";
 
@@ -354,9 +354,8 @@ export function TitleDetailsPage() {
                 >
                   {actor ? (
                     <HoverZoom
-                      src={
-                        portraitOf(lens, characterId, actor.id) ?? actor.photo
-                      }
+                      src={imageFor(lens, characterId) ?? actor.photo}
+                      also={zoomAlso(lens, characterId)}
                       label={`${character.name} · ${actor.name}`}
                     >
                       <Link
@@ -366,7 +365,7 @@ export function TitleDetailsPage() {
                         className="block w-full shrink-0 transition-transform duration-300 group-hover/face:-translate-y-0.5"
                       >
                         <PortraitAvatar
-                          image={portraitOf(lens, characterId, actor.id)}
+                          image={imageFor(lens, characterId)}
                           actor={actor}
                           name={character.name}
                           className="aspect-[3/4] h-auto w-full text-xl"
@@ -431,14 +430,12 @@ export function TitleDetailsPage() {
                     >
                       {actor ? (
                         <HoverZoom
-                          src={
-                            portraitOf(lens, characterId, actor.id) ??
-                            actor.photo
-                          }
+                          src={imageFor(lens, characterId) ?? actor.photo}
+                          also={zoomAlso(lens, characterId)}
                           label={`${character.name} · ${actor.name}`}
                         >
                           <PortraitAvatar
-                            image={portraitOf(lens, characterId, actor.id)}
+                            image={imageFor(lens, characterId)}
                             actor={actor}
                             name={character.name}
                             className="size-9"

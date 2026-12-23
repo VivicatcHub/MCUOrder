@@ -7,15 +7,9 @@ import type {
   Character,
   CharacterId,
   CharacterPortrait,
-  PairPortrait,
   Title,
 } from "@/domain/entities/title";
-import {
-  indexPairPortraits,
-  pairKey,
-  pairTallies,
-  type Pair,
-} from "@/domain/services/pair-filter";
+import { pairKey, pairTallies, type Pair } from "@/domain/services/pair-filter";
 import { appearanceCounts } from "@/domain/services/character-filter";
 import { actorAppearanceCounts } from "@/domain/services/actor-filter";
 import {
@@ -56,7 +50,6 @@ interface FaceRailProps {
   characters: readonly Character[];
   actors: readonly Actor[];
   billingOverrides: readonly BillingOverride[];
-  pairPortraits: readonly PairPortrait[];
   characterPortraits: readonly CharacterPortrait[];
   characterId: CharacterId | null;
   actorId: ActorId | null;
@@ -76,6 +69,8 @@ interface Face {
   pair: Pair | null;
   /** The part's own picture; the actor's photo stands in without one. */
   image: string | null;
+  /** Pairs: the comics art the zoom shows beside the actor. */
+  also: string | null;
 }
 
 /** Which tile is lit in each lens: a pair lights only the Pairs lens. */
@@ -111,7 +106,6 @@ export function FaceRail({
   characters,
   actors,
   billingOverrides,
-  pairPortraits,
   characterPortraits,
   characterId,
   actorId,
@@ -129,12 +123,14 @@ export function FaceRail({
     const overrides = indexBillingOverrides(billingOverrides, titles);
     const actorById = new Map(actors.map((actor) => [actor.id, actor]));
     const leads = leadCounts(titles);
+    const comics = new Map(
+      characterPortraits.map((portrait) => [portrait.characterId, portrait]),
+    );
 
     if (lens === "pair") {
       const principalCharacters = principalCharacterIds(titles, overrides);
       const principalActors = principalActorIds(titles, overrides);
       const characterById = new Map(characters.map((c) => [c.id, c]));
-      const portraits = indexPairPortraits(pairPortraits);
       return pairTallies(titles, LEAD_BILLING)
         .filter(
           (pair) =>
@@ -155,7 +151,8 @@ export function FaceRail({
               lead: pair.lead,
               actor,
               pair: { characterId: pair.characterId, actorId: pair.actorId },
-              image: portraits.get(key)?.image ?? null,
+              image: null,
+              also: comics.get(pair.characterId)?.image ?? null,
             },
           ];
         })
@@ -176,15 +173,13 @@ export function FaceRail({
           actor,
           pair: null,
           image: null,
+          also: null,
         }))
         .sort(byLead);
     }
 
     const principal = principalCharacterIds(titles, overrides);
     const counts = appearanceCounts(titles);
-    const comics = new Map(
-      characterPortraits.map((portrait) => [portrait.characterId, portrait]),
-    );
     // The face of a character is whoever played them most often.
     const playedBy = new Map<CharacterId, Map<ActorId, number>>();
     for (const title of titles) {
@@ -213,17 +208,10 @@ export function FaceRail({
         actor: faceOf(character.id),
         pair: null,
         image: comics.get(character.id)?.image ?? null,
+        also: null,
       }))
       .sort(byLead);
-  }, [
-    lens,
-    titles,
-    characters,
-    actors,
-    billingOverrides,
-    pairPortraits,
-    characterPortraits,
-  ]);
+  }, [lens, titles, characters, actors, billingOverrides, characterPortraits]);
 
   // Someone picked from the search may rank lower: they still lead the rail.
   const shown = useMemo(() => {
@@ -311,6 +299,7 @@ export function FaceRail({
                 >
                   <HoverZoom
                     src={face.image ?? face.actor?.photo}
+                    also={face.also}
                     label={
                       face.caption
                         ? `${face.name} · ${face.caption}`
@@ -378,7 +367,6 @@ export function FaceRail({
         actors={actors}
         titles={titles}
         billingOverrides={billingOverrides}
-        pairPortraits={pairPortraits}
         characterPortraits={characterPortraits}
         characterId={characterId}
         actorId={actorId}

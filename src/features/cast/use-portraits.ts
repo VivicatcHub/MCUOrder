@@ -1,17 +1,17 @@
 import { useCallback, useMemo } from "react";
 import { useCatalog } from "@/app/providers/catalog-context";
-import type { ActorId, CharacterId } from "@/domain/entities/title";
-import { indexPairPortraits, pairKey } from "@/domain/services/pair-filter";
+import type { CharacterId } from "@/domain/entities/title";
 import type { CastLens } from "./cast-lens";
 
 /**
- * The picture a credit shows in a lens: the comics art, or the actor in the
- * part. Null means the actor's own photo.
+ * Pictures for a credit. `imageFor`: what the tile shows in a lens, the
+ * comics art for Characters, null (the actor's photo) otherwise. `zoomAlso`:
+ * the second picture the zoom shows beside the first, the comics art for Pairs.
  */
 export function usePortraits() {
   const { catalog } = useCatalog();
 
-  const characters = useMemo(
+  const comics = useMemo(
     () =>
       new Map(
         (catalog?.characterPortraits ?? []).map((portrait) => [
@@ -21,18 +21,17 @@ export function usePortraits() {
       ),
     [catalog],
   );
-  const pairs = useMemo(
-    () => indexPairPortraits(catalog?.pairPortraits ?? []),
-    [catalog],
+
+  const imageFor = useCallback(
+    (lens: CastLens, characterId: CharacterId) =>
+      lens === "character" ? (comics.get(characterId) ?? null) : null,
+    [comics],
+  );
+  const zoomAlso = useCallback(
+    (lens: CastLens, characterId: CharacterId) =>
+      lens === "pair" ? (comics.get(characterId) ?? null) : null,
+    [comics],
   );
 
-  return useCallback(
-    (lens: CastLens, characterId: CharacterId, actorId: ActorId | null) => {
-      if (lens === "character") return characters.get(characterId) ?? null;
-      if (lens === "pair" && actorId)
-        return pairs.get(pairKey(characterId, actorId))?.image ?? null;
-      return null;
-    },
-    [characters, pairs],
-  );
+  return { imageFor, zoomAlso };
 }

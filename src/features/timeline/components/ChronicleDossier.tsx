@@ -60,7 +60,7 @@ export function ChronicleDossier({
   const hidden = isHidden(title.id);
   const { spotlight } = useSpotlight();
   const [lens] = useCastLens();
-  const portraitOf = usePortraits();
+  const { imageFor, zoomAlso } = usePortraits();
 
   const recurring = useMemo(
     () => (catalog ? recurringCharacterIds(catalog.titles) : new Set<string>()),
@@ -217,11 +217,12 @@ export function ChronicleDossier({
           ) : (
             <ul className="mt-2 grid grid-cols-4 gap-2">
               {faces.map(({ character, actor, followed }) => {
-                const image = portraitOf(lens, character.id, actor.id);
+                const image = imageFor(lens, character.id);
                 return (
                   <li key={`${character.id}-${actor.id}`} className="min-w-0">
                     <HoverZoom
                       src={image ?? actor.photo}
+                      also={zoomAlso(lens, character.id)}
                       label={`${character.name} · ${actor.name}`}
                     >
                       <PortraitAvatar

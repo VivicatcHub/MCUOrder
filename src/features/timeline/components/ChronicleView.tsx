@@ -28,6 +28,7 @@ import { ActorAvatar } from "@/components/actor-avatar";
 import { useMediaQuery } from "@/shared/hooks/use-media-query";
 import { groupByYear } from "../lib/eras";
 import { ChronicleDossier } from "./ChronicleDossier";
+import { HoverZoom } from "@/features/image-zoom/HoverZoom";
 
 const HIGHLIGHT_MS = 2600;
 
@@ -106,24 +107,27 @@ const ChronicleRow = memo(function ChronicleRow({
         {String(position).padStart(2, "0")}
       </span>
 
-      <Link
-        to={`/title/${title.id}`}
-        tabIndex={-1}
-        aria-hidden
-        className={cn(
-          "relative block aspect-[2/3] w-full overflow-hidden rounded-[3px] border",
-          watched
-            ? "border-watched"
-            : upcoming
-              ? "border-dashed"
-              : "border-border",
-        )}
-      >
-        <PosterArt
-          title={title}
-          className={cn(upcoming && !watched && "saturate-50")}
-        />
-      </Link>
+      <HoverZoom src={title.poster} label={title.title}>
+        <Link
+          to={`/title/${title.id}`}
+          tabIndex={-1}
+          aria-hidden
+          className={cn(
+            // Above the row-wide link layer, so the pointer reaches the poster.
+            "relative z-[1] block aspect-[2/3] w-full overflow-hidden rounded-[3px] border",
+            watched
+              ? "border-watched"
+              : upcoming
+                ? "border-dashed"
+                : "border-border",
+          )}
+        >
+          <PosterArt
+            title={title}
+            className={cn(upcoming && !watched && "saturate-50")}
+          />
+        </Link>
+      </HoverZoom>
 
       <div className="min-w-0 py-0.5">
         <Link
