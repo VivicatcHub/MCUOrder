@@ -62,9 +62,10 @@ if (positionals.length > 0) {
     return title;
   });
 } else if (flags.has("all")) {
-  targets = titles;
+  // Animated titles carry no cast: voice credits would put voice actors on the wall.
+  targets = titles.filter((title) => !title.animated);
 } else {
-  targets = titles.filter((title) => title.cast.length === 0);
+  targets = titles.filter((title) => title.cast.length === 0 && !title.animated);
   if (targets.length === 0) {
     console.log(
       "Every entry already has a cast. Name the ones to re-sync, or pass --all.",

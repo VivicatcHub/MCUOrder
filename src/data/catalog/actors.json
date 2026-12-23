@@ -44898,12 +44898,6 @@
     "tmdbId": 4252426
   },
   {
-    "id": "tom_kane",
-    "name": "Tom Kane",
-    "photo": "https://image.tmdb.org/t/p/w185/sq49aVP56G50Nr5kCL7Ove6Z9jE.jpg",
-    "tmdbId": 71535
-  },
-  {
     "id": "erin_moriarty",
     "name": "Erin Moriarty",
     "photo": "https://image.tmdb.org/t/p/w185/2tFblvjBRUYwcVT1V1i79Ppd6wG.jpg",
@@ -46234,30 +46228,6 @@
     "name": "Jose Angel Diaz",
     "photo": "https://image.tmdb.org/t/p/w185/8IdIP2GtcH8DqlbbTsFzYzYEbnJ.jpg",
     "tmdbId": 4037947
-  },
-  {
-    "id": "julianne_grossman",
-    "name": "Julianne Grossman",
-    "photo": "https://image.tmdb.org/t/p/w185/cPnaCpQEoUkJVlIyFYzibsGjtb7.jpg",
-    "tmdbId": 113904
-  },
-  {
-    "id": "bowen_yang",
-    "name": "Bowen Yang",
-    "photo": "https://image.tmdb.org/t/p/w185/qzjyaEe7jjLaKSmzQ2dmtcjyCpe.jpg",
-    "tmdbId": 1564920
-  },
-  {
-    "id": "cari_kabinoff",
-    "name": "Cari Kabinoff",
-    "photo": null,
-    "tmdbId": 3263713
-  },
-  {
-    "id": "jp_karliak",
-    "name": "JP Karliak",
-    "photo": "https://image.tmdb.org/t/p/w185/7Rc3n8KmKUaztqfsIpddO1a2ggn.jpg",
-    "tmdbId": 1541380
   },
   {
     "id": "pacino_khan",
