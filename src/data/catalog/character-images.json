@@ -228,5 +228,1585 @@
     "characterId": "wong",
     "image": "/characters/wong.webp",
     "source": "https://marvel.fandom.com/wiki/Wong_(Earth-616)"
+  },
+  {
+    "characterId": "stan_lee",
+    "image": "/characters/stan_lee.webp",
+    "source": "https://marvel.fandom.com/wiki/Stan_Lee_(Earth-616)"
+  },
+  {
+    "characterId": "nick_fury",
+    "image": "/characters/nick_fury.webp",
+    "source": "https://marvel.fandom.com/wiki/Nicholas_Fury_(Earth-616)"
+  },
+  {
+    "characterId": "james_rhodes",
+    "image": "/characters/james_rhodes.webp",
+    "source": "https://marvel.fandom.com/wiki/James_Rhodes_(Earth-616)"
+  },
+  {
+    "characterId": "natasha_romanoff",
+    "image": "/characters/natasha_romanoff.webp",
+    "source": "https://marvel.fandom.com/wiki/Natalia_Romanova_(Earth-616)"
+  },
+  {
+    "characterId": "may_parker",
+    "image": "/characters/may_parker.webp",
+    "source": "https://marvel.fandom.com/wiki/May_Parker_(Earth-616)"
+  },
+  {
+    "characterId": "matt_murdock",
+    "image": "/characters/matt_murdock.webp",
+    "source": "https://marvel.fandom.com/wiki/Matthew_Murdock_(Earth-616)"
+  },
+  {
+    "characterId": "jean_grey",
+    "image": "/characters/jean_grey.webp",
+    "source": "https://marvel.fandom.com/wiki/Jean_Grey_(Earth-616)"
+  },
+  {
+    "characterId": "karen_page",
+    "image": "/characters/karen_page.webp",
+    "source": "https://marvel.fandom.com/wiki/Karen_Page_(Earth-616)"
+  },
+  {
+    "characterId": "howard_stark",
+    "image": "/characters/howard_stark.webp",
+    "source": "https://marvel.fandom.com/wiki/Howard_Stark_(Earth-616)"
+  },
+  {
+    "characterId": "agent_maria_hill",
+    "image": "/characters/agent_maria_hill.webp",
+    "source": "https://marvel.fandom.com/wiki/Maria_Hill_(Earth-616)"
+  },
+  {
+    "characterId": "frank_castle",
+    "image": "/characters/frank_castle.webp",
+    "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)"
+  },
+  {
+    "characterId": "turk_barrett",
+    "image": "/characters/turk_barrett.webp",
+    "source": "https://marvel.fandom.com/wiki/Turk_Barrett_(Earth-616)"
+  },
+  {
+    "characterId": "thaddeus_ross",
+    "image": "/characters/thaddeus_ross.webp",
+    "source": "https://marvel.fandom.com/wiki/Thaddeus_Ross_(Earth-616)"
+  },
+  {
+    "characterId": "happy_hogan",
+    "image": "/characters/happy_hogan.webp",
+    "source": "https://marvel.fandom.com/wiki/Harold_Hogan_(Earth-616)"
+  },
+  {
+    "characterId": "peter_quill",
+    "image": "/characters/peter_quill.webp",
+    "source": "https://marvel.fandom.com/wiki/Peter_Quill_(Earth-616)"
+  },
+  {
+    "characterId": "storm",
+    "image": "/characters/storm.webp",
+    "source": "https://marvel.fandom.com/wiki/Ororo_Munroe_(Earth-616)"
+  },
+  {
+    "characterId": "wilson_fisk",
+    "image": "/characters/wilson_fisk.webp",
+    "source": "https://marvel.fandom.com/wiki/Wilson_Fisk_(Earth-616)"
+  },
+  {
+    "characterId": "foggy_nelson",
+    "image": "/characters/foggy_nelson.webp",
+    "source": "https://marvel.fandom.com/wiki/Franklin_Nelson_(Earth-616)"
+  },
+  {
+    "characterId": "brett_mahoney",
+    "image": "/characters/brett_mahoney.webp",
+    "source": "https://marvel.fandom.com/wiki/Brett_Mahoney_(Earth-616)"
+  },
+  {
+    "characterId": "daisy_skye_johnson",
+    "image": "/characters/daisy_skye_johnson.webp",
+    "source": "https://marvel.fandom.com/wiki/Daisy_Johnson_(Earth-616)"
+  },
+  {
+    "characterId": "jemma_simmons",
+    "image": "/characters/jemma_simmons.webp",
+    "source": "https://marvel.fandom.com/wiki/Jemma_Simmons_(Earth-616)"
+  },
+  {
+    "characterId": "melinda_may",
+    "image": "/characters/melinda_may.webp",
+    "source": "https://marvel.fandom.com/wiki/Melinda_May_(Earth-616)"
+  },
+  {
+    "characterId": "pepper_potts",
+    "image": "/characters/pepper_potts.webp",
+    "source": "https://marvel.fandom.com/wiki/Virginia_Potts_(Earth-616)"
+  },
+  {
+    "characterId": "clint_barton",
+    "image": "/characters/clint_barton.webp",
+    "source": "https://marvel.fandom.com/wiki/Clinton_Barton_(Earth-616)"
+  },
+  {
+    "characterId": "agent_jasper_sitwell",
+    "image": "/characters/agent_jasper_sitwell.webp",
+    "source": "https://marvel.fandom.com/wiki/Jasper_Sitwell_(Earth-616)"
+  },
+  {
+    "characterId": "flash_thompson",
+    "image": "/characters/flash_thompson.webp",
+    "source": "https://marvel.fandom.com/wiki/Eugene_Thompson_(Earth-616)"
+  },
+  {
+    "characterId": "nebula",
+    "image": "/characters/nebula.webp",
+    "source": "https://marvel.fandom.com/wiki/Nebula_(Earth-616)"
+  },
+  {
+    "characterId": "luke_cage",
+    "image": "/characters/luke_cage.webp",
+    "source": "https://marvel.fandom.com/wiki/Lucas_Cage_(Earth-616)"
+  },
+  {
+    "characterId": "claire_temple",
+    "image": "/characters/claire_temple.webp",
+    "source": "https://marvel.fandom.com/wiki/Claire_Temple_(Earth-616)"
+  },
+  {
+    "characterId": "alphonso_mack_mackenzie",
+    "image": "/characters/alphonso_mack_mackenzie.webp",
+    "source": "https://marvel.fandom.com/wiki/Alphonso_Mackenzie_(Earth-616)"
+  },
+  {
+    "characterId": "heimdall",
+    "image": "/characters/heimdall.webp",
+    "source": "https://marvel.fandom.com/wiki/Heimdall_(Earth-616)"
+  },
+  {
+    "characterId": "pietro_maximoff",
+    "image": "/characters/pietro_maximoff.webp",
+    "source": "https://marvel.fandom.com/wiki/Pietro_Maximoff_(Earth-616)"
+  },
+  {
+    "characterId": "betty_brant",
+    "image": "/characters/betty_brant.webp",
+    "source": "https://marvel.fandom.com/wiki/Elizabeth_Brant_(Earth-616)"
+  },
+  {
+    "characterId": "j_jonah_jameson",
+    "image": "/characters/j_jonah_jameson.webp",
+    "source": "https://marvel.fandom.com/wiki/John_Jonah_Jameson_(Earth-616)"
+  },
+  {
+    "characterId": "vision",
+    "image": "/characters/vision.webp",
+    "source": "https://marvel.fandom.com/wiki/Vision_(Earth-616)"
+  },
+  {
+    "characterId": "mantis",
+    "image": "/characters/mantis.webp",
+    "source": "https://marvel.fandom.com/wiki/Mantis_(Brandt)_(Earth-616)"
+  },
+  {
+    "characterId": "bobby_drake",
+    "image": "/characters/bobby_drake.webp",
+    "source": "https://marvel.fandom.com/wiki/Robert_Drake_(Earth-616)"
+  },
+  {
+    "characterId": "carol_danvers",
+    "image": "/characters/carol_danvers.webp",
+    "source": "https://marvel.fandom.com/wiki/Carol_Danvers_(Earth-616)"
+  },
+  {
+    "characterId": "josie",
+    "image": "/characters/josie.webp",
+    "source": "https://marvel.fandom.com/wiki/Josie_(Earth-616)"
+  },
+  {
+    "characterId": "jessica_jones",
+    "image": "/characters/jessica_jones.webp",
+    "source": "https://marvel.fandom.com/wiki/Jessica_Jones_(Earth-616)"
+  },
+  {
+    "characterId": "lady_sif",
+    "image": "/characters/lady_sif.webp",
+    "source": "https://marvel.fandom.com/wiki/Sif_(Earth-616)"
+  },
+  {
+    "characterId": "erik_selvig",
+    "image": "/characters/erik_selvig.webp",
+    "source": "https://marvel.fandom.com/wiki/Erik_Selvig_(Earth-616)"
+  },
+  {
+    "characterId": "norman_osborn",
+    "image": "/characters/norman_osborn.webp",
+    "source": "https://marvel.fandom.com/wiki/Norman_Osborn_(Earth-616)"
+  },
+  {
+    "characterId": "gamora",
+    "image": "/characters/gamora.webp",
+    "source": "https://marvel.fandom.com/wiki/Gamora_Zen_Whoberi_Ben_Titan_(Earth-7528)"
+  },
+  {
+    "characterId": "kraglin",
+    "image": "/characters/kraglin.webp",
+    "source": "https://marvel.fandom.com/wiki/Kraglin_(Earth-616)"
+  },
+  {
+    "characterId": "rocket",
+    "image": "/characters/rocket.webp",
+    "source": "https://marvel.fandom.com/wiki/Rocket_(Morinus)_(Earth-616)"
+  },
+  {
+    "characterId": "valentina_allegra_de_fontaine",
+    "image": "/characters/valentina_allegra_de_fontaine.webp",
+    "source": "https://marvel.fandom.com/wiki/Valentina_Allegra_de_Fontaine_(Earth-616)"
+  },
+  {
+    "characterId": "rogue",
+    "image": "/characters/rogue.webp",
+    "source": "https://marvel.fandom.com/wiki/Anna_Marie_LeBeau_(Earth-616)"
+  },
+  {
+    "characterId": "t_challa",
+    "image": "/characters/t_challa.webp",
+    "source": "https://marvel.fandom.com/wiki/T'Challa_(Earth-616)"
+  },
+  {
+    "characterId": "ayo",
+    "image": "/characters/ayo.webp",
+    "source": "https://marvel.fandom.com/wiki/Ayo_(Earth-616)"
+  },
+  {
+    "characterId": "blade",
+    "image": "/characters/blade.webp",
+    "source": "https://marvel.fandom.com/wiki/Eric_Brooks_(Earth-616)"
+  },
+  {
+    "characterId": "glenn_talbot",
+    "image": "/characters/glenn_talbot.webp",
+    "source": "https://marvel.fandom.com/wiki/Glenn_Talbot_(Earth-616)"
+  },
+  {
+    "characterId": "christine_everhart",
+    "image": "/characters/christine_everhart.webp",
+    "source": "https://marvel.fandom.com/wiki/Christine_Everhart_(Earth-616)"
+  },
+  {
+    "characterId": "jane_foster",
+    "image": "/characters/jane_foster.webp",
+    "source": "https://marvel.fandom.com/wiki/Jane_Foster_(Earth-616)"
+  },
+  {
+    "characterId": "darcy_lewis",
+    "image": "/characters/darcy_lewis.webp",
+    "source": "https://marvel.fandom.com/wiki/Darcy_Lewis_(Earth-616)"
+  },
+  {
+    "characterId": "frigga",
+    "image": "/characters/frigga.webp",
+    "source": "https://marvel.fandom.com/wiki/Freyja_Freyrdottir_(Earth-616)"
+  },
+  {
+    "characterId": "timothy_dum_dum_dugan",
+    "image": "/characters/timothy_dum_dum_dugan.webp",
+    "source": "https://marvel.fandom.com/wiki/Timothy_Dugan_(Earth-616)"
+  },
+  {
+    "characterId": "brock_rumlow",
+    "image": "/characters/brock_rumlow.webp",
+    "source": "https://marvel.fandom.com/wiki/Brock_Rumlow_(Earth-616)"
+  },
+  {
+    "characterId": "yondu_udonta",
+    "image": "/characters/yondu_udonta.webp",
+    "source": "https://marvel.fandom.com/wiki/Yondu_Udonta_(Earth-616)"
+  },
+  {
+    "characterId": "groot",
+    "image": "/characters/groot.webp",
+    "source": "https://marvel.fandom.com/wiki/Groot_(Earth-616)"
+  },
+  {
+    "characterId": "thanos",
+    "image": "/characters/thanos.webp",
+    "source": "https://marvel.fandom.com/wiki/Thanos_(Earth-616)"
+  },
+  {
+    "characterId": "dr_hank_pym",
+    "image": "/characters/dr_hank_pym.webp",
+    "source": "https://marvel.fandom.com/wiki/Henry_Pym_(Earth-616)"
+  },
+  {
+    "characterId": "tina_minoru",
+    "image": "/characters/tina_minoru.webp",
+    "source": "https://marvel.fandom.com/wiki/Tina_Minoru_(Earth-616)"
+  },
+  {
+    "characterId": "toad",
+    "image": "/characters/toad.webp",
+    "source": "https://marvel.fandom.com/wiki/Mortimer_Toynbee_(Earth-616)"
+  },
+  {
+    "characterId": "jubilee",
+    "image": "/characters/jubilee.webp",
+    "source": "https://marvel.fandom.com/wiki/Jubilation_Lee_(Earth-616)"
+  },
+  {
+    "characterId": "william_stryker",
+    "image": "/characters/william_stryker.webp",
+    "source": "https://marvel.fandom.com/wiki/William_Stryker_(Earth-616)"
+  },
+  {
+    "characterId": "okoye",
+    "image": "/characters/okoye.webp",
+    "source": "https://marvel.fandom.com/wiki/Okoye_(Earth-616)"
+  },
+  {
+    "characterId": "elektra",
+    "image": "/characters/elektra.webp",
+    "source": "https://marvel.fandom.com/wiki/Elektra_Natchios_(Earth-616)"
+  },
+  {
+    "characterId": "bullseye",
+    "image": "/characters/bullseye.webp",
+    "source": "https://marvel.fandom.com/wiki/Bullseye_(Lester)_(Earth-616)"
+  },
+  {
+    "characterId": "stick",
+    "image": "/characters/stick.webp",
+    "source": "https://marvel.fandom.com/wiki/Stick_(Earth-616)"
+  },
+  {
+    "characterId": "grant_ward",
+    "image": "/characters/grant_ward.webp",
+    "source": "https://marvel.fandom.com/wiki/Grant_Ward_(Earth-616)"
+  },
+  {
+    "characterId": "father_lantom",
+    "image": "/characters/father_lantom.webp",
+    "source": "https://marvel.fandom.com/wiki/Father_Lantom_(Earth-616)"
+  },
+  {
+    "characterId": "colleen_wing",
+    "image": "/characters/colleen_wing.webp",
+    "source": "https://marvel.fandom.com/wiki/Colleen_Wing_(Earth-616)"
+  },
+  {
+    "characterId": "blake_tower",
+    "image": "/characters/blake_tower.webp",
+    "source": "https://marvel.fandom.com/wiki/Blake_Tower_(Earth-616)"
+  },
+  {
+    "characterId": "patricia_trish_walker",
+    "image": "/characters/patricia_trish_walker.webp",
+    "source": "https://marvel.fandom.com/wiki/Patricia_Walker_(Earth-616)"
+  },
+  {
+    "characterId": "misty_knight",
+    "image": "/characters/misty_knight.webp",
+    "source": "https://marvel.fandom.com/wiki/Mercedes_Knight_(Earth-616)"
+  },
+  {
+    "characterId": "volstagg",
+    "image": "/characters/volstagg.webp",
+    "source": "https://marvel.fandom.com/wiki/Volstagg_(Earth-616)"
+  },
+  {
+    "characterId": "hogun",
+    "image": "/characters/hogun.webp",
+    "source": "https://marvel.fandom.com/wiki/Hogun_(Earth-616)"
+  },
+  {
+    "characterId": "fandral",
+    "image": "/characters/fandral.webp",
+    "source": "https://marvel.fandom.com/wiki/Fandral_(Earth-616)"
+  },
+  {
+    "characterId": "dr_arnim_zola",
+    "image": "/characters/dr_arnim_zola.webp",
+    "source": "https://marvel.fandom.com/wiki/Arnim_Zola_(Earth-616)"
+  },
+  {
+    "characterId": "president_ellis",
+    "image": "/characters/president_ellis.webp",
+    "source": "https://marvel.fandom.com/wiki/Ellis_(Earth-616)"
+  },
+  {
+    "characterId": "taneleer_tivan",
+    "image": "/characters/taneleer_tivan.webp",
+    "source": "https://marvel.fandom.com/wiki/Taneleer_Tivan_(Earth-616)"
+  },
+  {
+    "characterId": "talos",
+    "image": "/characters/talos.webp",
+    "source": "https://marvel.fandom.com/wiki/Talos_(Earth-616)"
+  },
+  {
+    "characterId": "flint_marko",
+    "image": "/characters/flint_marko.webp",
+    "source": "https://marvel.fandom.com/wiki/William_Baker_(Earth-616)"
+  },
+  {
+    "characterId": "sara_grey",
+    "image": "/characters/sara_grey.webp",
+    "source": "https://marvel.fandom.com/wiki/Sara_Grey_(Earth-616)"
+  },
+  {
+    "characterId": "monica_rambeau",
+    "image": "/characters/monica_rambeau.webp",
+    "source": "https://marvel.fandom.com/wiki/Monica_Rambeau_(Earth-616)"
+  },
+  {
+    "characterId": "darren_cross",
+    "image": "/characters/darren_cross.webp",
+    "source": "https://marvel.fandom.com/wiki/Darren_Cross_(Earth-616)"
+  },
+  {
+    "characterId": "sharon_carter",
+    "image": "/characters/sharon_carter.webp",
+    "source": "https://marvel.fandom.com/wiki/Sharon_Carter_(Earth-616)"
+  },
+  {
+    "characterId": "en_dwi_gast",
+    "image": "/characters/en_dwi_gast.webp",
+    "source": "https://marvel.fandom.com/wiki/En_Dwi_Gast_(Earth-616)"
+  },
+  {
+    "characterId": "mary_jane_watson",
+    "image": "/characters/mary_jane_watson.webp",
+    "source": "https://marvel.fandom.com/wiki/Mary_Jane_Watson_(Earth-616)"
+  },
+  {
+    "characterId": "joseph_robbie_robertson",
+    "image": "/characters/joseph_robbie_robertson.webp",
+    "source": "https://marvel.fandom.com/wiki/Joseph_Robertson_(Earth-616)"
+  },
+  {
+    "characterId": "gwen_stacy",
+    "image": "/characters/gwen_stacy.webp",
+    "source": "https://marvel.fandom.com/wiki/Gwendolyne_Stacy_(Earth-616)"
+  },
+  {
+    "characterId": "mary_parker",
+    "image": "/characters/mary_parker.webp",
+    "source": "https://marvel.fandom.com/wiki/Mary_Parker_(Earth-616)"
+  },
+  {
+    "characterId": "piotr_rasputin",
+    "image": "/characters/piotr_rasputin.webp",
+    "source": "https://marvel.fandom.com/wiki/Piotr_Rasputin_(Earth-616)"
+  },
+  {
+    "characterId": "warren_worthington_iii",
+    "image": "/characters/warren_worthington_iii.webp",
+    "source": "https://marvel.fandom.com/wiki/Warren_Worthington_III_(Earth-616)"
+  },
+  {
+    "characterId": "psylocke",
+    "image": "/characters/psylocke.webp",
+    "source": "https://marvel.fandom.com/wiki/Kwannon_(Earth-616)"
+  },
+  {
+    "characterId": "dr_moira_mactaggert",
+    "image": "/characters/dr_moira_mactaggert.webp",
+    "source": "https://marvel.fandom.com/wiki/Moira_MacTaggert_(Earth-616)"
+  },
+  {
+    "characterId": "alex_summers",
+    "image": "/characters/alex_summers.webp",
+    "source": "https://marvel.fandom.com/wiki/Alexander_Summers_(Earth-616)"
+  },
+  {
+    "characterId": "yukio",
+    "image": "/characters/yukio.webp",
+    "source": "https://marvel.fandom.com/wiki/Yukio_(Earth-616)"
+  },
+  {
+    "characterId": "madame_hydra",
+    "image": "/characters/madame_hydra.webp",
+    "source": "https://marvel.fandom.com/wiki/Ophelia_Sarkissian_(Earth-616)"
+  },
+  {
+    "characterId": "ramonda",
+    "image": "/characters/ramonda.webp",
+    "source": "https://marvel.fandom.com/wiki/Ramonda_(Earth-616)"
+  },
+  {
+    "characterId": "maria_rambeau",
+    "image": "/characters/maria_rambeau.webp",
+    "source": "https://marvel.fandom.com/wiki/Maria_Rambeau_(Earth-616)"
+  },
+  {
+    "characterId": "george_stacy",
+    "image": "/characters/george_stacy.webp",
+    "source": "https://marvel.fandom.com/wiki/George_Stacy_(Earth-616)"
+  },
+  {
+    "characterId": "wesley",
+    "image": "/characters/wesley.webp",
+    "source": "https://marvel.fandom.com/wiki/James_Wesley_(Earth-616)"
+  },
+  {
+    "characterId": "stone",
+    "image": "/characters/stone.webp",
+    "source": "https://marvel.fandom.com/wiki/Stone_(Chaste)_(Earth-616)"
+  },
+  {
+    "characterId": "curtis_hoyle",
+    "image": "/characters/curtis_hoyle.webp",
+    "source": "https://marvel.fandom.com/wiki/Curtis_Hoyle_(Earth-616)"
+  },
+  {
+    "characterId": "maria_castle",
+    "image": "/characters/maria_castle.webp",
+    "source": "https://marvel.fandom.com/wiki/Maria_Castle_(Earth-616)"
+  },
+  {
+    "characterId": "raina",
+    "image": "/characters/raina.webp",
+    "source": "https://marvel.fandom.com/wiki/Raina_(Saurian)_(Earth-616)"
+  },
+  {
+    "characterId": "melvin_potter",
+    "image": "/characters/melvin_potter.webp",
+    "source": "https://marvel.fandom.com/wiki/Melvin_Potter_(Earth-616)"
+  },
+  {
+    "characterId": "alex_wilder",
+    "image": "/characters/alex_wilder.webp",
+    "source": "https://marvel.fandom.com/wiki/Alex_Wilder_(Earth-616)"
+  },
+  {
+    "characterId": "nico_minoru",
+    "image": "/characters/nico_minoru.webp",
+    "source": "https://marvel.fandom.com/wiki/Nico_Minoru_(Earth-616)"
+  },
+  {
+    "characterId": "karolina_dean",
+    "image": "/characters/karolina_dean.webp",
+    "source": "https://marvel.fandom.com/wiki/Karolina_Dean_(Earth-616)"
+  },
+  {
+    "characterId": "chase_stein",
+    "image": "/characters/chase_stein.webp",
+    "source": "https://marvel.fandom.com/wiki/Chase_Stein_(Earth-616)"
+  },
+  {
+    "characterId": "stacey_yorkes",
+    "image": "/characters/stacey_yorkes.webp",
+    "source": "https://marvel.fandom.com/wiki/Stacey_Yorkes_(Earth-TRN845)"
+  },
+  {
+    "characterId": "leslie_dean",
+    "image": "/characters/leslie_dean.webp",
+    "source": "https://marvel.fandom.com/wiki/Leslie_Dean_(Earth-616)"
+  },
+  {
+    "characterId": "frank_dean",
+    "image": "/characters/frank_dean.webp",
+    "source": "https://marvel.fandom.com/wiki/Frank_Dean_(Earth-616)"
+  },
+  {
+    "characterId": "victor_stein",
+    "image": "/characters/victor_stein.webp",
+    "source": "https://marvel.fandom.com/wiki/Victor_Stein_(Earth-616)"
+  },
+  {
+    "characterId": "janet_stein",
+    "image": "/characters/janet_stein.webp",
+    "source": "https://marvel.fandom.com/wiki/Janet_Stein_(Earth-616)"
+  },
+  {
+    "characterId": "geoffrey_wilder",
+    "image": "/characters/geoffrey_wilder.webp",
+    "source": "https://marvel.fandom.com/wiki/Geoffrey_Wilder_(Earth-616)"
+  },
+  {
+    "characterId": "catherine_wilder",
+    "image": "/characters/catherine_wilder.webp",
+    "source": "https://marvel.fandom.com/wiki/Catherine_Wilder_(Earth-616)"
+  },
+  {
+    "characterId": "robert_minoru",
+    "image": "/characters/robert_minoru.webp",
+    "source": "https://marvel.fandom.com/wiki/Robert_Minoru_(Earth-616)"
+  },
+  {
+    "characterId": "dale_yorkes",
+    "image": "/characters/dale_yorkes.webp",
+    "source": "https://marvel.fandom.com/wiki/Dale_Yorkes_(Earth-TRN845)"
+  },
+  {
+    "characterId": "tyrone_johnson",
+    "image": "/characters/tyrone_johnson.webp",
+    "source": "https://marvel.fandom.com/wiki/Tyrone_Johnson_(Earth-616)"
+  },
+  {
+    "characterId": "lance_hunter",
+    "image": "/characters/lance_hunter.webp",
+    "source": "https://marvel.fandom.com/wiki/Lancelot_Hunter_(Earth-616)"
+  },
+  {
+    "characterId": "daniel_whitehall",
+    "image": "/characters/daniel_whitehall.webp",
+    "source": "https://marvel.fandom.com/wiki/Daniel_Whitehall_(Earth-616)"
+  },
+  {
+    "characterId": "carl_creel",
+    "image": "/characters/carl_creel.webp",
+    "source": "https://marvel.fandom.com/wiki/Carl_Creel_(Earth-616)"
+  },
+  {
+    "characterId": "dorothy_walker",
+    "image": "/characters/dorothy_walker.webp",
+    "source": "https://marvel.fandom.com/wiki/Dorothy_Walker_(Earth-616)"
+  },
+  {
+    "characterId": "reva_connors",
+    "image": "/characters/reva_connors.webp",
+    "source": "https://marvel.fandom.com/wiki/Reva_Connors_(Earth-616)"
+  },
+  {
+    "characterId": "tandy_bowen",
+    "image": "/characters/tandy_bowen.webp",
+    "source": "https://marvel.fandom.com/wiki/Tandy_Bowen_(Earth-616)"
+  },
+  {
+    "characterId": "obadiah_stane",
+    "image": "/characters/obadiah_stane.webp",
+    "source": "https://marvel.fandom.com/wiki/Obadiah_Stane_(Earth-616)"
+  },
+  {
+    "characterId": "emil_blonsky",
+    "image": "/characters/emil_blonsky.webp",
+    "source": "https://marvel.fandom.com/wiki/Emil_Blonsky_(Earth-616)"
+  },
+  {
+    "characterId": "samuel_sterns",
+    "image": "/characters/samuel_sterns.webp",
+    "source": "https://marvel.fandom.com/wiki/Samuel_Sterns_(Earth-616)"
+  },
+  {
+    "characterId": "justin_hammer",
+    "image": "/characters/justin_hammer.webp",
+    "source": "https://marvel.fandom.com/wiki/Justin_Hammer_(Earth-616)"
+  },
+  {
+    "characterId": "young_peter_parker",
+    "image": "/characters/young_peter_parker.webp",
+    "source": "https://marvel.fandom.com/wiki/Peter_Parker_(Earth-616)"
+  },
+  {
+    "characterId": "ho_yinsen",
+    "image": "/characters/ho_yinsen.webp",
+    "source": "https://marvel.fandom.com/wiki/Ho_Yinsen_(Earth-616)"
+  },
+  {
+    "characterId": "alexander_pierce",
+    "image": "/characters/alexander_pierce.webp",
+    "source": "https://marvel.fandom.com/wiki/Alexander_Pierce_(Earth-616)"
+  },
+  {
+    "characterId": "adrian_toomes",
+    "image": "/characters/adrian_toomes.webp",
+    "source": "https://marvel.fandom.com/wiki/Adrian_Toomes_(Earth-616)"
+  },
+  {
+    "characterId": "phineas_mason",
+    "image": "/characters/phineas_mason.webp",
+    "source": "https://marvel.fandom.com/wiki/Phineas_Mason_(Earth-616)"
+  },
+  {
+    "characterId": "quentin_beck",
+    "image": "/characters/quentin_beck.webp",
+    "source": "https://marvel.fandom.com/wiki/Quentin_Beck_(Earth-616)"
+  },
+  {
+    "characterId": "dr_otto_octavius",
+    "image": "/characters/dr_otto_octavius.webp",
+    "source": "https://marvel.fandom.com/wiki/Otto_Octavius_(Earth-616)"
+  },
+  {
+    "characterId": "meredith_quill",
+    "image": "/characters/meredith_quill.webp",
+    "source": "https://marvel.fandom.com/wiki/Meredith_Quill_(Earth-616)"
+  },
+  {
+    "characterId": "emma_frost",
+    "image": "/characters/emma_frost.webp",
+    "source": "https://marvel.fandom.com/wiki/Emma_Frost_(Earth-616)"
+  },
+  {
+    "characterId": "johnny_blaze",
+    "image": "/characters/johnny_blaze.webp",
+    "source": "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616)"
+  },
+  {
+    "characterId": "agatha_harkness",
+    "image": "/characters/agatha_harkness.webp",
+    "source": "https://marvel.fandom.com/wiki/Agatha_Harkness_(Earth-616)"
+  },
+  {
+    "characterId": "king_t_chaka",
+    "image": "/characters/king_t_chaka.webp",
+    "source": "https://marvel.fandom.com/wiki/T'Chaka_(Earth-616)"
+  },
+  {
+    "characterId": "dr_christine_palmer",
+    "image": "/characters/dr_christine_palmer.webp",
+    "source": "https://marvel.fandom.com/wiki/Christine_Palmer_(Earth-616)"
+  },
+  {
+    "characterId": "dr_nicodemus_west",
+    "image": "/characters/dr_nicodemus_west.webp",
+    "source": "https://marvel.fandom.com/wiki/Nicodemus_West_(Earth-616)"
+  },
+  {
+    "characterId": "anne_weying",
+    "image": "/characters/anne_weying.webp",
+    "source": "https://marvel.fandom.com/wiki/Anne_Weying_(Earth-616)"
+  },
+  {
+    "characterId": "cletus_kasady",
+    "image": "/characters/cletus_kasady.webp",
+    "source": "https://marvel.fandom.com/wiki/Cletus_Kasady_(Earth-616)"
+  },
+  {
+    "characterId": "richard_parker",
+    "image": "/characters/richard_parker.webp",
+    "source": "https://marvel.fandom.com/wiki/Richard_Parker_(Earth-616)"
+  },
+  {
+    "characterId": "isaiah_bradley",
+    "image": "/characters/isaiah_bradley.webp",
+    "source": "https://marvel.fandom.com/wiki/Isaiah_Bradley_(Earth-616)"
+  },
+  {
+    "characterId": "sabretooth",
+    "image": "/characters/sabretooth.webp",
+    "source": "https://marvel.fandom.com/wiki/Victor_Creed_(Earth-616)"
+  },
+  {
+    "characterId": "cain_marko",
+    "image": "/characters/cain_marko.webp",
+    "source": "https://marvel.fandom.com/wiki/Cain_Marko_(Earth-616)"
+  },
+  {
+    "characterId": "aleksei_sytsevich",
+    "image": "/characters/aleksei_sytsevich.webp",
+    "source": "https://marvel.fandom.com/wiki/Aleksei_Sytsevich_(Earth-616)"
+  },
+  {
+    "characterId": "bishop",
+    "image": "/characters/bishop.webp",
+    "source": "https://marvel.fandom.com/wiki/Lucas_Bishop_(Earth-1191)"
+  },
+  {
+    "characterId": "en_sabah_nur",
+    "image": "/characters/en_sabah_nur.webp",
+    "source": "https://marvel.fandom.com/wiki/En_Sabah_Nur_(Earth-616)"
+  },
+  {
+    "characterId": "judge_ravonna_renslayer",
+    "image": "/characters/judge_ravonna_renslayer.webp",
+    "source": "https://marvel.fandom.com/wiki/Ravonna_Renslayer_(Earth-6311)"
+  },
+  {
+    "characterId": "maya_lopez",
+    "image": "/characters/maya_lopez.webp",
+    "source": "https://marvel.fandom.com/wiki/Maya_Lopez_(Earth-616)"
+  },
+  {
+    "characterId": "black_bolt",
+    "image": "/characters/black_bolt.webp",
+    "source": "https://marvel.fandom.com/wiki/Blackagar_Boltagon_(Earth-616)"
+  },
+  {
+    "characterId": "jennifer_walters",
+    "image": "/characters/jennifer_walters.webp",
+    "source": "https://marvel.fandom.com/wiki/Jennifer_Walters_(Earth-616)"
+  },
+  {
+    "characterId": "muneeba_khan",
+    "image": "/characters/muneeba_khan.webp",
+    "source": "https://marvel.fandom.com/wiki/Muneeba_Khan_(Earth-616)"
+  },
+  {
+    "characterId": "yusuf_khan",
+    "image": "/characters/yusuf_khan.webp",
+    "source": "https://marvel.fandom.com/wiki/Yusuf_Khan_(Earth-616)"
+  },
+  {
+    "characterId": "heather_glenn",
+    "image": "/characters/heather_glenn.webp",
+    "source": "https://marvel.fandom.com/wiki/Heather_Glenn_(Earth-616)"
+  },
+  {
+    "characterId": "buck_cashman",
+    "image": "/characters/buck_cashman.webp",
+    "source": "https://marvel.fandom.com/wiki/Buck_Cashman_(Earth-616)"
+  },
+  {
+    "characterId": "shalla_bal",
+    "image": "/characters/shalla_bal.webp",
+    "source": "https://marvel.fandom.com/wiki/Shalla-Bal_(Earth-616)"
+  },
+  {
+    "characterId": "hannibal_king",
+    "image": "/characters/hannibal_king.webp",
+    "source": "https://marvel.fandom.com/wiki/Hannibal_King_(Earth-616)"
+  },
+  {
+    "characterId": "vanessa_brooks",
+    "image": "/characters/vanessa_brooks.webp",
+    "source": "https://marvel.fandom.com/wiki/Vanessa_Brooks_(Earth-616)"
+  },
+  {
+    "characterId": "edwin_jarvis",
+    "image": "/characters/edwin_jarvis.webp",
+    "source": "https://marvel.fandom.com/wiki/Edwin_Jarvis_(Earth-616)"
+  },
+  {
+    "characterId": "alicia_masters",
+    "image": "/characters/alicia_masters.webp",
+    "source": "https://marvel.fandom.com/wiki/Alicia_Masters_(Earth-616)"
+  },
+  {
+    "characterId": "linus_lieberman",
+    "image": "/characters/linus_lieberman.webp",
+    "source": "https://marvel.fandom.com/wiki/David_Lieberman_(Earth-616)"
+  },
+  {
+    "characterId": "roscoe_sweeney",
+    "image": "/characters/roscoe_sweeney.webp",
+    "source": "https://marvel.fandom.com/wiki/Roscoe_Sweeney_(Earth-616)"
+  },
+  {
+    "characterId": "joy_meachum",
+    "image": "/characters/joy_meachum.webp",
+    "source": "https://marvel.fandom.com/wiki/Joy_Meachum_(Earth-616)"
+  },
+  {
+    "characterId": "ward_meachum",
+    "image": "/characters/ward_meachum.webp",
+    "source": "https://marvel.fandom.com/wiki/Ward_Meachum_(Earth-616)"
+  },
+  {
+    "characterId": "melissa_bowen",
+    "image": "/characters/melissa_bowen.webp",
+    "source": "https://marvel.fandom.com/wiki/Melissa_Bowen_(Earth-616)"
+  },
+  {
+    "characterId": "brigid_o_reilly",
+    "image": "/characters/brigid_o_reilly.webp",
+    "source": "https://marvel.fandom.com/wiki/Brigid_O'Reilly_(Earth-616)"
+  },
+  {
+    "characterId": "holden_radcliffe",
+    "image": "/characters/holden_radcliffe.webp",
+    "source": "https://marvel.fandom.com/wiki/Holden_Radcliffe_(Earth-616)"
+  },
+  {
+    "characterId": "jeffrey_mace",
+    "image": "/characters/jeffrey_mace.webp",
+    "source": "https://marvel.fandom.com/wiki/Jeffrey_Mace_(Earth-616)"
+  },
+  {
+    "characterId": "anton_ivanov",
+    "image": "/characters/anton_ivanov.webp",
+    "source": "https://marvel.fandom.com/wiki/Red_Guardian_(Anton)_(Earth-616)"
+  },
+  {
+    "characterId": "elektra_natchios",
+    "image": "/characters/elektra_natchios.webp",
+    "source": "https://marvel.fandom.com/wiki/Elektra_Natchios_(Earth-616)"
+  },
+  {
+    "characterId": "alisa_jones",
+    "image": "/characters/alisa_jones.webp",
+    "source": "https://marvel.fandom.com/wiki/Alisa_Jones_(Earth-616)"
+  },
+  {
+    "characterId": "mariah_dillard",
+    "image": "/characters/mariah_dillard.webp",
+    "source": "https://marvel.fandom.com/wiki/Mariah_Dillard_(Earth-616)"
+  },
+  {
+    "characterId": "rafael_scarfe",
+    "image": "/characters/rafael_scarfe.webp",
+    "source": "https://marvel.fandom.com/wiki/Rafael_Scarfe_(Earth-616)"
+  },
+  {
+    "characterId": "leonard_samson",
+    "image": "/characters/leonard_samson.webp",
+    "source": "https://marvel.fandom.com/wiki/Leonard_Samson_(Earth-616)"
+  },
+  {
+    "characterId": "colonel_chester_phillips",
+    "image": "/characters/colonel_chester_phillips.webp",
+    "source": "https://marvel.fandom.com/wiki/Chester_Phillips_(Earth-616)"
+  },
+  {
+    "characterId": "heinz_kruger",
+    "image": "/characters/heinz_kruger.webp",
+    "source": "https://marvel.fandom.com/wiki/Heinz_Kruger_(Earth-616)"
+  },
+  {
+    "characterId": "dr_abraham_erskine",
+    "image": "/characters/dr_abraham_erskine.webp",
+    "source": "https://marvel.fandom.com/wiki/Abraham_Erskine_(Earth-616)"
+  },
+  {
+    "characterId": "aldrich_killian",
+    "image": "/characters/aldrich_killian.webp",
+    "source": "https://marvel.fandom.com/wiki/Aldrich_Killian_(Earth-616)"
+  },
+  {
+    "characterId": "maya_hansen",
+    "image": "/characters/maya_hansen.webp",
+    "source": "https://marvel.fandom.com/wiki/Maya_Hansen_(Earth-616)"
+  },
+  {
+    "characterId": "herman_schultz",
+    "image": "/characters/herman_schultz.webp",
+    "source": "https://marvel.fandom.com/wiki/Herman_Schultz_(Earth-616)"
+  },
+  {
+    "characterId": "brad_davis",
+    "image": "/characters/brad_davis.webp",
+    "source": "https://marvel.fandom.com/wiki/Brad_Davis_(Earth-616)"
+  },
+  {
+    "characterId": "detective_jean_dewolff",
+    "image": "/characters/detective_jean_dewolff.webp",
+    "source": "https://marvel.fandom.com/wiki/Jean_DeWolff_(Earth-616)"
+  },
+  {
+    "characterId": "william_bill_metzger",
+    "image": "/characters/william_bill_metzger.webp",
+    "source": "https://marvel.fandom.com/wiki/William_Metzger_(Earth-616)"
+  },
+  {
+    "characterId": "maria_stark",
+    "image": "/characters/maria_stark.webp",
+    "source": "https://marvel.fandom.com/wiki/Maria_Stark_(Earth-616)"
+  },
+  {
+    "characterId": "jackson_norriss",
+    "image": "/characters/jackson_norriss.webp",
+    "source": "https://marvel.fandom.com/wiki/Jackson_Norriss_(Earth-616)"
+  },
+  {
+    "characterId": "fletcher_heggs",
+    "image": "/characters/fletcher_heggs.webp",
+    "source": "https://marvel.fandom.com/wiki/Fletcher_Heggs_(Earth-616)"
+  },
+  {
+    "characterId": "carlton_drake",
+    "image": "/characters/carlton_drake.webp",
+    "source": "https://marvel.fandom.com/wiki/Carlton_Drake_(Earth-616)"
+  },
+  {
+    "characterId": "captain_forrest",
+    "image": "/characters/captain_forrest.webp",
+    "source": "https://marvel.fandom.com/wiki/Captain_Forrest_(Earth-616)"
+  },
+  {
+    "characterId": "jack_russell",
+    "image": "/characters/jack_russell.webp",
+    "source": "https://marvel.fandom.com/wiki/Jack_Russell_(Earth-616)"
+  },
+  {
+    "characterId": "elsa_bloodstone",
+    "image": "/characters/elsa_bloodstone.webp",
+    "source": "https://marvel.fandom.com/wiki/Elsa_Bloodstone_(Earth-616)"
+  },
+  {
+    "characterId": "ego",
+    "image": "/characters/ego.webp",
+    "source": "https://marvel.fandom.com/wiki/Egros_(Earth-616)"
+  },
+  {
+    "characterId": "sarah_wilson",
+    "image": "/characters/sarah_wilson.webp",
+    "source": "https://marvel.fandom.com/wiki/Sarah_Wilson_(Earth-616)"
+  },
+  {
+    "characterId": "lemar_hoskins",
+    "image": "/characters/lemar_hoskins.webp",
+    "source": "https://marvel.fandom.com/wiki/Lemar_Hoskins_(Earth-616)"
+  },
+  {
+    "characterId": "victor_creed",
+    "image": "/characters/victor_creed.webp",
+    "source": "https://marvel.fandom.com/wiki/Victor_Creed_(Earth-616)"
+  },
+  {
+    "characterId": "remy_lebeau",
+    "image": "/characters/remy_lebeau.webp",
+    "source": "https://marvel.fandom.com/wiki/Remy_LeBeau_(Earth-616)"
+  },
+  {
+    "characterId": "john_wraith",
+    "image": "/characters/john_wraith.webp",
+    "source": "https://marvel.fandom.com/wiki/John_Wraith_(Earth-616)"
+  },
+  {
+    "characterId": "heather_hudson",
+    "image": "/characters/heather_hudson.webp",
+    "source": "https://marvel.fandom.com/wiki/Heather_McNeil_(Earth-616)"
+  },
+  {
+    "characterId": "sebastian_shaw",
+    "image": "/characters/sebastian_shaw.webp",
+    "source": "https://marvel.fandom.com/wiki/Sebastian_Shaw_(Earth-616)"
+  },
+  {
+    "characterId": "angel_salvadore",
+    "image": "/characters/angel_salvadore.webp",
+    "source": "https://marvel.fandom.com/wiki/Angel_Salvadore_(Earth-616)"
+  },
+  {
+    "characterId": "cassidy",
+    "image": "/characters/cassidy.webp",
+    "source": "https://marvel.fandom.com/wiki/Sean_Cassidy_(Earth-616)"
+  },
+  {
+    "characterId": "shingen_yashida",
+    "image": "/characters/shingen_yashida.webp",
+    "source": "https://marvel.fandom.com/wiki/Shingen_Harada_(Earth-616)"
+  },
+  {
+    "characterId": "kenuichio_harada",
+    "image": "/characters/kenuichio_harada.webp",
+    "source": "https://marvel.fandom.com/wiki/Kenuichio_Harada_(Earth-616)"
+  },
+  {
+    "characterId": "mariko_yashida",
+    "image": "/characters/mariko_yashida.webp",
+    "source": "https://marvel.fandom.com/wiki/Mariko_Yashida_(Earth-616)"
+  },
+  {
+    "characterId": "donald_menken",
+    "image": "/characters/donald_menken.webp",
+    "source": "https://marvel.fandom.com/wiki/Donald_Menken_(Earth-616)"
+  },
+  {
+    "characterId": "dr_ashley_kafka",
+    "image": "/characters/dr_ashley_kafka.webp",
+    "source": "https://marvel.fandom.com/wiki/Ashley_Kafka_(Earth-616)"
+  },
+  {
+    "characterId": "dr_bolivar_trask",
+    "image": "/characters/dr_bolivar_trask.webp",
+    "source": "https://marvel.fandom.com/wiki/Bolivar_Trask_(Earth-616)"
+  },
+  {
+    "characterId": "gabriela",
+    "image": "/characters/gabriela.webp",
+    "source": "https://marvel.fandom.com/wiki/Gabriela_Pertuz_(Earth-616)"
+  },
+  {
+    "characterId": "w_kabi",
+    "image": "/characters/w_kabi.webp",
+    "source": "https://marvel.fandom.com/wiki/W'Kabi_(Earth-616)"
+  },
+  {
+    "characterId": "n_jobu",
+    "image": "/characters/n_jobu.webp",
+    "source": "https://marvel.fandom.com/wiki/N'Jobu_(Earth-616)"
+  },
+  {
+    "characterId": "cable",
+    "image": "/characters/cable.webp",
+    "source": "https://marvel.fandom.com/wiki/Nathan_Summers_(Earth-616)"
+  },
+  {
+    "characterId": "dr_bill_foster",
+    "image": "/characters/dr_bill_foster.webp",
+    "source": "https://marvel.fandom.com/wiki/William_Foster_(Earth-616)"
+  },
+  {
+    "characterId": "sonny_burch",
+    "image": "/characters/sonny_burch.webp",
+    "source": "https://marvel.fandom.com/wiki/Sonny_Burch_(Earth-616)"
+  },
+  {
+    "characterId": "yon_rogg",
+    "image": "/characters/yon_rogg.webp",
+    "source": "https://marvel.fandom.com/wiki/Yon-Rogg_(Earth-616)"
+  },
+  {
+    "characterId": "supreme_intelligence",
+    "image": "/characters/supreme_intelligence.webp",
+    "source": "https://marvel.fandom.com/wiki/Supreme_Intelligence_(Earth-616)"
+  },
+  {
+    "characterId": "mar_vell",
+    "image": "/characters/mar_vell.webp",
+    "source": "https://marvel.fandom.com/wiki/Mar-Vell_(Earth-616)"
+  },
+  {
+    "characterId": "minn_erva",
+    "image": "/characters/minn_erva.webp",
+    "source": "https://marvel.fandom.com/wiki/Minn-Erva_(Earth-616)"
+  },
+  {
+    "characterId": "dr_john_grey",
+    "image": "/characters/dr_john_grey.webp",
+    "source": "https://marvel.fandom.com/wiki/John_Grey_(Earth-616)"
+  },
+  {
+    "characterId": "samuel_guthrie",
+    "image": "/characters/samuel_guthrie.webp",
+    "source": "https://marvel.fandom.com/wiki/Samuel_Guthrie_(Earth-616)"
+  },
+  {
+    "characterId": "rahne_sinclair",
+    "image": "/characters/rahne_sinclair.webp",
+    "source": "https://marvel.fandom.com/wiki/Rahne_Sinclair_(Earth-616)"
+  },
+  {
+    "characterId": "illyana_rasputin",
+    "image": "/characters/illyana_rasputin.webp",
+    "source": "https://marvel.fandom.com/wiki/Illyana_Rasputina_(Earth-616)"
+  },
+  {
+    "characterId": "reverend_craig",
+    "image": "/characters/reverend_craig.webp",
+    "source": "https://marvel.fandom.com/wiki/Craig_Sinclair_(Earth-616)"
+  },
+  {
+    "characterId": "antonia",
+    "image": "/characters/antonia.webp",
+    "source": "https://marvel.fandom.com/wiki/Anthony_Masters_(Earth-616)"
+  },
+  {
+    "characterId": "young_shang_chi",
+    "image": "/characters/young_shang_chi.webp",
+    "source": "https://marvel.fandom.com/wiki/Zheng_Shang-Chi_(Earth-616)"
+  },
+  {
+    "characterId": "kingo",
+    "image": "/characters/kingo.webp",
+    "source": "https://marvel.fandom.com/wiki/Kingo_Sunen_(Earth-616)"
+  },
+  {
+    "characterId": "dane_whitman",
+    "image": "/characters/dane_whitman.webp",
+    "source": "https://marvel.fandom.com/wiki/Dane_Whitman_(Earth-616)"
+  },
+  {
+    "characterId": "kazimierz_kazi_kazimierczak",
+    "image": "/characters/kazimierz_kazi_kazimierczak.webp",
+    "source": "https://marvel.fandom.com/wiki/Kazimierz_Kazimierczak_(Earth-616)"
+  },
+  {
+    "characterId": "eleanor_bishop",
+    "image": "/characters/eleanor_bishop.webp",
+    "source": "https://marvel.fandom.com/wiki/Eleanor_Bishop_(Earth-616)"
+  },
+  {
+    "characterId": "marc_spector",
+    "image": "/characters/marc_spector.webp",
+    "source": "https://marvel.fandom.com/wiki/Marc_Spector_(Earth-616)"
+  },
+  {
+    "characterId": "arthur_harrow",
+    "image": "/characters/arthur_harrow.webp",
+    "source": "https://marvel.fandom.com/wiki/Arthur_Harrow_(Earth-616)"
+  },
+  {
+    "characterId": "layla_el_faouly",
+    "image": "/characters/layla_el_faouly.webp",
+    "source": "https://marvel.fandom.com/wiki/Layla_El-Faouly_(Earth-616)"
+  },
+  {
+    "characterId": "dr_michael_morbius",
+    "image": "/characters/dr_michael_morbius.webp",
+    "source": "https://marvel.fandom.com/wiki/Michael_Morbius_(Earth-616)"
+  },
+  {
+    "characterId": "martine_bancroft",
+    "image": "/characters/martine_bancroft.webp",
+    "source": "https://marvel.fandom.com/wiki/Martine_Bancroft_(Earth-616)"
+  },
+  {
+    "characterId": "agent_simon_stroud",
+    "image": "/characters/agent_simon_stroud.webp",
+    "source": "https://marvel.fandom.com/wiki/Simon_Stroud_(Earth-616)"
+  },
+  {
+    "characterId": "america_chavez",
+    "image": "/characters/america_chavez.webp",
+    "source": "https://marvel.fandom.com/wiki/America_Chavez_(Earth-616)"
+  },
+  {
+    "characterId": "zeus",
+    "image": "/characters/zeus.webp",
+    "source": "https://marvel.fandom.com/wiki/Zeus_Panhellenios_(Earth-616)"
+  },
+  {
+    "characterId": "mary_macpherran",
+    "image": "/characters/mary_macpherran.webp",
+    "source": "https://marvel.fandom.com/wiki/Mary_MacPherran_(Earth-616)"
+  },
+  {
+    "characterId": "mallory_book",
+    "image": "/characters/mallory_book.webp",
+    "source": "https://marvel.fandom.com/wiki/Mallory_Book_(Earth-616)"
+  },
+  {
+    "characterId": "augustus_pug_pugliese",
+    "image": "/characters/augustus_pug_pugliese.webp",
+    "source": "https://marvel.fandom.com/wiki/Augustus_Pugliese_(Earth-616)"
+  },
+  {
+    "characterId": "dennis_bukowski",
+    "image": "/characters/dennis_bukowski.webp",
+    "source": "https://marvel.fandom.com/wiki/Dennis_Bukowski_(Earth-616)"
+  },
+  {
+    "characterId": "holden_holliway",
+    "image": "/characters/holden_holliway.webp",
+    "source": "https://marvel.fandom.com/wiki/Holden_Holliway_(Earth-616)"
+  },
+  {
+    "characterId": "morris_walters",
+    "image": "/characters/morris_walters.webp",
+    "source": "https://marvel.fandom.com/wiki/Morris_Walters_(Earth-616)"
+  },
+  {
+    "characterId": "adam_warlock",
+    "image": "/characters/adam_warlock.webp",
+    "source": "https://marvel.fandom.com/wiki/Adam_Warlock_(Earth-616)"
+  },
+  {
+    "characterId": "g_iah",
+    "image": "/characters/g_iah.webp",
+    "source": "https://marvel.fandom.com/wiki/G'iah_(Earth-616)"
+  },
+  {
+    "characterId": "dar_benn",
+    "image": "/characters/dar_benn.webp",
+    "source": "https://marvel.fandom.com/wiki/Dar-Benn_(Earth-616)"
+  },
+  {
+    "characterId": "aamir_khan",
+    "image": "/characters/aamir_khan.webp",
+    "source": "https://marvel.fandom.com/wiki/Aamir_Khan_(Earth-616)"
+  },
+  {
+    "characterId": "cassandra_webb",
+    "image": "/characters/cassandra_webb.webp",
+    "source": "https://marvel.fandom.com/wiki/Cassandra_Webb_(Earth-616)"
+  },
+  {
+    "characterId": "julia_cornwall",
+    "image": "/characters/julia_cornwall.webp",
+    "source": "https://marvel.fandom.com/wiki/Julia_Carpenter_(Earth-616)"
+  },
+  {
+    "characterId": "ezekiel_sims",
+    "image": "/characters/ezekiel_sims.webp",
+    "source": "https://marvel.fandom.com/wiki/Ezekiel_Sims_(Earth-616)"
+  },
+  {
+    "characterId": "cassandra_nova",
+    "image": "/characters/cassandra_nova.webp",
+    "source": "https://marvel.fandom.com/wiki/Cassandra_Nova_Xavier_(Earth-616)"
+  },
+  {
+    "characterId": "jennifer_kale",
+    "image": "/characters/jennifer_kale.webp",
+    "source": "https://marvel.fandom.com/wiki/Jennifer_Kale_(Earth-616)"
+  },
+  {
+    "characterId": "lilia_calderu",
+    "image": "/characters/lilia_calderu.webp",
+    "source": "https://marvel.fandom.com/wiki/Lilia_Calderu_(Earth-616)"
+  },
+  {
+    "characterId": "sergei_kravinoff",
+    "image": "/characters/sergei_kravinoff.webp",
+    "source": "https://marvel.fandom.com/wiki/Sergei_Kravinoff_(Earth-616)"
+  },
+  {
+    "characterId": "calypso_ezili",
+    "image": "/characters/calypso_ezili.webp",
+    "source": "https://marvel.fandom.com/wiki/Calypso_Ezili_(Earth-616)"
+  },
+  {
+    "characterId": "nikolai_kravinoff",
+    "image": "/characters/nikolai_kravinoff.webp",
+    "source": "https://marvel.fandom.com/wiki/Nikolai_Kravinoff_(Earth-616)"
+  },
+  {
+    "characterId": "ruth_bat_seraph",
+    "image": "/characters/ruth_bat_seraph.webp",
+    "source": "https://marvel.fandom.com/wiki/Ruth_Bat-Seraph_(Earth-616)"
+  },
+  {
+    "characterId": "leila_taylor",
+    "image": "/characters/leila_taylor.webp",
+    "source": "https://marvel.fandom.com/wiki/Leila_Taylor_(Earth-616)"
+  },
+  {
+    "characterId": "commander_dennis_dunphy",
+    "image": "/characters/commander_dennis_dunphy.webp",
+    "source": "https://marvel.fandom.com/wiki/Dennis_Dunphy_(Earth-616)"
+  },
+  {
+    "characterId": "riri_williams",
+    "image": "/characters/riri_williams.webp",
+    "source": "https://marvel.fandom.com/wiki/Riri_Williams_(Earth-616)"
+  },
+  {
+    "characterId": "ronnie_williams",
+    "image": "/characters/ronnie_williams.webp",
+    "source": "https://marvel.fandom.com/wiki/Ronnie_Williams_(Earth-616)"
+  },
+  {
+    "characterId": "parker_robbins",
+    "image": "/characters/parker_robbins.webp",
+    "source": "https://marvel.fandom.com/wiki/Parker_Robbins_(Earth-616)"
+  },
+  {
+    "characterId": "joe_mcgillicuddy",
+    "image": "/characters/joe_mcgillicuddy.webp",
+    "source": "https://marvel.fandom.com/wiki/Ezekiel_Stane_(Earth-616)"
+  },
+  {
+    "characterId": "galactus",
+    "image": "/characters/galactus.webp",
+    "source": "https://marvel.fandom.com/wiki/Galan_(Earth-616)"
+  },
+  {
+    "characterId": "harvey_elder",
+    "image": "/characters/harvey_elder.webp",
+    "source": "https://marvel.fandom.com/wiki/Harvey_Elder_(Earth-616)"
+  },
+  {
+    "characterId": "simon_williams",
+    "image": "/characters/simon_williams.webp",
+    "source": "https://marvel.fandom.com/wiki/Simon_Williams_(Earth-616)"
+  },
+  {
+    "characterId": "jocasta",
+    "image": "/characters/jocasta.webp",
+    "source": "https://marvel.fandom.com/wiki/Jocasta_Pym_(Earth-616)"
+  },
+  {
+    "characterId": "lisa_molinari",
+    "image": "/characters/lisa_molinari.webp",
+    "source": "https://marvel.fandom.com/wiki/Lisa_Molinari_(Earth-616)"
+  },
+  {
+    "characterId": "donald_pierce",
+    "image": "/characters/donald_pierce.webp",
+    "source": "https://marvel.fandom.com/wiki/Donald_Pierce_(Earth-616)"
+  },
+  {
+    "characterId": "deacon_frost",
+    "image": "/characters/deacon_frost.webp",
+    "source": "https://marvel.fandom.com/wiki/Deacon_Frost_(Earth-616)"
+  },
+  {
+    "characterId": "roger_dooley",
+    "image": "/characters/roger_dooley.webp",
+    "source": "https://marvel.fandom.com/wiki/Roger_Dooley_(Earth-616)"
+  },
+  {
+    "characterId": "whitney_frost",
+    "image": "/characters/whitney_frost.webp",
+    "source": "https://marvel.fandom.com/wiki/Whitney_Frost_(Earth-616)"
+  },
+  {
+    "characterId": "franklin_nelson",
+    "image": "/characters/franklin_nelson.webp",
+    "source": "https://marvel.fandom.com/wiki/Franklin_Nelson_(Earth-616)"
+  },
+  {
+    "characterId": "martin_soap",
+    "image": "/characters/martin_soap.webp",
+    "source": "https://marvel.fandom.com/wiki/Martin_Soap_(Earth-616)"
+  },
+  {
+    "characterId": "doris_urich",
+    "image": "/characters/doris_urich.webp",
+    "source": "https://marvel.fandom.com/wiki/Doris_Urich_(Earth-616)"
+  },
+  {
+    "characterId": "harold_meachum",
+    "image": "/characters/harold_meachum.webp",
+    "source": "https://marvel.fandom.com/wiki/Harold_Meachum_(Earth-616)"
+  },
+  {
+    "characterId": "wendell_rand",
+    "image": "/characters/wendell_rand.webp",
+    "source": "https://marvel.fandom.com/wiki/Wendell_Rand_(Earth-616)"
+  },
+  {
+    "characterId": "janet_ruiz",
+    "image": "/characters/janet_ruiz.webp",
+    "source": "https://marvel.fandom.com/wiki/Janet_Ruiz_(Earth-616)"
+  },
+  {
+    "characterId": "dirk_leyden",
+    "image": "/characters/dirk_leyden.webp",
+    "source": "https://marvel.fandom.com/wiki/Dirk_Leyden_(Earth-616)"
+  },
+  {
+    "characterId": "erik_gelden",
+    "image": "/characters/erik_gelden.webp",
+    "source": "https://marvel.fandom.com/wiki/Erik_Gelden_(Earth-616)"
+  },
+  {
+    "characterId": "john_bushmaster_mciver",
+    "image": "/characters/john_bushmaster_mciver.webp",
+    "source": "https://marvel.fandom.com/wiki/John_McIver_(Earth-616)"
+  },
+  {
+    "characterId": "tilda_johnson",
+    "image": "/characters/tilda_johnson.webp",
+    "source": "https://marvel.fandom.com/wiki/Tilda_Johnson_(Earth-616)"
+  },
+  {
+    "characterId": "raymond_piranha_jones",
+    "image": "/characters/raymond_piranha_jones.webp",
+    "source": "https://marvel.fandom.com/wiki/Raymond_Jones_(Earth-616)"
+  },
+  {
+    "characterId": "mary_walker",
+    "image": "/characters/mary_walker.webp",
+    "source": "https://marvel.fandom.com/wiki/Mary_Walker_(Earth-616)"
+  },
+  {
+    "characterId": "amy_bendix",
+    "image": "/characters/amy_bendix.webp",
+    "source": "https://marvel.fandom.com/wiki/Amy_Bendix_(Earth-616)"
+  },
+  {
+    "characterId": "medusalith_amaquelin",
+    "image": "/characters/medusalith_amaquelin.webp",
+    "source": "https://marvel.fandom.com/wiki/Medusalith_Amaquelin_(Earth-616)"
+  },
+  {
+    "characterId": "maximus_boltagon",
+    "image": "/characters/maximus_boltagon.webp",
+    "source": "https://marvel.fandom.com/wiki/Maximus_Boltagon_(Earth-616)"
+  },
+  {
+    "characterId": "crystalia_amaquelin",
+    "image": "/characters/crystalia_amaquelin.webp",
+    "source": "https://marvel.fandom.com/wiki/Crystalia_Amaquelin_(Earth-616)"
+  },
+  {
+    "characterId": "karnak_mander_azur",
+    "image": "/characters/karnak_mander_azur.webp",
+    "source": "https://marvel.fandom.com/wiki/Karnak_Mander-Azur_(Earth-616)"
+  },
+  {
+    "characterId": "gorgon_petragon",
+    "image": "/characters/gorgon_petragon.webp",
+    "source": "https://marvel.fandom.com/wiki/Gorgon_Petragon_(Earth-616)"
+  },
+  {
+    "characterId": "young_maximus",
+    "image": "/characters/young_maximus.webp",
+    "source": "https://marvel.fandom.com/wiki/Maximus_Boltagon_(Earth-616)"
+  },
+  {
+    "characterId": "louise_hastings",
+    "image": "/characters/louise_hastings.webp",
+    "source": "https://marvel.fandom.com/wiki/Louise_Hastings_(Earth-616)"
+  },
+  {
+    "characterId": "agent_phil_coulson",
+    "image": "/characters/agent_phil_coulson.webp",
+    "source": "https://marvel.fandom.com/wiki/Phillip_Coulson_(Earth-616)"
+  },
+  {
+    "characterId": "leo_fitz",
+    "image": "/characters/leo_fitz.webp",
+    "source": "https://marvel.fandom.com/wiki/Leopold_Fitz_(Earth-616)"
+  },
+  {
+    "characterId": "ben_parker",
+    "image": "/characters/ben_parker.webp",
+    "source": "https://marvel.fandom.com/wiki/Benjamin_Parker_(Earth-616)"
+  },
+  {
+    "characterId": "jeryn_jeri_hogarth",
+    "image": "/characters/jeryn_jeri_hogarth.webp",
+    "source": "https://marvel.fandom.com/wiki/Jeryn_Hogarth_(Earth-616)"
+  },
+  {
+    "characterId": "dr_curt_connors",
+    "image": "/characters/dr_curt_connors.webp",
+    "source": "https://marvel.fandom.com/wiki/Curtis_Connors_(Earth-616)"
+  },
+  {
+    "characterId": "janet_van_dyne",
+    "image": "/characters/janet_van_dyne.webp",
+    "source": "https://marvel.fandom.com/wiki/Janet_Van_Dyne_(Earth-616)"
+  },
+  {
+    "characterId": "everett_k_ross",
+    "image": "/characters/everett_k_ross.webp",
+    "source": "https://marvel.fandom.com/wiki/Everett_Ross_(Earth-616)"
+  },
+  {
+    "characterId": "gert_yorkes",
+    "image": "/characters/gert_yorkes.webp",
+    "source": "https://marvel.fandom.com/wiki/Gertrude_Yorkes_(Earth-616)"
+  },
+  {
+    "characterId": "mac_gargan",
+    "image": "/characters/mac_gargan.webp",
+    "source": "https://marvel.fandom.com/wiki/MacDonald_Gargan_(Earth-616)"
+  },
+  {
+    "characterId": "max_dillon",
+    "image": "/characters/max_dillon.webp",
+    "source": "https://marvel.fandom.com/wiki/Maxwell_Dillon_(Earth-616)"
+  },
+  {
+    "characterId": "kirsten_mcduffie",
+    "image": "/characters/kirsten_mcduffie.webp",
+    "source": "https://marvel.fandom.com/wiki/Kirsten_McDuffie_(Earth-616)"
+  },
+  {
+    "characterId": "karli_morgenthau",
+    "image": "/characters/karli_morgenthau.webp",
+    "source": "https://marvel.fandom.com/wiki/Karl_Morgenthau_(Earth-616)"
+  },
+  {
+    "characterId": "fred_dukes",
+    "image": "/characters/fred_dukes.webp",
+    "source": "https://marvel.fandom.com/wiki/Frederick_Dukes_(Earth-616)"
+  },
+  {
+    "characterId": "dani_moonstar",
+    "image": "/characters/dani_moonstar.webp",
+    "source": "https://marvel.fandom.com/wiki/Danielle_Moonstar_(Earth-616)"
+  },
+  {
+    "characterId": "roberto_da_costa",
+    "image": "/characters/roberto_da_costa.webp",
+    "source": "https://marvel.fandom.com/wiki/Roberto_Da_Costa_(Earth-616)"
+  },
+  {
+    "characterId": "frances_louise_barrison",
+    "image": "/characters/frances_louise_barrison.webp",
+    "source": "https://marvel.fandom.com/wiki/Frances_Barrison_(Earth-616)"
+  },
+  {
+    "characterId": "alice_wu_gulliver",
+    "image": "/characters/alice_wu_gulliver.webp",
+    "source": "https://marvel.fandom.com/wiki/Alice_Gulliver_(Earth-616)"
   }
 ]
