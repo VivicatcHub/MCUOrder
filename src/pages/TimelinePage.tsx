@@ -230,6 +230,7 @@ export function TimelinePage() {
                     actors={catalog.actors}
                     billingOverrides={catalog.billingOverrides}
                     pairPortraits={catalog.pairPortraits}
+                    characterPortraits={catalog.characterPortraits}
                     characterId={spotlight.characterId}
                     actorId={spotlight.actorId}
                     onSelectCharacter={setCharacter}

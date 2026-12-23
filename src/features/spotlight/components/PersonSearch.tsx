@@ -10,8 +10,7 @@ import {
 import { Input } from "@/components/ui/input";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
-import { ActorAvatar } from "@/components/actor-avatar";
-import { PairAvatar } from "@/components/pair-avatar";
+import { PortraitAvatar } from "@/components/portrait-avatar";
 import { cn } from "@/shared/lib/utils";
 import type {
   Actor,
@@ -19,6 +18,7 @@ import type {
   BillingOverride,
   Character,
   CharacterId,
+  CharacterPortrait,
   PairPortrait,
   Title,
 } from "@/domain/entities/title";
@@ -54,6 +54,7 @@ interface PersonSearchProps {
   titles: readonly Title[];
   billingOverrides: readonly BillingOverride[];
   pairPortraits: readonly PairPortrait[];
+  characterPortraits: readonly CharacterPortrait[];
   characterId: CharacterId | null;
   actorId: ActorId | null;
   onSelectCharacter: (id: CharacterId | null) => void;
@@ -91,6 +92,7 @@ export function PersonSearch({
   titles,
   billingOverrides,
   pairPortraits,
+  characterPortraits,
   characterId,
   actorId,
   onSelectCharacter,
@@ -161,6 +163,9 @@ export function PersonSearch({
         );
     }
 
+    const comics = new Map(
+      characterPortraits.map((portrait) => [portrait.characterId, portrait]),
+    );
     const counts =
       lens === "character"
         ? appearanceCounts(titles)
@@ -177,7 +182,7 @@ export function PersonSearch({
               appearances: counts.get(character.id) ?? 0,
               actor: null,
               pair: null,
-              image: null,
+              image: comics.get(character.id)?.image ?? null,
             }))
         : actors
             .filter((actor) => principalActors.has(actor.id))
@@ -206,6 +211,7 @@ export function PersonSearch({
     billingOverrides,
     characterNames,
     pairPortraits,
+    characterPortraits,
   ]);
 
   const matches = useMemo(() => {
@@ -305,16 +311,14 @@ export function PersonSearch({
                   row.id === selectedId && "bg-accent",
                 )}
               >
-                {row.pair && row.actor ? (
-                  <PairAvatar
+                {/* Every row gets a picture once some do, so the names stay aligned. */}
+                {(row.image || row.actor || lens === "character") && (
+                  <PortraitAvatar
                     image={row.image}
                     actor={row.actor}
+                    name={row.name}
                     className="size-14"
                   />
-                ) : (
-                  row.actor && (
-                    <ActorAvatar actor={row.actor} className="size-14" />
-                  )
                 )}
                 <span className="min-w-0 flex-1">
                   <span className="block truncate font-medium">{row.name}</span>

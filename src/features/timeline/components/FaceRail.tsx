@@ -6,6 +6,7 @@ import type {
   BillingOverride,
   Character,
   CharacterId,
+  CharacterPortrait,
   PairPortrait,
   Title,
 } from "@/domain/entities/title";
@@ -22,8 +23,7 @@ import {
   principalActorIds,
   principalCharacterIds,
 } from "@/domain/services/billing";
-import { ActorAvatar } from "@/components/actor-avatar";
-import { PairAvatar } from "@/components/pair-avatar";
+import { PortraitAvatar } from "@/components/portrait-avatar";
 import { cn } from "@/shared/lib/utils";
 import {
   PersonSearch,
@@ -56,6 +56,7 @@ interface FaceRailProps {
   actors: readonly Actor[];
   billingOverrides: readonly BillingOverride[];
   pairPortraits: readonly PairPortrait[];
+  characterPortraits: readonly CharacterPortrait[];
   characterId: CharacterId | null;
   actorId: ActorId | null;
   onSelectCharacter: (id: CharacterId | null) => void;
@@ -72,6 +73,7 @@ interface Face {
   actor: Actor | null;
   /** Pairs only. */
   pair: Pair | null;
+  /** The part's own picture; the actor's photo stands in without one. */
   image: string | null;
 }
 
@@ -109,6 +111,7 @@ export function FaceRail({
   actors,
   billingOverrides,
   pairPortraits,
+  characterPortraits,
   characterId,
   actorId,
   onSelectCharacter,
@@ -178,6 +181,9 @@ export function FaceRail({
 
     const principal = principalCharacterIds(titles, overrides);
     const counts = appearanceCounts(titles);
+    const comics = new Map(
+      characterPortraits.map((portrait) => [portrait.characterId, portrait]),
+    );
     // The face of a character is whoever played them most often.
     const playedBy = new Map<CharacterId, Map<ActorId, number>>();
     for (const title of titles) {
@@ -205,10 +211,18 @@ export function FaceRail({
         lead: leads.characters.get(character.id) ?? 0,
         actor: faceOf(character.id),
         pair: null,
-        image: null,
+        image: comics.get(character.id)?.image ?? null,
       }))
       .sort(byLead);
-  }, [lens, titles, characters, actors, billingOverrides, pairPortraits]);
+  }, [
+    lens,
+    titles,
+    characters,
+    actors,
+    billingOverrides,
+    pairPortraits,
+    characterPortraits,
+  ]);
 
   // Someone picked from the search may rank lower: they still lead the rail.
   const shown = useMemo(() => {
@@ -294,22 +308,12 @@ export function FaceRail({
                       : "bg-border group-hover:bg-metal/60",
                   )}
                 >
-                  {face.pair && face.actor ? (
-                    <PairAvatar
-                      image={face.image}
-                      actor={face.actor}
-                      className="h-[4.5rem] w-[3.75rem] border-0"
-                    />
-                  ) : face.actor ? (
-                    <ActorAvatar
-                      actor={face.actor}
-                      className="h-[4.5rem] w-[3.75rem] border-0"
-                    />
-                  ) : (
-                    <span className="grid h-[4.5rem] w-[3.75rem] place-items-center rounded-[4px] bg-muted font-display text-lg font-bold text-muted-foreground">
-                      {face.name.slice(0, 1)}
-                    </span>
-                  )}
+                  <PortraitAvatar
+                    image={face.image}
+                    actor={face.actor}
+                    name={face.name}
+                    className="h-[4.5rem] w-[3.75rem] border-0"
+                  />
                   <span
                     aria-label={`${face.count} titles`}
                     className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 rounded-[3px] bg-background px-1 font-display text-[10px] font-bold leading-[1.35] tabular-nums text-metal-ink"
@@ -365,6 +369,7 @@ export function FaceRail({
         titles={titles}
         billingOverrides={billingOverrides}
         pairPortraits={pairPortraits}
+        characterPortraits={characterPortraits}
         characterId={characterId}
         actorId={actorId}
         onSelectCharacter={onSelectCharacter}

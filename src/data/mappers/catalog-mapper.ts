@@ -159,5 +159,8 @@ export function toCatalog(dto: CatalogDto): Catalog {
         known.characters.has(pair.characterId) &&
         known.actors.has(pair.actorId),
     ),
+    characterPortraits: dto.characterPortraits.filter((portrait) =>
+      known.characters.has(portrait.characterId),
+    ),
   };
 }

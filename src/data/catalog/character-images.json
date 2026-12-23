@@ -1,0 +1,232 @@
+[
+  {
+    "characterId": "victor_von_doom",
+    "image": "/characters/victor_von_doom.webp",
+    "source": "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)"
+  },
+  {
+    "characterId": "tony_stark",
+    "image": "/characters/tony_stark.webp",
+    "source": "https://marvel.fandom.com/wiki/Anthony_Stark_(Earth-616)"
+  },
+  {
+    "characterId": "steve_rogers",
+    "image": "/characters/steve_rogers.webp",
+    "source": "https://marvel.fandom.com/wiki/Steven_Rogers_(Earth-616)"
+  },
+  {
+    "characterId": "thor",
+    "image": "/characters/thor.webp",
+    "source": "https://marvel.fandom.com/wiki/Thor_Odinson_(Earth-616)"
+  },
+  {
+    "characterId": "reed_richards",
+    "image": "/characters/reed_richards.webp",
+    "source": "https://marvel.fandom.com/wiki/Reed_Richards_(Earth-616)"
+  },
+  {
+    "characterId": "scott_lang",
+    "image": "/characters/scott_lang.webp",
+    "source": "https://marvel.fandom.com/wiki/Scott_Lang_(Earth-616)"
+  },
+  {
+    "characterId": "sam_wilson",
+    "image": "/characters/sam_wilson.webp",
+    "source": "https://marvel.fandom.com/wiki/Samuel_Wilson_(Earth-616)"
+  },
+  {
+    "characterId": "yelena_belova",
+    "image": "/characters/yelena_belova.webp",
+    "source": "https://marvel.fandom.com/wiki/Yelena_Belova_(Earth-616)"
+  },
+  {
+    "characterId": "sue_storm",
+    "image": "/characters/sue_storm.webp",
+    "source": "https://marvel.fandom.com/wiki/Susan_Storm_(Earth-616)"
+  },
+  {
+    "characterId": "ben_grimm",
+    "image": "/characters/ben_grimm.webp",
+    "source": "https://marvel.fandom.com/wiki/Benjamin_Grimm_(Earth-616)"
+  },
+  {
+    "characterId": "john_walker",
+    "image": "/characters/john_walker.webp",
+    "source": "https://marvel.fandom.com/wiki/Jonathan_Walker_(Earth-616)"
+  },
+  {
+    "characterId": "gambit",
+    "image": "/characters/gambit.webp",
+    "source": "https://marvel.fandom.com/wiki/Remy_LeBeau_(Earth-616)"
+  },
+  {
+    "characterId": "shang_chi",
+    "image": "/characters/shang_chi.webp",
+    "source": "https://marvel.fandom.com/wiki/Zheng_Shang-Chi_(Earth-616)"
+  },
+  {
+    "characterId": "erik_lensherr",
+    "image": "/characters/erik_lensherr.webp",
+    "source": "https://marvel.fandom.com/wiki/Max_Eisenhardt_(Earth-616)"
+  },
+  {
+    "characterId": "peggy_carter",
+    "image": "/characters/peggy_carter.webp",
+    "source": "https://marvel.fandom.com/wiki/Margaret_Carter_(Earth-616)"
+  },
+  {
+    "characterId": "loki",
+    "image": "/characters/loki.webp",
+    "source": "https://marvel.fandom.com/wiki/Loki_Laufeyson_(Earth-616)"
+  },
+  {
+    "characterId": "scott_summers",
+    "image": "/characters/scott_summers.webp",
+    "source": "https://marvel.fandom.com/wiki/Scott_Summers_(Earth-616)"
+  },
+  {
+    "characterId": "professor_charles_xavier",
+    "image": "/characters/professor_charles_xavier.webp",
+    "source": "https://marvel.fandom.com/wiki/Charles_Xavier_(Earth-616)"
+  },
+  {
+    "characterId": "johnny_storm",
+    "image": "/characters/johnny_storm.webp",
+    "source": "https://marvel.fandom.com/wiki/Jonathan_Storm_(Earth-616)"
+  },
+  {
+    "characterId": "bucky_barnes",
+    "image": "/characters/bucky_barnes.webp",
+    "source": "https://marvel.fandom.com/wiki/James_Buchanan_Barnes_(Earth-616)"
+  },
+  {
+    "characterId": "alexei_shostakov",
+    "image": "/characters/alexei_shostakov.webp",
+    "source": "https://marvel.fandom.com/wiki/Alexei_Shostakov_(Earth-616)"
+  },
+  {
+    "characterId": "shuri",
+    "image": "/characters/shuri.webp",
+    "source": "https://marvel.fandom.com/wiki/Shuri_(Earth-616)"
+  },
+  {
+    "characterId": "robert_reynolds",
+    "image": "/characters/robert_reynolds.webp",
+    "source": "https://marvel.fandom.com/wiki/Robert_Reynolds_(Earth-616)"
+  },
+  {
+    "characterId": "dr_henry_hank_mccoy",
+    "image": "/characters/dr_henry_hank_mccoy.webp",
+    "source": "https://marvel.fandom.com/wiki/Henry_McCoy_(Earth-616)"
+  },
+  {
+    "characterId": "cassie_lang",
+    "image": "/characters/cassie_lang.webp",
+    "source": "https://marvel.fandom.com/wiki/Cassandra_Lang_(Earth-616)"
+  },
+  {
+    "characterId": "joaquin_torres",
+    "image": "/characters/joaquin_torres.webp",
+    "source": "https://marvel.fandom.com/wiki/Joaqu%C3%ADn_Torres_(Earth-616)"
+  },
+  {
+    "characterId": "m_baku",
+    "image": "/characters/m_baku.webp",
+    "source": "https://marvel.fandom.com/wiki/M'Baku_(Earth-616)"
+  },
+  {
+    "characterId": "kurt_wagner",
+    "image": "/characters/kurt_wagner.webp",
+    "source": "https://marvel.fandom.com/wiki/Kurt_Wagner_(Earth-616)"
+  },
+  {
+    "characterId": "raven_darkholme",
+    "image": "/characters/raven_darkholme.webp",
+    "source": "https://marvel.fandom.com/wiki/Raven_Darkh%C3%B6lme_(Earth-616)"
+  },
+  {
+    "characterId": "namora",
+    "image": "/characters/namora.webp",
+    "source": "https://marvel.fandom.com/wiki/Faira_Sar_Namora_(Earth-616)"
+  },
+  {
+    "characterId": "namor",
+    "image": "/characters/namor.webp",
+    "source": "https://marvel.fandom.com/wiki/Namor_McKenzie_(Earth-616)"
+  },
+  {
+    "characterId": "attuma",
+    "image": "/characters/attuma.webp",
+    "source": "https://marvel.fandom.com/wiki/Attuma_(Earth-616)"
+  },
+  {
+    "characterId": "bruce_banner",
+    "image": "/characters/bruce_banner.webp",
+    "source": "https://marvel.fandom.com/wiki/Bruce_Banner_(Earth-616)"
+  },
+  {
+    "characterId": "mobius_m_mobius",
+    "image": "/characters/mobius_m_mobius.webp",
+    "source": "https://marvel.fandom.com/wiki/Mobius_M._Mobius_(Null-Time_Zone)"
+  },
+  {
+    "characterId": "kate_bishop",
+    "image": "/characters/kate_bishop.webp",
+    "source": "https://marvel.fandom.com/wiki/Katherine_Bishop_(Earth-616)"
+  },
+  {
+    "characterId": "kamala_khan",
+    "image": "/characters/kamala_khan.webp",
+    "source": "https://marvel.fandom.com/wiki/Kamala_Khan_(Earth-616)"
+  },
+  {
+    "characterId": "peter_parker",
+    "image": "/characters/peter_parker.webp",
+    "source": "https://marvel.fandom.com/wiki/Peter_Parker_(Earth-616)"
+  },
+  {
+    "characterId": "logan",
+    "image": "/characters/logan.webp",
+    "source": "https://marvel.fandom.com/wiki/James_Howlett_(Earth-616)"
+  },
+  {
+    "characterId": "wade_wilson",
+    "image": "/characters/wade_wilson.webp",
+    "source": "https://marvel.fandom.com/wiki/Wade_Wilson_(Earth-616)"
+  },
+  {
+    "characterId": "wanda_maximoff",
+    "image": "/characters/wanda_maximoff.webp",
+    "source": "https://marvel.fandom.com/wiki/Wanda_Maximoff_(Earth-616)"
+  },
+  {
+    "characterId": "franklin_richards",
+    "image": "/characters/franklin_richards.webp",
+    "source": "https://marvel.fandom.com/wiki/Franklin_Richards_(Earth-616)"
+  },
+  {
+    "characterId": "haazareth_amethyst",
+    "image": "/characters/haazareth_amethyst.webp",
+    "source": "https://marvel.fandom.com/wiki/Haazareth_Three_(Earth-616)"
+  },
+  {
+    "characterId": "haazareth_heliodor",
+    "image": "/characters/haazareth_heliodor.webp",
+    "source": "https://marvel.fandom.com/wiki/Haazareth_Three_(Earth-616)"
+  },
+  {
+    "characterId": "haazareth_emerald",
+    "image": "/characters/haazareth_emerald.webp",
+    "source": "https://marvel.fandom.com/wiki/Haazareth_Three_(Earth-616)"
+  },
+  {
+    "characterId": "dr_stephen_strange",
+    "image": "/characters/dr_stephen_strange.webp",
+    "source": "https://marvel.fandom.com/wiki/Stephen_Strange_(Earth-616)"
+  },
+  {
+    "characterId": "wong",
+    "image": "/characters/wong.webp",
+    "source": "https://marvel.fandom.com/wiki/Wong_(Earth-616)"
+  }
+]

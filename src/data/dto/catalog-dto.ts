@@ -67,6 +67,12 @@ export interface PairPortraitDto {
   source: string;
 }
 
+export interface CharacterPortraitDto {
+  characterId: string;
+  image: string;
+  source: string;
+}
+
 export interface CatalogDto {
   franchises: FranchiseDto[];
   characters: CharacterDto[];
@@ -75,4 +81,5 @@ export interface CatalogDto {
   billingOverrides: BillingOverrideDto[];
   dependencies: DependencyDto[];
   pairPortraits: PairPortraitDto[];
+  characterPortraits: CharacterPortraitDto[];
 }

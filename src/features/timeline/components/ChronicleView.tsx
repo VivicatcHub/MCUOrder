@@ -344,7 +344,16 @@ export function ChronicleView({
             >
               Marvel Cinematic Universe Wiki
             </a>
-            , © Marvel Studios.
+            , comics art of the characters from the{" "}
+            <a
+              href="https://marvel.fandom.com/"
+              target="_blank"
+              rel="noreferrer"
+              className="underline underline-offset-2 hover:text-foreground"
+            >
+              Marvel Database
+            </a>
+            , © Marvel.
           </p>
         </div>
 

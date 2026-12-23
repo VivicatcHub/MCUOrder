@@ -4,6 +4,7 @@ import type {
   ActorDto,
   BillingOverrideDto,
   CharacterDto,
+  CharacterPortraitDto,
   DependencyDto,
   FranchiseDto,
   PairPortraitDto,
@@ -23,6 +24,7 @@ export class StaticCatalogRepository implements CatalogRepository {
       import("../catalog/billing-overrides.json"),
       import("../catalog/dependencies.json"),
       import("../catalog/pair-images.json"),
+      import("../catalog/character-images.json"),
     ]).then(
       ([
         franchises,
@@ -32,6 +34,7 @@ export class StaticCatalogRepository implements CatalogRepository {
         billingOverrides,
         dependencies,
         pairPortraits,
+        characterPortraits,
       ]) =>
         toCatalog({
           franchises: franchises.default as unknown as FranchiseDto[],
@@ -42,6 +45,8 @@ export class StaticCatalogRepository implements CatalogRepository {
             billingOverrides.default as unknown as BillingOverrideDto[],
           dependencies: dependencies.default as unknown as DependencyDto[],
           pairPortraits: pairPortraits.default as unknown as PairPortraitDto[],
+          characterPortraits:
+            characterPortraits.default as unknown as CharacterPortraitDto[],
         }),
     );
     return this.cache;
