@@ -4,23 +4,22 @@ import { useCastLens, type CastLens } from "./cast-lens";
 const LABEL: Record<CastLens, string> = {
   character: "Characters",
   actor: "Actors",
-  pair: "Pairs",
 };
 
-/** Swaps the cast pictures between comics art, actors and actors in the part. */
+/** Swaps the cast pictures between comics art and actors. */
 export function CastLensToggle({ className }: { className?: string }) {
   const [lens, setLens] = useCastLens();
 
   return (
     <div
       role="radiogroup"
-      aria-label="Show the cast as characters, actors or pairs"
+      aria-label="Show the cast as characters or actors"
       className={cn(
         "flex rounded-[5px] border bg-card/70 p-0.5 text-[10px]",
         className,
       )}
     >
-      {(["character", "actor", "pair"] as const).map((value) => (
+      {(["character", "actor"] as const).map((value) => (
         <button
           key={value}
           type="button"

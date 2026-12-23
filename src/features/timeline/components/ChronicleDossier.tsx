@@ -60,7 +60,7 @@ export function ChronicleDossier({
   const hidden = isHidden(title.id);
   const { spotlight } = useSpotlight();
   const [lens] = useCastLens();
-  const { imageFor, zoomAlso } = usePortraits();
+  const imageFor = usePortraits();
 
   const recurring = useMemo(
     () => (catalog ? recurringCharacterIds(catalog.titles) : new Set<string>()),
@@ -222,7 +222,6 @@ export function ChronicleDossier({
                   <li key={`${character.id}-${actor.id}`} className="min-w-0">
                     <ImageZoom
                       src={image ?? actor.photo}
-                      also={zoomAlso(lens, character.id)}
                       label={`${character.name} · ${actor.name}`}
                     >
                       <PortraitAvatar

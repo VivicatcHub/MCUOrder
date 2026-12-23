@@ -52,16 +52,6 @@ export interface CharacterPortrait {
   readonly source: string;
 }
 
-/** A character as played by one actor, with the picture of that actor in the part. */
-export interface PairPortrait {
-  readonly characterId: CharacterId;
-  readonly actorId: ActorId;
-
-  readonly image: string;
-  /** Where the picture comes from, for credit. */
-  readonly source: string;
-}
-
 export interface Franchise {
   readonly id: FranchiseId;
   readonly name: string;
@@ -109,7 +99,6 @@ export interface Catalog {
 
   readonly billingOverrides: readonly BillingOverride[];
   readonly dependencies: readonly FilmDependency[];
-  readonly pairPortraits: readonly PairPortrait[];
   readonly characterPortraits: readonly CharacterPortrait[];
 }
 

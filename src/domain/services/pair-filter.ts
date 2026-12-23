@@ -1,9 +1,4 @@
-import type {
-  ActorId,
-  CharacterId,
-  PairPortrait,
-  Title,
-} from "../entities/title";
+import type { ActorId, CharacterId, Title } from "../entities/title";
 
 /** One character as played by one actor: Thor as Chris Hemsworth, not Thor at large. */
 export interface Pair {
@@ -65,15 +60,4 @@ export function pairTallies(
   }
 
   return [...tallies.values()];
-}
-
-export function indexPairPortraits(
-  portraits: readonly PairPortrait[],
-): ReadonlyMap<string, PairPortrait> {
-  return new Map(
-    portraits.map((portrait) => [
-      pairKey(portrait.characterId, portrait.actorId),
-      portrait,
-    ]),
-  );
 }

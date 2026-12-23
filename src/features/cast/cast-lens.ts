@@ -1,13 +1,13 @@
 import { useSyncExternalStore } from "react";
 
 /** Which picture a cast tile shows; the order of the cast never changes. */
-export type CastLens = "character" | "actor" | "pair";
+export type CastLens = "character" | "actor";
 
 const STORAGE_KEY = "marvel-order:cast-lens:v1";
 const DEFAULT_LENS: CastLens = "actor";
 
 const isCastLens = (value: unknown): value is CastLens =>
-  value === "character" || value === "actor" || value === "pair";
+  value === "character" || value === "actor";
 
 function read(): CastLens {
   try {

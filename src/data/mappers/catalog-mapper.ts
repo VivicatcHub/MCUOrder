@@ -153,12 +153,7 @@ export function toCatalog(dto: CatalogDto): Catalog {
       toBillingOverride(override, known, titleIds),
     ),
     dependencies: dto.dependencies.map((dep) => toDependency(dep, titleIds)),
-    // A picture for a pair the catalog no longer has is dropped, not an error.
-    pairPortraits: dto.pairPortraits.filter(
-      (pair) =>
-        known.characters.has(pair.characterId) &&
-        known.actors.has(pair.actorId),
-    ),
+    // A picture for a character the catalog no longer has is dropped, not an error.
     characterPortraits: dto.characterPortraits.filter((portrait) =>
       known.characters.has(portrait.characterId),
     ),

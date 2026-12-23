@@ -85,7 +85,7 @@ export function TitleDetailsPage() {
   const { isHidden } = useSpoilers();
   const { setCharacter, setActor } = useSpotlight();
   const [lens] = useCastLens();
-  const { imageFor, zoomAlso } = usePortraits();
+  const imageFor = usePortraits();
   const [searchParams] = useSearchParams();
   const showSupporting = searchParams.get(FULL_CAST) === "1";
 
@@ -355,7 +355,6 @@ export function TitleDetailsPage() {
                   {actor ? (
                     <ImageZoom
                       src={imageFor(lens, characterId) ?? actor.photo}
-                      also={zoomAlso(lens, characterId)}
                       label={`${character.name} · ${actor.name}`}
                     >
                       <Link
@@ -431,7 +430,6 @@ export function TitleDetailsPage() {
                       {actor ? (
                         <ImageZoom
                           src={imageFor(lens, characterId) ?? actor.photo}
-                          also={zoomAlso(lens, characterId)}
                           label={`${character.name} · ${actor.name}`}
                         >
                           <PortraitAvatar
