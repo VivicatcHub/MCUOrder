@@ -12,6 +12,9 @@ export function creditFor(
   characters: readonly Character[],
   actors: readonly Actor[],
 ): SpotlightCredit | null {
+  // A pair names both already: nothing to add under each title.
+  if (spotlight.characterId && spotlight.actorId) return null;
+
   if (spotlight.characterId) {
     const playing = actorsForCharacter(title, spotlight.characterId, actors);
     return playing.length > 0 ? { kind: "actors", actors: playing } : null;

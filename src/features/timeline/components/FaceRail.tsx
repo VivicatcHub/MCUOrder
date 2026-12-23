@@ -6,8 +6,15 @@ import type {
   BillingOverride,
   Character,
   CharacterId,
+  PairPortrait,
   Title,
 } from "@/domain/entities/title";
+import {
+  indexPairPortraits,
+  pairKey,
+  pairTallies,
+  type Pair,
+} from "@/domain/services/pair-filter";
 import { appearanceCounts } from "@/domain/services/character-filter";
 import { actorAppearanceCounts } from "@/domain/services/actor-filter";
 import {
@@ -16,6 +23,7 @@ import {
   principalCharacterIds,
 } from "@/domain/services/billing";
 import { ActorAvatar } from "@/components/actor-avatar";
+import { PairAvatar } from "@/components/pair-avatar";
 import { cn } from "@/shared/lib/utils";
 import {
   PersonSearch,
@@ -47,10 +55,12 @@ interface FaceRailProps {
   characters: readonly Character[];
   actors: readonly Actor[];
   billingOverrides: readonly BillingOverride[];
+  pairPortraits: readonly PairPortrait[];
   characterId: CharacterId | null;
   actorId: ActorId | null;
   onSelectCharacter: (id: CharacterId | null) => void;
   onSelectActor: (id: ActorId | null) => void;
+  onSelectPair: (pair: Pair | null) => void;
 }
 
 interface Face {
@@ -60,7 +70,34 @@ interface Face {
   count: number;
   lead: number;
   actor: Actor | null;
+  /** Pairs only. */
+  pair: Pair | null;
+  image: string | null;
 }
+
+/** Which tile is lit in each lens: a pair lights only the Pairs lens. */
+function selectedFace(
+  lens: Lens,
+  characterId: CharacterId | null,
+  actorId: ActorId | null,
+): string | null {
+  if (lens === "pair")
+    return characterId && actorId ? pairKey(characterId, actorId) : null;
+  if (characterId && actorId) return null;
+  return lens === "actor" ? actorId : characterId;
+}
+
+const LENS_LABEL: Record<Lens, string> = {
+  character: "Characters",
+  actor: "Actors",
+  pair: "Pairs",
+};
+
+const FIND_LABEL: Record<Lens, string> = {
+  character: "Find a character",
+  actor: "Find an actor",
+  pair: "Find a pair",
+};
 
 const byLead = (a: Face, b: Face) =>
   b.lead - a.lead || b.count - a.count || a.name.localeCompare(b.name);
@@ -71,19 +108,55 @@ export function FaceRail({
   characters,
   actors,
   billingOverrides,
+  pairPortraits,
   characterId,
   actorId,
   onSelectCharacter,
   onSelectActor,
+  onSelectPair,
 }: FaceRailProps) {
-  const [lens, setLens] = useState<Lens>(actorId ? "actor" : "character");
+  const [lens, setLens] = useState<Lens>(
+    characterId && actorId ? "pair" : actorId ? "actor" : "character",
+  );
   const [searching, setSearching] = useState(false);
-  const selectedId = lens === "actor" ? actorId : characterId;
+  const selectedId = selectedFace(lens, characterId, actorId);
 
   const faces = useMemo<Face[]>(() => {
     const overrides = indexBillingOverrides(billingOverrides, titles);
     const actorById = new Map(actors.map((actor) => [actor.id, actor]));
     const leads = leadCounts(titles);
+
+    if (lens === "pair") {
+      const principalCharacters = principalCharacterIds(titles, overrides);
+      const principalActors = principalActorIds(titles, overrides);
+      const characterById = new Map(characters.map((c) => [c.id, c]));
+      const portraits = indexPairPortraits(pairPortraits);
+      return pairTallies(titles, LEAD_BILLING)
+        .filter(
+          (pair) =>
+            principalCharacters.has(pair.characterId) &&
+            principalActors.has(pair.actorId),
+        )
+        .flatMap((pair) => {
+          const character = characterById.get(pair.characterId);
+          const actor = actorById.get(pair.actorId);
+          if (!character || !actor) return [];
+          const key = pairKey(pair.characterId, pair.actorId);
+          return [
+            {
+              id: key,
+              name: character.name,
+              caption: actor.name,
+              count: pair.count,
+              lead: pair.lead,
+              actor,
+              pair: { characterId: pair.characterId, actorId: pair.actorId },
+              image: portraits.get(key)?.image ?? null,
+            },
+          ];
+        })
+        .sort(byLead);
+    }
 
     if (lens === "actor") {
       const principal = principalActorIds(titles, overrides);
@@ -97,6 +170,8 @@ export function FaceRail({
           count: counts.get(actor.id) ?? 0,
           lead: leads.actors.get(actor.id) ?? 0,
           actor,
+          pair: null,
+          image: null,
         }))
         .sort(byLead);
     }
@@ -129,9 +204,11 @@ export function FaceRail({
         count: counts.get(character.id) ?? 0,
         lead: leads.characters.get(character.id) ?? 0,
         actor: faceOf(character.id),
+        pair: null,
+        image: null,
       }))
       .sort(byLead);
-  }, [lens, titles, characters, actors, billingOverrides]);
+  }, [lens, titles, characters, actors, billingOverrides, pairPortraits]);
 
   // Someone picked from the search may rank lower: they still lead the rail.
   const shown = useMemo(() => {
@@ -141,10 +218,11 @@ export function FaceRail({
     return picked ? [picked, ...top.slice(0, FACES - 1)] : top;
   }, [faces, selectedId]);
 
-  const select = (id: string) => {
-    const next = id === selectedId ? null : id;
-    if (lens === "character") onSelectCharacter(next);
-    else onSelectActor(next);
+  const select = (face: Face) => {
+    const off = face.id === selectedId;
+    if (face.pair) onSelectPair(off ? null : face.pair);
+    else if (lens === "character") onSelectCharacter(off ? null : face.id);
+    else onSelectActor(off ? null : face.id);
   };
 
   return (
@@ -153,10 +231,10 @@ export function FaceRail({
         <h2 className="text-sm font-bold tracking-wide">Follow</h2>
         <div
           role="radiogroup"
-          aria-label="Characters or actors"
+          aria-label="Characters, actors or pairs"
           className="flex rounded-[5px] border bg-card/70 p-0.5 text-xs"
         >
-          {(["character", "actor"] as const).map((value) => (
+          {(["character", "actor", "pair"] as const).map((value) => (
             <button
               key={value}
               type="button"
@@ -171,7 +249,7 @@ export function FaceRail({
                   : "text-muted-foreground hover:text-foreground",
               )}
             >
-              {value === "character" ? "Characters" : "Actors"}
+              {LENS_LABEL[value]}
             </button>
           ))}
         </div>
@@ -197,7 +275,7 @@ export function FaceRail({
             <li key={face.id} className="shrink-0">
               <button
                 type="button"
-                onClick={() => select(face.id)}
+                onClick={() => select(face)}
                 aria-pressed={selected}
                 title={
                   face.caption ? `${face.name} — ${face.caption}` : face.name
@@ -216,7 +294,13 @@ export function FaceRail({
                       : "bg-border group-hover:bg-metal/60",
                   )}
                 >
-                  {face.actor ? (
+                  {face.pair && face.actor ? (
+                    <PairAvatar
+                      image={face.image}
+                      actor={face.actor}
+                      className="h-[4.5rem] w-[3.75rem] border-0"
+                    />
+                  ) : face.actor ? (
                     <ActorAvatar
                       actor={face.actor}
                       className="h-[4.5rem] w-[3.75rem] border-0"
@@ -233,9 +317,20 @@ export function FaceRail({
                     {face.count}
                   </span>
                 </span>
-                <span className="mt-1 line-clamp-2 text-[10.5px] font-medium leading-tight">
-                  {face.name}
-                </span>
+                {face.pair ? (
+                  <span className="mt-1 w-full min-w-0 text-[10.5px] leading-tight">
+                    <span className="block truncate font-medium">
+                      {face.name}
+                    </span>
+                    <span className="block truncate text-muted-foreground">
+                      {face.caption}
+                    </span>
+                  </span>
+                ) : (
+                  <span className="mt-1 line-clamp-2 text-[10.5px] font-medium leading-tight">
+                    {face.name}
+                  </span>
+                )}
               </button>
             </li>
           );
@@ -254,7 +349,7 @@ export function FaceRail({
               <Search className="size-5" />
             </span>
             <span className="mt-1 line-clamp-2 text-[10.5px] font-medium leading-tight text-muted-foreground group-hover:text-foreground">
-              {lens === "character" ? "Find a character" : "Find an actor"}
+              {FIND_LABEL[lens]}
             </span>
           </button>
         </li>
@@ -269,10 +364,12 @@ export function FaceRail({
         actors={actors}
         titles={titles}
         billingOverrides={billingOverrides}
+        pairPortraits={pairPortraits}
         characterId={characterId}
         actorId={actorId}
         onSelectCharacter={onSelectCharacter}
         onSelectActor={onSelectActor}
+        onSelectPair={onSelectPair}
       />
     </section>
   );

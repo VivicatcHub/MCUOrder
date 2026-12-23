@@ -44,6 +44,7 @@ export function TimelinePage() {
     spotlight,
     setCharacter,
     setActor,
+    setPair,
     setStudio,
     setType,
     setPhase,
@@ -228,10 +229,12 @@ export function TimelinePage() {
                     characters={catalog.characters}
                     actors={catalog.actors}
                     billingOverrides={catalog.billingOverrides}
+                    pairPortraits={catalog.pairPortraits}
                     characterId={spotlight.characterId}
                     actorId={spotlight.actorId}
                     onSelectCharacter={setCharacter}
                     onSelectActor={setActor}
+                    onSelectPair={setPair}
                   />
                 )
               }

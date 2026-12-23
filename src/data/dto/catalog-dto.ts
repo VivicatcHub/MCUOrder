@@ -60,6 +60,13 @@ export interface DependencyDto {
   prerequisites: string[];
 }
 
+export interface PairPortraitDto {
+  characterId: string;
+  actorId: string;
+  image: string;
+  source: string;
+}
+
 export interface CatalogDto {
   franchises: FranchiseDto[];
   characters: CharacterDto[];
@@ -67,4 +74,5 @@ export interface CatalogDto {
   titles: TitleDto[];
   billingOverrides: BillingOverrideDto[];
   dependencies: DependencyDto[];
+  pairPortraits: PairPortraitDto[];
 }

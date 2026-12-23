@@ -91,20 +91,24 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
       if (!characterId && !actorId) {
         const saved = spotlightStorage.read();
         if (saved) {
-          patch((params) =>
-            params.set(saved.lens === "actor" ? ACTOR : CHARACTER, saved.id),
-          );
+          patch((params) => {
+            if (saved.lens === "actor") params.set(ACTOR, saved.id);
+            else params.set(CHARACTER, saved.id);
+            if (saved.lens === "pair") params.set(ACTOR, saved.actorId);
+          });
           return;
         }
       }
     }
     if (!persist) return;
     spotlightStorage.write(
-      actorId
-        ? { lens: "actor", id: actorId }
-        : characterId
-          ? { lens: "character", id: characterId }
-          : null,
+      characterId && actorId
+        ? { lens: "pair", id: characterId, actorId }
+        : actorId
+          ? { lens: "actor", id: actorId }
+          : characterId
+            ? { lens: "character", id: characterId }
+            : null,
     );
   }, [persist, characterId, actorId, patch]);
 
@@ -124,6 +128,21 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
         params.delete(CHARACTER);
         if (id) params.set(ACTOR, id);
         else params.delete(ACTOR);
+      }),
+    [patch],
+  );
+
+  // Both at once: the list keeps the titles crediting this actor in this part.
+  const setPair = useCallback(
+    (pair: { characterId: CharacterId; actorId: ActorId } | null) =>
+      patch((params) => {
+        if (pair) {
+          params.set(CHARACTER, pair.characterId);
+          params.set(ACTOR, pair.actorId);
+        } else {
+          params.delete(CHARACTER);
+          params.delete(ACTOR);
+        }
       }),
     [patch],
   );
@@ -236,6 +255,7 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
     spotlight,
     setCharacter,
     setActor,
+    setPair,
     setStudio,
     setType,
     setPhase,

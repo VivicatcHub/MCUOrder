@@ -30,6 +30,7 @@ one character or actor, and tick off what you have already watched.
 - 📜 **Year by year**: every title numbered in the chosen order, grouped under its year. On wide screens, the title you point at opens on the right with its cast.
 - 🔀 **Two orders**: release date, or chronological (in-universe) order.
 - 🧑 **Follow someone**: the faces most often in a lead part sit above the list, for characters or for actors (recasts included). The last tile searches everyone else.
+- 🔗 **Follow a pair**: one character as played by one actor, such as Johnny Storm by Chris Evans rather than by Joseph Quinn. Pairs from *Avengers: Doomsday* show the actor in the part, from the Marvel Cinematic Universe Wiki; the others show the actor's photo. The link carries both, as in `?c=johnny_storm&a=chris_evans`.
 - 🎯 **Filters**, in a side panel that the *Filters* button shows and hides: order, type, released or upcoming, watched status, *Road to…* (what to watch before a given film), phase, studio and universe. On wide screens the panel takes the place of the title preview; on a phone it slides in from the right.
 - 🔎 **Search** by title, franchise, phase, studio or year.
 - ✅ **Watched list**, stored in your browser. The header counts what you have watched among the titles on screen, filters included, and a thin bar under it fills as you go.

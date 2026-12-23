@@ -1,6 +1,7 @@
 import type { ActorId, CharacterId, Title, TitleId } from "../entities/title";
 import { featuresActor } from "./actor-filter";
 import { featuresCharacter } from "./character-filter";
+import { featuresPair } from "./pair-filter";
 import { matchesPhase, type PhaseFilter } from "./phase-filter";
 import { matchesRelease, type ReleaseFilter } from "./release-filter";
 import { matchesRoadTo } from "./road-to-filter";
@@ -10,6 +11,7 @@ import { matchesUniverse, type UniverseFilter } from "./universe-filter";
 import { matchesWatchedFilter, type WatchedFilter } from "./watched-filter";
 
 export interface Spotlight {
+  /** With actorId too, a pair: this character as played by this actor. */
   readonly characterId: CharacterId | null;
   readonly actorId: ActorId | null;
   readonly studio: StudioFilter;
@@ -42,6 +44,7 @@ export function isSpotlit(
   return (
     featuresCharacter(title, spotlight.characterId) &&
     featuresActor(title, spotlight.actorId) &&
+    featuresPair(title, spotlight.characterId, spotlight.actorId) &&
     matchesStudio(title, spotlight.studio) &&
     matchesType(title, spotlight.type) &&
     matchesPhase(title, spotlight.phase) &&

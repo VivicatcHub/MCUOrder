@@ -2,19 +2,20 @@ import type { ActorId, CharacterId } from "@/domain/entities/title";
 
 const STORAGE_KEY = "marvel-order:spotlight:v1";
 
-export interface FollowedPerson {
-  lens: "character" | "actor";
-  id: CharacterId | ActorId;
-}
+export type FollowedPerson =
+  | { lens: "character"; id: CharacterId }
+  | { lens: "actor"; id: ActorId }
+  | { lens: "pair"; id: CharacterId; actorId: ActorId };
+
+const isId = (value: unknown): value is string =>
+  typeof value === "string" && value.length > 0;
 
 const isFollowedPerson = (value: unknown): value is FollowedPerson => {
   if (typeof value !== "object" || value === null) return false;
-  const person = value as Partial<FollowedPerson>;
-  return (
-    (person.lens === "character" || person.lens === "actor") &&
-    typeof person.id === "string" &&
-    person.id.length > 0
-  );
+  const person = value as { lens?: unknown; id?: unknown; actorId?: unknown };
+  if (!isId(person.id)) return false;
+  if (person.lens === "pair") return isId(person.actorId);
+  return person.lens === "character" || person.lens === "actor";
 };
 
 export const spotlightStorage = {

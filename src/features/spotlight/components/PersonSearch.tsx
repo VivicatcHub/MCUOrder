@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Drama, Heart, Search } from "lucide-react";
+import { Drama, Heart, Link2, Search } from "lucide-react";
 import {
   Dialog,
   DialogContent,
@@ -11,6 +11,7 @@ import { Input } from "@/components/ui/input";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { ActorAvatar } from "@/components/actor-avatar";
+import { PairAvatar } from "@/components/pair-avatar";
 import { cn } from "@/shared/lib/utils";
 import type {
   Actor,
@@ -18,8 +19,15 @@ import type {
   BillingOverride,
   Character,
   CharacterId,
+  PairPortrait,
   Title,
 } from "@/domain/entities/title";
+import {
+  indexPairPortraits,
+  pairKey,
+  pairTallies,
+  type Pair,
+} from "@/domain/services/pair-filter";
 import { appearanceCounts } from "@/domain/services/character-filter";
 import {
   actorAppearanceCounts,
@@ -32,7 +40,7 @@ import {
 } from "@/domain/services/billing";
 import { useHasHover } from "@/shared/hooks/use-media-query";
 
-export type Lens = "character" | "actor";
+export type Lens = "character" | "actor" | "pair";
 
 const MAX_ROWS = 60;
 
@@ -45,10 +53,12 @@ interface PersonSearchProps {
   actors: readonly Actor[];
   titles: readonly Title[];
   billingOverrides: readonly BillingOverride[];
+  pairPortraits: readonly PairPortrait[];
   characterId: CharacterId | null;
   actorId: ActorId | null;
   onSelectCharacter: (id: CharacterId | null) => void;
   onSelectActor: (id: ActorId | null) => void;
+  onSelectPair: (pair: Pair | null) => void;
 }
 
 interface Row {
@@ -59,7 +69,16 @@ interface Row {
   appearances: number;
 
   actor: Actor | null;
+  /** Pairs only. */
+  pair: Pair | null;
+  image: string | null;
 }
+
+const PLACEHOLDER: Record<Lens, string> = {
+  character: "Search a name or a codename…",
+  actor: "Search an actor or a part they play…",
+  pair: "Search a character or the actor playing them…",
+};
 
 /** Search everyone in the catalog, by name, codename or part played. */
 export function PersonSearch({
@@ -71,16 +90,27 @@ export function PersonSearch({
   actors,
   titles,
   billingOverrides,
+  pairPortraits,
   characterId,
   actorId,
   onSelectCharacter,
   onSelectActor,
+  onSelectPair,
 }: PersonSearchProps) {
   const [query, setQuery] = useState("");
 
   const hasHover = useHasHover();
 
-  const selectedId = lens === "actor" ? actorId : characterId;
+  const selectedId =
+    lens === "pair"
+      ? characterId && actorId
+        ? pairKey(characterId, actorId)
+        : null
+      : characterId && actorId
+        ? null
+        : lens === "actor"
+          ? actorId
+          : characterId;
 
   const characterNames = useMemo(
     () =>
@@ -95,6 +125,41 @@ export function PersonSearch({
     const principalCharacters = principalCharacterIds(titles, overrides);
     const principalActors = principalActorIds(titles, overrides);
     const played = charactersByActor(titles);
+
+    if (lens === "pair") {
+      const characterById = new Map(characters.map((c) => [c.id, c]));
+      const actorById = new Map(actors.map((a) => [a.id, a]));
+      const portraits = indexPairPortraits(pairPortraits);
+      return pairTallies(titles, 0)
+        .filter(
+          (pair) =>
+            principalCharacters.has(pair.characterId) &&
+            principalActors.has(pair.actorId),
+        )
+        .flatMap((pair): Row[] => {
+          const character = characterById.get(pair.characterId);
+          const actor = actorById.get(pair.actorId);
+          if (!character || !actor) return [];
+          const key = pairKey(pair.characterId, pair.actorId);
+          return [
+            {
+              id: key,
+              name: character.name,
+              caption: character.aka
+                ? `${actor.name} · ${character.aka}`
+                : actor.name,
+              appearances: pair.count,
+              actor,
+              pair: { characterId: pair.characterId, actorId: pair.actorId },
+              image: portraits.get(key)?.image ?? null,
+            },
+          ];
+        })
+        .sort(
+          (a, b) =>
+            b.appearances - a.appearances || a.name.localeCompare(b.name),
+        );
+    }
 
     const counts =
       lens === "character"
@@ -111,6 +176,8 @@ export function PersonSearch({
               caption: character.aka ?? null,
               appearances: counts.get(character.id) ?? 0,
               actor: null,
+              pair: null,
+              image: null,
             }))
         : actors
             .filter((actor) => principalActors.has(actor.id))
@@ -123,6 +190,8 @@ export function PersonSearch({
                 .join(", "),
               appearances: counts.get(actor.id) ?? 0,
               actor,
+              pair: null,
+              image: null,
             }));
 
     return rows.sort(
@@ -136,6 +205,7 @@ export function PersonSearch({
     titles,
     billingOverrides,
     characterNames,
+    pairPortraits,
   ]);
 
   const matches = useMemo(() => {
@@ -156,10 +226,11 @@ export function PersonSearch({
       : null;
   const rows = pinned ? [pinned, ...capped] : capped;
 
-  const select = (id: string) => {
-    const next = id === selectedId ? null : id;
-    if (lens === "character") onSelectCharacter(next);
-    else onSelectActor(next);
+  const select = (row: Row) => {
+    const off = row.id === selectedId;
+    if (row.pair) onSelectPair(off ? null : row.pair);
+    else if (lens === "character") onSelectCharacter(off ? null : row.id);
+    else onSelectActor(off ? null : row.id);
     onOpenChange(false);
   };
 
@@ -173,7 +244,7 @@ export function PersonSearch({
     >
       <DialogContent className="max-w-lg">
         <DialogHeader>
-          <DialogTitle>Follow a character — or the actor</DialogTitle>
+          <DialogTitle>Follow a character, an actor, or both</DialogTitle>
           <DialogDescription>
             Everything they are not in leaves the list. The choice stays in the
             URL, so the view is shareable.
@@ -184,7 +255,7 @@ export function PersonSearch({
           type="single"
           value={lens}
           onValueChange={(next) => next && onLensChange(next as Lens)}
-          aria-label="Follow a character or an actor"
+          aria-label="Follow a character, an actor or a pair"
           className="gap-0.5 self-start rounded-[5px] border bg-card/70 p-0.5"
         >
           <ToggleGroupItem
@@ -201,6 +272,13 @@ export function PersonSearch({
             <Drama className="size-3.5" />
             Actors
           </ToggleGroupItem>
+          <ToggleGroupItem
+            value="pair"
+            className="h-8 gap-1.5 px-3 text-xs font-medium data-[state=on]:bg-primary data-[state=on]:text-primary-foreground"
+          >
+            <Link2 className="size-3.5" />
+            Pairs
+          </ToggleGroupItem>
         </ToggleGroup>
 
         <div className="relative">
@@ -209,11 +287,7 @@ export function PersonSearch({
             autoFocus={hasHover}
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder={
-              lens === "character"
-                ? "Search a name or a codename…"
-                : "Search an actor or a part they play…"
-            }
+            placeholder={PLACEHOLDER[lens]}
             className="pl-9"
           />
         </div>
@@ -224,15 +298,23 @@ export function PersonSearch({
               <button
                 key={row.id}
                 type="button"
-                onClick={() => select(row.id)}
+                onClick={() => select(row)}
                 className={cn(
                   "flex min-h-11 items-center justify-between gap-3 rounded-lg px-3 py-2 text-left text-sm transition-colors",
                   "hover:bg-accent focus-visible:bg-accent focus-visible:outline-none",
                   row.id === selectedId && "bg-accent",
                 )}
               >
-                {row.actor && (
-                  <ActorAvatar actor={row.actor} className="size-14" />
+                {row.pair && row.actor ? (
+                  <PairAvatar
+                    image={row.image}
+                    actor={row.actor}
+                    className="size-14"
+                  />
+                ) : (
+                  row.actor && (
+                    <ActorAvatar actor={row.actor} className="size-14" />
+                  )
                 )}
                 <span className="min-w-0 flex-1">
                   <span className="block truncate font-medium">{row.name}</span>

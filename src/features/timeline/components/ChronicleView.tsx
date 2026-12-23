@@ -335,7 +335,16 @@ export function ChronicleView({
               TMDB
             </a>
             . This product uses the TMDB API but is not endorsed or certified by
-            TMDB.
+            TMDB. Pictures of actors in their parts from the{" "}
+            <a
+              href="https://marvelcinematicuniverse.fandom.com/"
+              target="_blank"
+              rel="noreferrer"
+              className="underline underline-offset-2 hover:text-foreground"
+            >
+              Marvel Cinematic Universe Wiki
+            </a>
+            , © Marvel Studios.
           </p>
         </div>
 
