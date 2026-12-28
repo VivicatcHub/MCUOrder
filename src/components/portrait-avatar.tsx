@@ -30,7 +30,11 @@ export function PortraitAvatar({
         alt=""
         loading="lazy"
         draggable={false}
-        className={cn(shape, "bg-white object-cover object-[50%_20%]")}
+        className={cn(
+          shape,
+          "bg-white object-cover object-[50%_20%]",
+          className,
+        )}
       />
     );
 

@@ -25,6 +25,7 @@ import {
 } from "@/features/spotlight/components/FiltersPanel";
 import { useSpotlight } from "@/features/spotlight/hooks/useSpotlight";
 import { TitleSearch } from "@/features/search/components/TitleSearch";
+import { ExtrasMenu } from "@/features/extras/ExtrasMenu";
 import { FeedbackButton } from "@/features/feedback/components/FeedbackButton";
 import {
   WatchedBar,
@@ -142,11 +143,11 @@ export function TimelinePage() {
 
   return (
     <div className="flex h-dvh flex-col overflow-hidden">
-      <header className="relative z-10 flex items-center gap-x-2 border-b bg-background/80 px-3 py-2.5 backdrop-blur sm:gap-x-3 sm:px-4 sm:py-3">
+      <header className="relative z-10 flex items-center gap-x-1.5 border-b bg-background/80 px-3 py-2.5 backdrop-blur sm:gap-x-3 sm:px-4 sm:py-3">
         <div className="mr-auto flex min-w-0 items-center gap-2">
           <BrandLogo className="size-8 shrink-0 sm:size-9" />
           <div className="flex min-w-0 flex-col sm:flex-row sm:items-baseline sm:gap-2.5">
-            <h1 className="truncate text-lg font-bold tracking-[0.04em] sm:text-xl">
+            <h1 className="truncate text-lg font-bold tracking-[0.04em] max-[379px]:text-[15px] sm:text-xl">
               Marvel Order
             </h1>
             <p className="flex min-w-0 items-baseline gap-1.5 text-[11px] text-muted-foreground sm:text-xs">
@@ -172,6 +173,8 @@ export function TimelinePage() {
               action="center"
               onSelect={onSearchSelect}
             />
+
+            <ExtrasMenu />
 
             <FeedbackButton />
 

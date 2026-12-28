@@ -37,6 +37,9 @@ one character or actor, and tick off what you have already watched.
 - ✅ **Watched list**, stored in your browser. The header counts what you have watched among the titles on screen, filters included, and a thin bar under it fills as you go.
 - 🙈 **Spoiler guard**: the newest live-action film and the newest Marvel Studios live-action series ask once whether you have seen them. Until you mark one as watched, its cast stays hidden and it is left out of character and actor filters. When a newer one comes out, the previous one is shown to everyone.
 - 🔗 **Shareable links**: every filter lives in the URL.
+- 🎁 **Doomsday extras**, behind the gift button. Both keep their spoilers hidden until you have seen *Avengers: Doomsday* or ask for them.
+  - **Victor's Xmas List** (`/xmas-list`): the names Robert Downey Jr. posted as Doctor Doom's Christmas list, each with a face, filtered by group.
+  - **After Doomsday** (`/after-doomsday`): the place and the bio Marvel's official Instagram accounts now give each character.
 - 💬 **Feedback**: report a mistake or suggest a missing title from the list or any title page.
 - 🌗 **Two themes**: **light** follows God Emperor Doom (white marble and gold), **dark** follows Doctor Doom (black and green). The theme follows your device until you pick one from the theme button; a link can carry `?theme=light` or `?theme=dark`.
 
