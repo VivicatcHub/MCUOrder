@@ -457,7 +457,7 @@
   {
     "characterId": "rocket",
     "image": "/characters/rocket.webp",
-    "source": "https://marvel.fandom.com/wiki/Rocket_(Morinus)_(Earth-616)"
+    "source": "https://marvel.fandom.com/wiki/Rocket_Raccoon_(Earth-616)"
   },
   {
     "characterId": "valentina_allegra_de_fontaine",
@@ -1808,5 +1808,35 @@
     "characterId": "alice_wu_gulliver",
     "image": "/characters/alice_wu_gulliver.webp",
     "source": "https://marvel.fandom.com/wiki/Alice_Gulliver_(Earth-616)"
+  },
+  {
+    "characterId": "johann_schmidt",
+    "image": "/characters/johann_schmidt.webp",
+    "source": "https://marvel.fandom.com/wiki/Johann_Shmidt_(Earth-616)"
+  },
+  {
+    "characterId": "eddie_brock",
+    "image": "/characters/eddie_brock.webp",
+    "source": "https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)"
+  },
+  {
+    "characterId": "drax",
+    "image": "/characters/drax.webp",
+    "source": "https://marvel.fandom.com/wiki/Arthur_Douglas_(Earth-616)"
+  },
+  {
+    "characterId": "kang_the_conqueror",
+    "image": "/characters/kang_the_conqueror.webp",
+    "source": "https://marvel.fandom.com/wiki/Nathaniel_Richards_(Kang)_(Earth-6311)"
+  },
+  {
+    "characterId": "mephisto",
+    "image": "/characters/mephisto.webp",
+    "source": "https://marvel.fandom.com/wiki/Mephisto_(Earth-616)"
+  },
+  {
+    "characterId": "ultron",
+    "image": "/characters/ultron.webp",
+    "source": "https://marvel.fandom.com/wiki/Ultron_(Earth-616)"
   }
 ]
