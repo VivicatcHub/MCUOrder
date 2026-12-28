@@ -4,7 +4,7 @@ import { useCatalog } from "@/app/providers/catalog-context";
 import { sortTitles } from "@/domain/services/ordering";
 import { applySpotlight } from "@/domain/services/spotlight";
 import { resolveRoadToPrerequisites } from "@/domain/services/road-to-filter";
-import type { Title, TitleId } from "@/domain/entities/title";
+import type { OrderMode, Title, TitleId } from "@/domain/entities/title";
 import {
   creditsFor,
   type SpotlightCredit,
@@ -37,6 +37,13 @@ import { BrandLoader, BrandLogo } from "@/components/brand-logo";
 import { useMediaQuery } from "@/shared/hooks/use-media-query";
 
 const HANDSET_QUERY = "(max-width: 767px)";
+
+const CAPTIONS: Record<OrderMode, string> = {
+  chronological: "The story, in the order it happens",
+  release: "The films, in the order they came out",
+  critics: "Best reviewed first, by Rotten Tomatoes score",
+  audience: "Best liked first, by TMDB score",
+};
 
 export function TimelinePage() {
   const { status, catalog, error } = useCatalog();
@@ -117,9 +124,7 @@ export function TimelinePage() {
 
   const caption = isActive
     ? `${visible.length} of ${ordered.length} shown`
-    : mode === "chronological"
-      ? "The story, in the order it happens"
-      : "The films, in the order they came out";
+    : CAPTIONS[mode];
 
   const panel: FiltersPanelProps | null = catalog
     ? {

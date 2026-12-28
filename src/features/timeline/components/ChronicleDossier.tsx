@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, Check, EyeOff } from "lucide-react";
 import { useCatalog } from "@/app/providers/catalog-context";
-import { isUpcoming, type Title } from "@/domain/entities/title";
+import { statusOf, type Title } from "@/domain/entities/title";
 import {
   formatDateRange,
   formatPartialDate,
@@ -23,9 +23,11 @@ import { CastLensToggle } from "@/features/cast/CastLensToggle";
 import { useCastLens } from "@/features/cast/cast-lens";
 import { usePortraits } from "@/features/cast/use-portraits";
 import { ImageZoom } from "@/features/image-zoom/ImageZoom";
+import { RatingPanel } from "@/features/ratings/ratings";
 import { useSpoilers } from "@/features/spoilers/hooks/spoiler-context";
 import { PosterArt } from "@/components/poster-art";
 import { PortraitAvatar } from "@/components/portrait-avatar";
+import { StatusBadge } from "@/components/status-badge";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/shared/lib/utils";
 import { useMemo } from "react";
@@ -51,12 +53,14 @@ export function ChronicleDossier({
   position,
 }: {
   title: Title;
-  position: number;
+  /** Null in a ranking by score, for a title without one. */
+  position: number | null;
 }) {
   const { catalog, getCharacter } = useCatalog();
   const { isWatched, toggle } = useWatched();
   const { isHidden } = useSpoilers();
   const watched = isWatched(title.id);
+  const status = statusOf(title);
   const hidden = isHidden(title.id);
   const { spotlight } = useSpotlight();
   const [lens] = useCastLens();
@@ -137,10 +141,10 @@ export function ChronicleDossier({
           </ImageZoom>
           <div className="min-w-0 pb-1">
             <span className="block font-display text-[56px] font-extrabold leading-[0.8] tabular-nums text-metal-ink">
-              {position}
+              {position ?? "–"}
             </span>
             <span className="mt-1 block text-xs text-muted-foreground">
-              in this order
+              {position === null ? "no score" : "in this order"}
             </span>
           </div>
         </div>
@@ -155,17 +159,13 @@ export function ChronicleDossier({
             style={{ background: title.franchise.accent }}
           />
           <span className="truncate">{title.franchise.name}</span>
+          {status && <StatusBadge status={status} className="ml-1" />}
         </p>
 
+        <RatingPanel ratings={title.ratings} className="mt-4 border-t pt-3" />
+
         <dl className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3 border-y py-3">
-          <Fact
-            label="Type"
-            value={
-              isUpcoming(title)
-                ? `${formatTypeLabel(title)}, upcoming`
-                : formatTypeLabel(title)
-            }
-          />
+          <Fact label="Type" value={formatTypeLabel(title)} />
           <Fact label="Franchise entry" value={`#${title.franchiseIndex}`} />
           <Fact
             label="Released"
@@ -248,17 +248,19 @@ export function ChronicleDossier({
         </div>
 
         <div className="mt-5 flex gap-2 pb-6">
-          <Button
-            size="sm"
-            variant={watched ? "default" : "outline"}
-            className={cn(
-              watched && "bg-watched text-on-watched hover:bg-watched/90",
-            )}
-            onClick={() => toggle(title.id)}
-          >
-            <Check className="size-4" strokeWidth={3} />
-            {watched ? "Watched" : "Mark as watched"}
-          </Button>
+          {(status !== "abandoned" || watched) && (
+            <Button
+              size="sm"
+              variant={watched ? "default" : "outline"}
+              className={cn(
+                watched && "bg-watched text-on-watched hover:bg-watched/90",
+              )}
+              onClick={() => toggle(title.id)}
+            >
+              <Check className="size-4" strokeWidth={3} />
+              {watched ? "Watched" : "Mark as watched"}
+            </Button>
+          )}
           <Button asChild size="sm" variant="ghost">
             <Link to={`/title/${title.id}`}>
               Open

@@ -3,11 +3,11 @@ import { existsSync, readFileSync } from "node:fs";
 import { describe, it } from "node:test";
 
 import {
-  XMAS_GROUPS,
+  XMAS_GROUP_IDS,
   XMAS_LIST,
   inXmasGroup,
   isXmasGroup,
-  type XmasGroup,
+  xmasGroupLabel,
 } from "../src/features/xmas-list/xmas-list.ts";
 
 const root = new URL("../", import.meta.url);
@@ -46,10 +46,32 @@ describe("Victor's Xmas list", () => {
     }
   });
 
-  it("has someone in every group", () => {
-    for (const group of Object.keys(XMAS_GROUPS) as XmasGroup[])
-      assert.ok(XMAS_LIST.some(inXmasGroup(group)), group);
+  it("keeps its groups, in order, for the links already shared", () => {
+    assert.deepEqual(XMAS_GROUP_IDS.map(xmasGroupLabel), [
+      "Avengers",
+      "New Avengers",
+      "Young Avengers",
+      "Fantastic Four",
+      "X-Men",
+      "Brotherhood",
+      "Guardians",
+      "Spider-Verse",
+      "Spider-Man foes",
+      "Street level",
+      "Midnight Sons",
+      "Mystic Arts",
+      "Asgard",
+      "Wakanda & Talokan",
+      "Stark family",
+      "S.H.I.E.L.D.",
+      "TVA",
+      "Heralds of Galactus",
+      "Villains",
+      "Unknown",
+    ]);
     assert.equal(XMAS_LIST.filter(inXmasGroup(null)).length, 89);
+    assert.equal(isXmasGroup("x-men"), true);
+    assert.equal(isXmasGroup("extras"), false);
     assert.equal(isXmasGroup("toString"), false);
   });
 });

@@ -11,7 +11,7 @@ import { Link } from "react-router-dom";
 import { ArrowUp, Check, Drama, PlayCircle } from "lucide-react";
 import { cn } from "@/shared/lib/utils";
 import {
-  isUpcoming,
+  statusOf,
   type OrderMode,
   type Title,
   type TitleId,
@@ -21,12 +21,17 @@ import {
   formatPartialDate,
 } from "@/domain/entities/partial-date";
 import { formatRuntime, formatTypeLabel } from "@/domain/services/formatting";
+import type { RatingKind } from "@/domain/entities/rating";
 import type { SpotlightCredit } from "@/domain/services/spotlight-credit";
+import { nextToWatch, watchProgress } from "@/domain/services/watch-progress";
 import { useWatched } from "@/features/watched/hooks/watched-context";
 import { PosterArt } from "@/components/poster-art";
 import { ActorAvatar } from "@/components/actor-avatar";
+import { StatusBadge } from "@/components/status-badge";
 import { useMediaQuery } from "@/shared/hooks/use-media-query";
-import { groupByYear } from "../lib/eras";
+import { scoreOrderOf } from "@/domain/services/ordering";
+import { RatingLine } from "@/features/ratings/ratings";
+import { groupByScore, groupByYear } from "../lib/eras";
 import { ChronicleDossier } from "./ChronicleDossier";
 import { ImageZoom } from "@/features/image-zoom/ImageZoom";
 
@@ -51,19 +56,27 @@ interface ChronicleViewProps {
   showDossier?: boolean;
 }
 
-const dateLabelFor = (title: Title, mode: OrderMode) =>
+const dateLabelFor = (
+  title: Title,
+  mode: OrderMode,
+  style?: "short",
+) =>
   mode === "chronological"
     ? formatDateRange(title.loreStart, title.loreEnd)
     : title.releaseDate
-      ? formatPartialDate(title.releaseDate)
+      ? formatPartialDate(title.releaseDate, style)
       : null;
 
 interface RowProps {
   title: Title;
-  position: number;
+  position: number | null;
+  /** The score the list is ranked by, if it is. */
+  rankedBy: RatingKind | null;
   watched: boolean;
   highlighted: boolean;
   dateLabel: string | null;
+  /** The same date for a phone row. */
+  shortDateLabel: string | null;
   credit: SpotlightCredit | null;
   onToggleWatched: (id: TitleId) => void;
   onActivate: (id: TitleId) => void;
@@ -72,14 +85,17 @@ interface RowProps {
 const ChronicleRow = memo(function ChronicleRow({
   title,
   position,
+  rankedBy,
   watched,
   highlighted,
   dateLabel,
+  shortDateLabel,
   credit,
   onToggleWatched,
   onActivate,
 }: RowProps) {
-  const upcoming = isUpcoming(title);
+  const status = statusOf(title);
+  const abandoned = status === "abandoned";
   const runtime = title.runtimeMinutes ? formatRuntime(title) : null;
   const kind =
     title.type === "series" && title.episodes
@@ -104,7 +120,7 @@ const ChronicleRow = memo(function ChronicleRow({
           watched ? "text-metal-ink" : "text-muted-foreground/70",
         )}
       >
-        {String(position).padStart(2, "0")}
+        {position === null ? "–" : String(position).padStart(2, "0")}
       </span>
 
       <ImageZoom src={title.poster} label={title.title}>
@@ -117,14 +133,17 @@ const ChronicleRow = memo(function ChronicleRow({
             "relative z-[1] block aspect-[2/3] w-full overflow-hidden rounded-[3px] border",
             watched
               ? "border-watched"
-              : upcoming
+              : status
                 ? "border-dashed"
                 : "border-border",
           )}
         >
           <PosterArt
             title={title}
-            className={cn(upcoming && !watched && "saturate-50")}
+            className={cn(
+              status && !watched && "saturate-50",
+              abandoned && "opacity-60 grayscale",
+            )}
           />
         </Link>
       </ImageZoom>
@@ -150,14 +169,16 @@ const ChronicleRow = memo(function ChronicleRow({
             {kind}
             {runtime && <span className="hidden sm:inline"> · {runtime}</span>}
           </span>
-          {upcoming && (
-            <span className="ml-1 shrink-0 rounded-[3px] border border-dashed px-1 font-display text-[10px] font-semibold uppercase tracking-wider text-foreground/80">
-              Upcoming
-            </span>
+          {status && (
+            <StatusBadge status={status} className="ml-1 hidden sm:inline-flex" />
           )}
         </p>
-        <p className="mt-0.5 truncate text-xs tabular-nums text-muted-foreground sm:hidden">
-          {dateLabel ?? "Date to be announced"}
+        {/* The scores drop to their own line rather than cut the date short. */}
+        <p className="mt-0.5 flex min-w-0 flex-wrap items-center gap-x-2 gap-y-0.5 text-xs tabular-nums text-muted-foreground sm:hidden">
+          <span>{shortDateLabel ?? (abandoned ? "No date" : "No date yet")}</span>
+          {/* On a phone the line above has no room left for it. */}
+          {status && <StatusBadge status={status} />}
+          <RatingLine ratings={title.ratings} emphasis={rankedBy} />
         </p>
         {credit && (
           <p className="mt-1 flex min-w-0 items-center gap-1.5 text-xs font-medium">
@@ -190,33 +211,43 @@ const ChronicleRow = memo(function ChronicleRow({
 
       <div className="relative z-[1] flex items-center gap-3">
         <span className="hidden w-32 text-right text-xs tabular-nums text-muted-foreground sm:block">
-          {dateLabel ?? "TBA"}
+          {dateLabel ?? (abandoned ? "No date" : "TBA")}
+          <RatingLine
+            ratings={title.ratings}
+            emphasis={rankedBy}
+            className="mt-1 flex justify-end"
+          />
         </span>
-        <button
-          type="button"
-          onClick={() => onToggleWatched(title.id)}
-          aria-pressed={watched}
-          aria-label={
-            watched
-              ? `Mark "${title.title}" as not watched`
-              : `Mark "${title.title}" as watched`
-          }
-          className={cn(
-            "grid size-10 place-items-center rounded-[5px] border transition-colors",
-            "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/70",
-            watched
-              ? "border-watched bg-watched text-on-watched shadow-(--glow)"
-              : "border-border text-muted-foreground/50 hover:border-metal hover:text-metal-ink",
-          )}
-        >
-          <Check className="size-4" strokeWidth={3} />
-        </button>
+        {abandoned && !watched ? (
+          // Nothing to watch: keep the column, drop the tick.
+          <span aria-hidden className="size-10" />
+        ) : (
+          <button
+            type="button"
+            onClick={() => onToggleWatched(title.id)}
+            aria-pressed={watched}
+            aria-label={
+              watched
+                ? `Mark "${title.title}" as not watched`
+                : `Mark "${title.title}" as watched`
+            }
+            className={cn(
+              "grid size-10 place-items-center rounded-[5px] border transition-colors",
+              "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/70",
+              watched
+                ? "border-watched bg-watched text-on-watched shadow-(--glow)"
+                : "border-border text-muted-foreground/50 hover:border-metal hover:text-metal-ink",
+            )}
+          >
+            <Check className="size-4" strokeWidth={3} />
+          </button>
+        )}
       </div>
     </li>
   );
 });
 
-/** The catalog as annals: one run per year, huge numerals in the margin. */
+/** The catalog as annals: one run per year (or per score band), huge numerals in the margin. */
 export function ChronicleView({
   titles,
   mode,
@@ -231,12 +262,21 @@ export function ChronicleView({
   const scrollRef = useRef<HTMLDivElement>(null);
   const [scrolled, setScrolled] = useState(false);
 
-  const eras = useMemo(() => groupByYear(titles, mode), [titles, mode]);
+  const rankedBy = scoreOrderOf(mode);
+  const eras = useMemo(
+    () =>
+      rankedBy ? groupByScore(titles, rankedBy) : groupByYear(titles, mode),
+    [titles, mode, rankedBy],
+  );
 
   const nextUnwatched = useMemo(
-    () => titles.findIndex((title) => !isWatched(title.id)),
+    () => nextToWatch(titles, isWatched),
     [titles, isWatched],
   );
+
+  // A place in a ranking only means something with a score.
+  const placeOf = (index: number) =>
+    rankedBy && !titles[index].ratings[rankedBy] ? null : index + 1;
 
   const [activeId, setActiveId] = useState<TitleId | null>(null);
   // The dossier shows the row last pointed at; until then, the next one to watch.
@@ -292,7 +332,7 @@ export function ChronicleView({
                   <span className="font-display text-[42px] font-extrabold leading-none tracking-tight tabular-nums text-foreground md:block md:text-[64px] md:leading-[0.85]">
                     {era.label}
                     {era.suffix && (
-                      <span className="ml-1 text-sm font-bold text-muted-foreground md:ml-0 md:block md:text-lg md:leading-tight">
+                      <span className="ml-1 text-sm font-bold tracking-normal text-muted-foreground md:ml-0 md:block md:text-lg md:leading-tight">
                         {era.suffix}
                       </span>
                     )}
@@ -302,8 +342,10 @@ export function ChronicleView({
                     {era.entries.length === 1 ? "title" : "titles"}
                     {" · "}
                     {
-                      era.entries.filter((entry) => isWatched(entry.title.id))
-                        .length
+                      watchProgress(
+                        era.entries.map((entry) => entry.title),
+                        isWatched,
+                      ).seen
                     }{" "}
                     seen
                   </span>
@@ -316,9 +358,11 @@ export function ChronicleView({
                     key={title.id}
                     title={title}
                     position={position}
+                    rankedBy={rankedBy}
                     watched={isWatched(title.id)}
                     highlighted={title.id === focus?.id}
                     dateLabel={dateLabelFor(title, mode)}
+                    shortDateLabel={dateLabelFor(title, mode, "short")}
                     credit={credits.get(title.id) ?? null}
                     onToggleWatched={toggle}
                     onActivate={onActivate}
@@ -348,7 +392,26 @@ export function ChronicleView({
             >
               Marvel Database
             </a>
-            , © Marvel.
+            , © Marvel. Critics&rsquo; scores are the Rotten Tomatoes
+            Tomatometer, as recorded by{" "}
+            <a
+              href="https://www.wikidata.org/"
+              target="_blank"
+              rel="noreferrer"
+              className="underline underline-offset-2 hover:text-foreground"
+            >
+              Wikidata
+            </a>{" "}
+            and{" "}
+            <a
+              href="https://en.wikipedia.org/"
+              target="_blank"
+              rel="noreferrer"
+              className="underline underline-offset-2 hover:text-foreground"
+            >
+              Wikipedia
+            </a>
+            ; audience scores are from TMDB.
           </p>
         </div>
 
@@ -378,9 +441,11 @@ export function ChronicleView({
             >
               <PlayCircle className="size-4 text-metal-ink" />
               Watch next
-              <span className="tabular-nums text-muted-foreground">
-                #{nextUnwatched + 1}
-              </span>
+              {placeOf(nextUnwatched) !== null && (
+                <span className="tabular-nums text-muted-foreground">
+                  #{placeOf(nextUnwatched)}
+                </span>
+              )}
             </button>
           )}
         </div>
@@ -391,7 +456,7 @@ export function ChronicleView({
           aria-label="Selected title"
           className="w-[24rem] shrink-0 overflow-y-auto border-l bg-card/40"
         >
-          <ChronicleDossier title={active} position={activeIndex + 1} />
+          <ChronicleDossier title={active} position={placeOf(activeIndex)} />
         </aside>
       )}
     </div>

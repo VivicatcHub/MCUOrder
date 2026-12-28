@@ -26,6 +26,10 @@ export interface TitleDto {
   id: string;
   title: string;
   type: "movie" | "series" | "oneshot";
+  /** Only for titles that are not out: see ReleaseStatus. */
+  status?: "planned" | "announced" | "abandoned" | "unknown";
+  statusNote?: string;
+  statusSource?: string;
   studio: string;
   animated?: boolean;
   universe: string | null;
@@ -66,6 +70,29 @@ export interface CharacterPortraitDto {
   source: string;
 }
 
+/** Character id to its groups, the main one first; no entry means an extra. */
+export interface CharacterGroupsDto {
+  everywhere: Record<string, string[]>;
+  perTitle: Record<string, Record<string, string[]>>;
+}
+
+export interface RatingDto {
+  source: "rotten-tomatoes" | "tmdb";
+  score: number;
+  count: number | null;
+  url: string;
+  /** Where the score was read, when that is not the source itself. */
+  via?: string;
+  /** The day the score was true, when `via` says so. */
+  asOf?: string;
+  fetched: string;
+}
+
+export interface TitleRatingsDto {
+  critics?: RatingDto;
+  audience?: RatingDto;
+}
+
 export interface CatalogDto {
   franchises: FranchiseDto[];
   characters: CharacterDto[];
@@ -74,4 +101,7 @@ export interface CatalogDto {
   billingOverrides: BillingOverrideDto[];
   dependencies: DependencyDto[];
   characterPortraits: CharacterPortraitDto[];
+  characterGroups: CharacterGroupsDto;
+  /** By title id. */
+  ratings: Record<string, TitleRatingsDto>;
 }

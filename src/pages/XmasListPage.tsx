@@ -12,18 +12,18 @@ import { SpoilerNotice } from "@/features/extras/SpoilerNotice";
 import { ImageZoom } from "@/features/image-zoom/ImageZoom";
 import { useSpoilers } from "@/features/spoilers/hooks/spoiler-context";
 import {
-  XMAS_GROUPS,
+  XMAS_GROUP_IDS,
   XMAS_LIST,
   XMAS_POST_URL,
   inXmasGroup,
   isXmasGroup,
+  xmasGroupLabel,
   type XmasEntry,
   type XmasGroup,
 } from "@/features/xmas-list/xmas-list";
 import { cn } from "@/shared/lib/utils";
 
 const GROUP = "group";
-const GROUP_IDS = Object.keys(XMAS_GROUPS) as XmasGroup[];
 const CROSSED_COUNT = XMAS_LIST.filter((entry) => entry.crossed).length;
 
 function listLink({ characterId, actorId }: XmasEntry): string | null {
@@ -100,7 +100,7 @@ function XmasCard({
         </p>
       )}
       <p className="mt-1 text-[11px] leading-snug text-metal-ink">
-        {entry.groups.map((group) => XMAS_GROUPS[group]).join(", ")}
+        {entry.groups.map(xmasGroupLabel).join(", ")}
       </p>
     </li>
   );
@@ -190,9 +190,9 @@ export function XmasListPage() {
     >
       <FilterChips
         label="Group"
-        chips={[null, ...GROUP_IDS].map((id) => ({
+        chips={[null, ...XMAS_GROUP_IDS].map((id) => ({
           id,
-          label: id ? XMAS_GROUPS[id] : "Everyone",
+          label: id ? xmasGroupLabel(id) : "Everyone",
           count: XMAS_LIST.filter(inXmasGroup(id)).length,
         }))}
         value={group}

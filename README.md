@@ -29,10 +29,13 @@ one character or actor, and tick off what you have already watched.
 
 - 📜 **Year by year**: every title numbered in the chosen order, grouped under its year. On wide screens, the title you point at opens on the right with its cast.
 - 🔀 **Two orders**: release date, or chronological (in-universe) order.
+- ⭐ **Scores**: every title shows its critics' score (the Rotten Tomatoes Tomatometer) and its audience score (TMDB), and the list can be ranked by either, best first. Titles that are not out yet, or that too few people rated, show none.
 - 🧑 **Follow someone**: the faces most often in a lead part sit above the list, for characters or for actors (recasts included). The last tile searches everyone else. Characters from *Avengers: Doomsday* show their comics art, from the Marvel Database; the others show the actor who played them most.
 - 🔗 **Follow a pair**: one character as played by one actor, such as Johnny Storm by Chris Evans rather than by Joseph Quinn. A pair shows the actor; viewed full screen, it shows the actor beside the character's comics art. The link carries both, as in `?c=johnny_storm&a=chris_evans`.
 - 🔍 **Look closer**: right-click a face or a poster (long press on a phone) and pick *View full screen*. Each cast has its own Characters / Actors switch, and whoever you follow comes first in it.
-- 🎯 **Filters**, in a side panel that the *Filters* button shows and hides: order, type, released or upcoming, watched status, *Road to…* (what to watch before a given film), phase, studio and universe. On wide screens the panel takes the place of the title preview; on a phone it slides in from the right.
+- 🎯 **Filters**, in a side panel that the *Filters* button shows and hides: order, type, out or not (and where a title that is not out stands), watched status, *Road to…* (what to watch before a given film), phase, studio and universe. On wide screens the panel takes the place of the title preview; on a phone it slides in from the right.
+- 🚧 **Status** of the titles that are not out, with its source on the title page: *planned* (official, with a date or a year), *announced* (official, no date), *abandoned* (cancelled, shelved, or no longer made) or *unknown* (never confirmed by the studio). Abandoned titles are left out of the watched count and of *Watch next*.
+- 👥 **Cast by group**: on a title page, *By group* gathers the whole cast by team (Avengers, X-Men, Hydra…), the lead's team first and the extras folded away at the end. The groups are in `character-groups.json`, shared with Victor's Xmas List; whoever is not in that file is an extra.
 - 🔎 **Search** by title, franchise, phase, studio or year.
 - ✅ **Watched list**, stored in your browser. The header counts what you have watched among the titles on screen, filters included, and a thin bar under it fills as you go.
 - 🙈 **Spoiler guard**: the newest live-action film and the newest Marvel Studios live-action series ask once whether you have seen them. Until you mark one as watched, its cast stays hidden and it is left out of character and actor filters. When a newer one comes out, the previous one is shown to everyone.
@@ -85,12 +88,19 @@ cp .env.example .env   # then set TMDB_API_KEY (or TMDB_ACCESS_TOKEN)
 | `npm run catalog:cast`                                    | fill the cast of entries that have none           |
 | `npm run catalog:sync`                                    | cast, then IMDb ids, then missing actor photos    |
 | `npm run catalog:posters`                                 | download posters into `public/posters/`           |
+| `npm run catalog:prune`                                   | remove the actors without a photo (`--dry-run`)   |
+| `npm run catalog:ratings`                                 | refresh the critics' and audience scores          |
 
 > [!NOTE]
 > Animated titles carry `"animated": true` in `titles.json` (`catalog:add` sets
 > it from TMDB's Animation genre). The spoiler guard skips them, and
 > `catalog:cast` leaves their cast empty, so voice actors stay out of the faces
 > and the filters. Check the flag by hand when you add a cartoon.
+
+> [!NOTE]
+> `catalog:prune` also removes the characters nobody plays any more. The few
+> actors worth keeping without a photo are listed, with the reason, in
+> `scripts/prune-keep.json`.
 
 > [!WARNING]
 > The in-universe dates (`loreStart` / `loreEnd`) are not a TMDB fact. The
@@ -113,7 +123,9 @@ variables before redeploying.
 
 Poster artwork, actor photos and title metadata come from
 [TMDB](https://www.themoviedb.org/). This product uses the TMDB API but is not
-endorsed or certified by TMDB. Marvel names and characters belong to their
+endorsed or certified by TMDB. Audience scores are TMDB's;
+critics' scores are the Rotten Tomatoes Tomatometer as recorded by
+[Wikidata](https://www.wikidata.org/) and [Wikipedia](https://en.wikipedia.org/). Marvel names and characters belong to their
 respective owners.
 
 Made by [@VivicatcHub](https://github.com/VivicatcHub) (Vivicaty).

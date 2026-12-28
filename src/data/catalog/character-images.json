@@ -1838,5 +1838,10 @@
     "characterId": "ultron",
     "image": "/characters/ultron.webp",
     "source": "https://marvel.fandom.com/wiki/Ultron_(Earth-616)"
+  },
+  {
+    "characterId": "norrin_radd",
+    "image": "/characters/norrin_radd.webp",
+    "source": "https://marvel.fandom.com/wiki/Norrin_Radd_(Earth-616)"
   }
 ]

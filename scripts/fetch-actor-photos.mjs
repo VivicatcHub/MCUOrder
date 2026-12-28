@@ -13,6 +13,9 @@ const token = process.env.TMDB_ACCESS_TOKEN;
 const key = process.env.TMDB_API_KEY;
 const dryRun = process.argv.includes("--dry-run");
 const force = process.argv.includes("--force");
+const onlyAt = process.argv.indexOf("--only");
+const only =
+  onlyAt === -1 ? null : new Set(process.argv[onlyAt + 1]?.split(","));
 
 const SIZE = "w185";
 
@@ -87,11 +90,33 @@ function titlesOf(actor) {
 }
 
 const results = { written: [], unverified: [], noPhoto: [], notFound: [] };
-const pending = actors.filter((actor) => force || !actor.photo);
+const pending = actors.filter(
+  (actor) => (force || !actor.photo) && (!only || only.has(actor.id)),
+);
 console.log(`${pending.length} of ${actors.length} actors to look up\n`);
 
 for (const [index, actor] of pending.entries()) {
   const label = `${String(index + 1).padStart(3)}/${pending.length} ${actor.name}`;
+
+  // The id says who it is; a search by name may find a namesake.
+  if (actor.tmdbId) {
+    try {
+      const person = await tmdb(`/person/${actor.tmdbId}`);
+      if (person.profile_path) {
+        actor.photo = `https://image.tmdb.org/t/p/${SIZE}${person.profile_path}`;
+        console.log(`↓ ${label} (TMDB #${actor.tmdbId})`);
+        results.written.push(actor.name);
+      } else {
+        console.warn(`? ${label}: TMDB #${actor.tmdbId} has no photo`);
+        results.noPhoto.push(actor.name);
+      }
+    } catch (cause) {
+      console.warn(`! ${label}: ${cause.message}`);
+      results.notFound.push(actor.name);
+    }
+    continue;
+  }
+
   let candidates;
   try {
     candidates =

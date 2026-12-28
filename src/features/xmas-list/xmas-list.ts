@@ -1,40 +1,25 @@
+// Relative, so the tests can load it without the "@" alias.
+import {
+  CHARACTER_GROUPS,
+  type CharacterGroup,
+} from "../../domain/entities/character-group.ts";
 import type { ActorId, CharacterId } from "@/domain/entities/title";
 
 /** The post the list comes from. */
 export const XMAS_POST_URL = "https://www.instagram.com/p/DhXwYbfG7DR/";
 
-/** In the order the filter shows them. */
-export const XMAS_GROUPS = {
-  avengers: "Avengers",
-  "new-avengers": "New Avengers",
-  "young-avengers": "Young Avengers",
-  "fantastic-four": "Fantastic Four",
-  "x-men": "X-Men",
-  brotherhood: "Brotherhood",
-  guardians: "Guardians",
-  "spider-verse": "Spider-Verse",
-  "spider-foes": "Spider-Man foes",
-  street: "Street level",
-  "midnight-sons": "Midnight Sons",
-  "mystic-arts": "Mystic Arts",
-  asgard: "Asgard",
-  wakanda: "Wakanda & Talokan",
-  stark: "Stark family",
-  shield: "S.H.I.E.L.D.",
-  tva: "TVA",
-  heralds: "Heralds of Galactus",
-  villains: "Villains",
-  unknown: "Unknown",
-} as const;
+/** The catalog's groups, and one for the names nobody can read for sure. */
+export type XmasGroup = CharacterGroup | "unknown";
 
-export type XmasGroup = keyof typeof XMAS_GROUPS;
+export const xmasGroupLabel = (group: XmasGroup): string =>
+  group === "unknown" ? "Unknown" : CHARACTER_GROUPS[group];
 
 export interface XmasEntry {
   /** As it reads on the page; "…" where the drawing covers the end. */
   readonly written: string;
   readonly name: string;
   readonly alias?: string;
-  /** The main group first. */
+  /** The main group first, as in the catalog (character-groups.json). */
   readonly groups: readonly XmasGroup[];
   /** The character in the catalog, for the comics art and the link. */
   readonly characterId?: CharacterId;
@@ -543,7 +528,7 @@ export const XMAS_LIST: readonly XmasEntry[] = [
     name: "Norrin Radd",
     alias: "Silver Surfer",
     groups: ["heralds"],
-    image: "/characters/norrin_radd.webp",
+    characterId: "norrin_radd",
     guess: true,
   },
   {
@@ -670,8 +655,14 @@ export const XMAS_LIST: readonly XmasEntry[] = [
   },
 ];
 
+/** The groups someone on the list belongs to, in the order the filter shows them. */
+export const XMAS_GROUP_IDS: readonly XmasGroup[] = [
+  ...(Object.keys(CHARACTER_GROUPS) as CharacterGroup[]),
+  "unknown" as const,
+].filter((group) => XMAS_LIST.some((entry) => entry.groups.includes(group)));
+
 export const isXmasGroup = (value: string | null): value is XmasGroup =>
-  value !== null && Object.hasOwn(XMAS_GROUPS, value);
+  (XMAS_GROUP_IDS as readonly (string | null)[]).includes(value);
 
 export const inXmasGroup = (group: XmasGroup | null) => (entry: XmasEntry) =>
   group === null || entry.groups.includes(group);

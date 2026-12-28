@@ -1,0 +1,2512 @@
+{
+  "the_punisher": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 19,
+      "count": 16,
+      "url": "https://www.rottentomatoes.com/m/1030887-punisher",
+      "via": "https://www.wikidata.org/wiki/Q1153794",
+      "asOf": "2026-11-27",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 5.8,
+      "count": 747,
+      "url": "https://www.themoviedb.org/movie/8867",
+      "fetched": "2026-12-28"
+    }
+  },
+  "x_men_serie": {
+    "audience": {
+      "source": "tmdb",
+      "score": 8.2,
+      "count": 1446,
+      "url": "https://www.themoviedb.org/tv/4574",
+      "fetched": "2026-12-28"
+    }
+  },
+  "iron_man_serie": {
+    "audience": {
+      "source": "tmdb",
+      "score": 6.8,
+      "count": 127,
+      "url": "https://www.themoviedb.org/tv/3097",
+      "fetched": "2026-12-28"
+    }
+  },
+  "fantastic_four": {
+    "audience": {
+      "source": "tmdb",
+      "score": 6.5,
+      "count": 93,
+      "url": "https://www.themoviedb.org/tv/2901",
+      "fetched": "2026-12-28"
+    }
+  },
+  "spider_man_serie": {
+    "audience": {
+      "source": "tmdb",
+      "score": 8.3,
+      "count": 1207,
+      "url": "https://www.themoviedb.org/tv/888",
+      "fetched": "2026-12-28"
+    }
+  },
+  "blade": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 59,
+      "count": 114,
+      "url": "https://www.rottentomatoes.com/m/1083484-blade",
+      "via": "https://www.wikidata.org/wiki/Q3429263",
+      "asOf": "2025-08-30",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.9,
+      "count": 7214,
+      "url": "https://www.themoviedb.org/movie/36647",
+      "fetched": "2026-12-28"
+    }
+  },
+  "x_men": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 82,
+      "count": 176,
+      "url": "https://www.rottentomatoes.com/m/xmen",
+      "via": "https://www.wikidata.org/wiki/Q106182",
+      "asOf": "2026-01-24",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7,
+      "count": 12936,
+      "url": "https://www.themoviedb.org/movie/36657",
+      "fetched": "2026-12-28"
+    }
+  },
+  "blade_ii": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 57,
+      "count": 150,
+      "url": "https://www.rottentomatoes.com/m/blade_ii",
+      "via": "https://www.wikidata.org/wiki/Q159638",
+      "asOf": "2023-10-28",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.6,
+      "count": 5590,
+      "url": "https://www.themoviedb.org/movie/36586",
+      "fetched": "2026-12-28"
+    }
+  },
+  "spider_man": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 90,
+      "count": 249,
+      "url": "https://www.rottentomatoes.com/m/spiderman",
+      "via": "https://www.wikidata.org/wiki/Q484442",
+      "asOf": "2024-08-02",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.4,
+      "count": 22046,
+      "url": "https://www.themoviedb.org/movie/557",
+      "fetched": "2026-12-28"
+    }
+  },
+  "daredevil_2003": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 42,
+      "count": 229,
+      "url": "https://www.rottentomatoes.com/m/daredevil",
+      "via": "https://www.wikidata.org/wiki/Q751805",
+      "asOf": "2026-01-15",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 5.3,
+      "count": 5747,
+      "url": "https://www.themoviedb.org/movie/9480",
+      "fetched": "2026-12-28"
+    }
+  },
+  "x2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 85,
+      "count": 249,
+      "url": "https://www.rottentomatoes.com/m/x2_xmen_united",
+      "via": "https://www.wikidata.org/wiki/Q219776",
+      "asOf": "2026-01-24",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7,
+      "count": 11544,
+      "url": "https://www.themoviedb.org/movie/36658",
+      "fetched": "2026-12-28"
+    }
+  },
+  "the_punisher_2004": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 30,
+      "count": 169,
+      "url": "https://www.rottentomatoes.com/m/1131721-punisher",
+      "via": "https://www.wikidata.org/wiki/Q909802",
+      "asOf": "2025-08-30",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.4,
+      "count": 3400,
+      "url": "https://www.themoviedb.org/movie/7220",
+      "fetched": "2026-12-28"
+    }
+  },
+  "spider_man_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 93,
+      "count": 276,
+      "url": "https://www.rottentomatoes.com/m/spiderman_2",
+      "via": "https://www.wikidata.org/wiki/Q190145",
+      "asOf": "2026-01-11",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.3,
+      "count": 17425,
+      "url": "https://www.themoviedb.org/movie/558",
+      "fetched": "2026-12-28"
+    }
+  },
+  "blade_trinity": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 24,
+      "count": 167,
+      "url": "https://www.rottentomatoes.com/m/blade_trinity",
+      "via": "https://www.wikidata.org/wiki/Q217008",
+      "asOf": "2023-10-28",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 5.9,
+      "count": 4606,
+      "url": "https://www.themoviedb.org/movie/36648",
+      "fetched": "2026-12-28"
+    }
+  },
+  "elektra": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 11,
+      "count": 164,
+      "url": "https://www.rottentomatoes.com/m/elektra",
+      "via": "https://www.wikidata.org/wiki/Q610159",
+      "asOf": "2026-01-11",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 5,
+      "count": 2826,
+      "url": "https://www.themoviedb.org/movie/9947",
+      "fetched": "2026-12-28"
+    }
+  },
+  "fantastic_four_2005": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 28,
+      "count": 214,
+      "url": "https://www.rottentomatoes.com/m/fantastic_four",
+      "via": "https://www.wikidata.org/wiki/Q224130",
+      "asOf": "2023-10-28",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 5.8,
+      "count": 10453,
+      "url": "https://www.themoviedb.org/movie/9738",
+      "fetched": "2026-12-28"
+    }
+  },
+  "x_men_the_last_stand": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 56,
+      "count": 235,
+      "url": "https://www.rottentomatoes.com/m/x_men_3_the_last_stand",
+      "via": "https://www.wikidata.org/wiki/Q221168",
+      "asOf": "2026-01-24",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.4,
+      "count": 10967,
+      "url": "https://www.themoviedb.org/movie/36668",
+      "fetched": "2026-12-28"
+    }
+  },
+  "blade_the_series": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 50,
+      "count": 18,
+      "url": "https://www.rottentomatoes.com/tv/blade_the_series",
+      "via": "https://en.wikipedia.org/wiki/Blade%3A_The_Series",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.4,
+      "count": 94,
+      "url": "https://www.themoviedb.org/tv/4619",
+      "fetched": "2026-12-28"
+    }
+  },
+  "spider_man_3": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 62,
+      "count": 261,
+      "url": "https://www.rottentomatoes.com/m/spiderman_3",
+      "via": "https://www.wikidata.org/wiki/Q182212",
+      "asOf": "2026-09-07",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.5,
+      "count": 16212,
+      "url": "https://www.themoviedb.org/movie/559",
+      "fetched": "2026-12-28"
+    }
+  },
+  "fantastic_four_rise_of_the_silver_surfer": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 38,
+      "count": 173,
+      "url": "https://www.rottentomatoes.com/m/fantastic_four_rise_of_the_silver_surfer",
+      "via": "https://www.wikidata.org/wiki/Q390063",
+      "asOf": "2023-10-28",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 5.6,
+      "count": 8773,
+      "url": "https://www.themoviedb.org/movie/1979",
+      "fetched": "2026-12-28"
+    }
+  },
+  "iron_man": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 94,
+      "count": 278,
+      "url": "https://www.rottentomatoes.com/m/iron_man",
+      "via": "https://www.wikidata.org/wiki/Q192724",
+      "asOf": "2026-02-05",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.7,
+      "count": 29574,
+      "url": "https://www.themoviedb.org/movie/1726",
+      "fetched": "2026-12-28"
+    }
+  },
+  "the_incredible_hulk": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 68,
+      "count": 238,
+      "url": "https://www.rottentomatoes.com/m/the_incredible_hulk",
+      "via": "https://www.wikidata.org/wiki/Q466611",
+      "asOf": "2026-02-07",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.3,
+      "count": 13508,
+      "url": "https://www.themoviedb.org/movie/1724",
+      "fetched": "2026-12-28"
+    }
+  },
+  "punisher_war_zone": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 29,
+      "count": 111,
+      "url": "https://www.rottentomatoes.com/m/punisher_war_zone",
+      "via": "https://www.wikidata.org/wiki/Q1065829",
+      "asOf": "2022-05-10",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 5.9,
+      "count": 1429,
+      "url": "https://www.themoviedb.org/movie/13056",
+      "fetched": "2026-12-28"
+    }
+  },
+  "x_men_origins_wolverine": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 37,
+      "count": 255,
+      "url": "https://www.rottentomatoes.com/m/wolverine",
+      "via": "https://www.wikidata.org/wiki/Q217552",
+      "asOf": "2025-08-30",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.3,
+      "count": 11845,
+      "url": "https://www.themoviedb.org/movie/2080",
+      "fetched": "2026-12-28"
+    }
+  },
+  "iron_man_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 72,
+      "count": 299,
+      "url": "https://www.rottentomatoes.com/m/iron_man_2",
+      "via": "https://www.wikidata.org/wiki/Q205028",
+      "asOf": "2026-06-29",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.9,
+      "count": 23478,
+      "url": "https://www.themoviedb.org/movie/10138",
+      "fetched": "2026-12-28"
+    }
+  },
+  "thor": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 77,
+      "count": 292,
+      "url": "https://www.rottentomatoes.com/m/thor",
+      "via": "https://www.wikidata.org/wiki/Q217020",
+      "asOf": "2026-06-21",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.8,
+      "count": 23286,
+      "url": "https://www.themoviedb.org/movie/10195",
+      "fetched": "2026-12-28"
+    }
+  },
+  "x_men_first_class": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 86,
+      "count": 294,
+      "url": "https://www.rottentomatoes.com/m/x_men_first_class",
+      "via": "https://www.wikidata.org/wiki/Q223596",
+      "asOf": "2026-01-16",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.3,
+      "count": 14214,
+      "url": "https://www.themoviedb.org/movie/49538",
+      "fetched": "2026-12-28"
+    }
+  },
+  "captain_america_the_first_avenger": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 80,
+      "count": 274,
+      "url": "https://www.rottentomatoes.com/m/captain_america_the_first_avenger",
+      "via": "https://www.wikidata.org/wiki/Q275120",
+      "asOf": "2026-07-14",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7,
+      "count": 23753,
+      "url": "https://www.themoviedb.org/movie/1771",
+      "fetched": "2026-12-28"
+    }
+  },
+  "marvel_one_shot_the_consultant": {
+    "audience": {
+      "source": "tmdb",
+      "score": 6.3,
+      "count": 686,
+      "url": "https://www.themoviedb.org/movie/76122",
+      "fetched": "2026-12-28"
+    }
+  },
+  "marvel_one_shot_a_funny_thing_happened_on_the_way_to_thor_s_hammer": {
+    "audience": {
+      "source": "tmdb",
+      "score": 6.9,
+      "count": 628,
+      "url": "https://www.themoviedb.org/movie/76535",
+      "fetched": "2026-12-28"
+    }
+  },
+  "the_avengers": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 91,
+      "count": 363,
+      "url": "https://www.rottentomatoes.com/m/marvels_the_avengers",
+      "via": "https://www.wikidata.org/wiki/Q182218",
+      "asOf": "2026-05-25",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 8.1,
+      "count": 40884,
+      "url": "https://www.themoviedb.org/movie/24428",
+      "fetched": "2026-12-28"
+    }
+  },
+  "the_amazing_spider_man": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 71,
+      "count": 339,
+      "url": "https://www.rottentomatoes.com/m/the_amazing_spider_man",
+      "via": "https://www.wikidata.org/wiki/Q229808",
+      "asOf": "2023-10-28",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.8,
+      "count": 19560,
+      "url": "https://www.themoviedb.org/movie/1930",
+      "fetched": "2026-12-28"
+    }
+  },
+  "marvel_one_shot_item_47": {
+    "audience": {
+      "source": "tmdb",
+      "score": 6.4,
+      "count": 678,
+      "url": "https://www.themoviedb.org/movie/119569",
+      "fetched": "2026-12-28"
+    }
+  },
+  "iron_man_3": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 79,
+      "count": 327,
+      "url": "https://www.rottentomatoes.com/m/iron_man_3",
+      "via": "https://www.wikidata.org/wiki/Q209538",
+      "asOf": "2026-05-25",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.9,
+      "count": 24402,
+      "url": "https://www.themoviedb.org/movie/68721",
+      "fetched": "2026-12-28"
+    }
+  },
+  "the_wolverine": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 71,
+      "count": 259,
+      "url": "https://www.rottentomatoes.com/m/the_wolverine_2012",
+      "via": "https://www.wikidata.org/wiki/Q197491",
+      "asOf": "2026-01-24",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.4,
+      "count": 10852,
+      "url": "https://www.themoviedb.org/movie/76170",
+      "fetched": "2026-12-28"
+    }
+  },
+  "agents_of_shield_season_1": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 88,
+      "count": 72,
+      "url": "https://www.rottentomatoes.com/tv/marvels_agents_of_shield/s01",
+      "via": "https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D.",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.6,
+      "count": 1769,
+      "url": "https://www.themoviedb.org/tv/1403/season/1",
+      "fetched": "2026-12-28"
+    }
+  },
+  "marvel_one_shot_agent_carter": {
+    "audience": {
+      "source": "tmdb",
+      "score": 7.2,
+      "count": 987,
+      "url": "https://www.themoviedb.org/movie/211387",
+      "fetched": "2026-12-28"
+    }
+  },
+  "thor_the_dark_world": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 67,
+      "count": 289,
+      "url": "https://www.rottentomatoes.com/m/thor_the_dark_world",
+      "via": "https://www.wikidata.org/wiki/Q1201853",
+      "asOf": "2026-02-14",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.5,
+      "count": 19179,
+      "url": "https://www.themoviedb.org/movie/76338",
+      "fetched": "2026-12-28"
+    }
+  },
+  "captain_america_the_winter_soldier": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 90,
+      "count": 311,
+      "url": "https://www.rottentomatoes.com/m/captain_america_the_winter_soldier_2014",
+      "via": "https://www.wikidata.org/wiki/Q1765358",
+      "asOf": "2026-06-29",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.7,
+      "count": 20956,
+      "url": "https://www.themoviedb.org/movie/100402",
+      "fetched": "2026-12-28"
+    }
+  },
+  "the_amazing_spider_man_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 50,
+      "count": 313,
+      "url": "https://www.rottentomatoes.com/m/the_amazing_spider_man_2",
+      "via": "https://www.wikidata.org/wiki/Q4254026",
+      "asOf": "2025-05-13",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.6,
+      "count": 15152,
+      "url": "https://www.themoviedb.org/movie/102382",
+      "fetched": "2026-12-28"
+    }
+  },
+  "x_men_days_of_future_past": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 90,
+      "count": 328,
+      "url": "https://www.rottentomatoes.com/m/x_men_days_of_future_past",
+      "via": "https://www.wikidata.org/wiki/Q4985891",
+      "asOf": "2026-01-24",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.5,
+      "count": 17086,
+      "url": "https://www.themoviedb.org/movie/127585",
+      "fetched": "2026-12-28"
+    }
+  },
+  "guardians_of_the_galaxy": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 91,
+      "count": 337,
+      "url": "https://www.rottentomatoes.com/m/guardians_of_the_galaxy",
+      "via": "https://www.wikidata.org/wiki/Q5887360",
+      "asOf": "2026-01-15",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.9,
+      "count": 30934,
+      "url": "https://www.themoviedb.org/movie/118340",
+      "fetched": "2026-12-28"
+    }
+  },
+  "agents_of_shield_season_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 91,
+      "count": 33,
+      "url": "https://www.rottentomatoes.com/tv/marvels_agents_of_shield/s02",
+      "via": "https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D.",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.7,
+      "count": 1477,
+      "url": "https://www.themoviedb.org/tv/1403/season/2",
+      "fetched": "2026-12-28"
+    }
+  },
+  "marvel_s_agent_carter_season_1": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 98,
+      "count": 48,
+      "url": "https://www.rottentomatoes.com/tv/marvels_agent_carter/s01",
+      "via": "https://en.wikipedia.org/wiki/Agent_Carter_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.7,
+      "count": 583,
+      "url": "https://www.themoviedb.org/tv/61550/season/1",
+      "fetched": "2026-12-28"
+    }
+  },
+  "daredevil_season_1": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 99,
+      "count": 72,
+      "url": "https://www.rottentomatoes.com/tv/daredevil/s01",
+      "via": "https://en.wikipedia.org/wiki/Daredevil_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 8,
+      "count": 2094,
+      "url": "https://www.themoviedb.org/tv/61889/season/1",
+      "fetched": "2026-12-28"
+    }
+  },
+  "avengers_age_of_ultron": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 75,
+      "count": 371,
+      "url": "https://www.rottentomatoes.com/m/avengers_age_of_ultron",
+      "via": "https://www.wikidata.org/wiki/Q14171368",
+      "asOf": "2026-06-29",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.3,
+      "count": 25641,
+      "url": "https://www.themoviedb.org/movie/99861",
+      "fetched": "2026-12-28"
+    }
+  },
+  "ant_man": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 83,
+      "count": 338,
+      "url": "https://www.rottentomatoes.com/m/antman",
+      "via": "https://www.wikidata.org/wiki/Q5901134",
+      "asOf": "2026-06-29",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.1,
+      "count": 21680,
+      "url": "https://www.themoviedb.org/movie/102899",
+      "fetched": "2026-12-28"
+    }
+  },
+  "agents_of_shield_season_3": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 100,
+      "count": 22,
+      "url": "https://www.rottentomatoes.com/tv/marvels_agents_of_shield/s03",
+      "via": "https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D.",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.8,
+      "count": 1295,
+      "url": "https://www.themoviedb.org/tv/1403/season/3",
+      "fetched": "2026-12-28"
+    }
+  },
+  "marvel_s_jessica_jones": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 94,
+      "count": 81,
+      "url": "https://www.rottentomatoes.com/tv/marvels_jessica_jones/s01",
+      "via": "https://en.wikipedia.org/wiki/Jessica_Jones_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.7,
+      "count": 1442,
+      "url": "https://www.themoviedb.org/tv/38472/season/1",
+      "fetched": "2026-12-28"
+    }
+  },
+  "marvel_s_agent_carter_season_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 76,
+      "count": 21,
+      "url": "https://www.rottentomatoes.com/tv/marvels_agent_carter/s02",
+      "via": "https://en.wikipedia.org/wiki/Agent_Carter_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.2,
+      "count": 570,
+      "url": "https://www.themoviedb.org/tv/61550/season/2",
+      "fetched": "2026-12-28"
+    }
+  },
+  "deadpool": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 85,
+      "count": 345,
+      "url": "https://www.rottentomatoes.com/m/deadpool",
+      "via": "https://www.wikidata.org/wiki/Q19347291",
+      "asOf": "2026-01-24",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.6,
+      "count": 33921,
+      "url": "https://www.themoviedb.org/movie/293660",
+      "fetched": "2026-12-28"
+    }
+  },
+  "daredevil_season_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 81,
+      "count": 57,
+      "url": "https://www.rottentomatoes.com/tv/daredevil/s02",
+      "via": "https://en.wikipedia.org/wiki/Daredevil_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 8,
+      "count": 1633,
+      "url": "https://www.themoviedb.org/tv/61889/season/2",
+      "fetched": "2026-12-28"
+    }
+  },
+  "captain_america_civil_war": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 90,
+      "count": 430,
+      "url": "https://www.rottentomatoes.com/m/captain_america_civil_war",
+      "via": "https://www.wikidata.org/wiki/Q18407657",
+      "asOf": "2025-06-29",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.5,
+      "count": 25124,
+      "url": "https://www.themoviedb.org/movie/271110",
+      "fetched": "2026-12-28"
+    }
+  },
+  "x_men_apocalypse": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 47,
+      "count": 345,
+      "url": "https://www.rottentomatoes.com/m/x_men_apocalypse",
+      "via": "https://www.wikidata.org/wiki/Q17042878",
+      "asOf": "2026-01-24",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.5,
+      "count": 14446,
+      "url": "https://www.themoviedb.org/movie/246655",
+      "fetched": "2026-12-28"
+    }
+  },
+  "team_thor": {
+    "audience": {
+      "source": "tmdb",
+      "score": 7.2,
+      "count": 616,
+      "url": "https://www.themoviedb.org/movie/413279",
+      "fetched": "2026-12-28"
+    }
+  },
+  "agents_of_shield_season_4": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 96,
+      "count": 25,
+      "url": "https://www.rottentomatoes.com/tv/marvels_agents_of_shield/s04",
+      "via": "https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D.",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.9,
+      "count": 1164,
+      "url": "https://www.themoviedb.org/tv/1403/season/4",
+      "fetched": "2026-12-28"
+    }
+  },
+  "marvel_s_luke_cage": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 90,
+      "count": 72,
+      "url": "https://www.rottentomatoes.com/tv/luke_cage/s01",
+      "via": "https://en.wikipedia.org/wiki/Luke_Cage_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.3,
+      "count": 909,
+      "url": "https://www.themoviedb.org/tv/62126/season/1",
+      "fetched": "2026-12-28"
+    }
+  },
+  "doctor_strange": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 89,
+      "count": 385,
+      "url": "https://www.rottentomatoes.com/m/doctor_strange_2016",
+      "via": "https://www.wikidata.org/wiki/Q18406872",
+      "asOf": "2026-05-25",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.4,
+      "count": 24452,
+      "url": "https://www.themoviedb.org/movie/284052",
+      "fetched": "2026-12-28"
+    }
+  },
+  "agents_of_shield_slingshot": {
+    "audience": {
+      "source": "tmdb",
+      "score": 7.1,
+      "count": 266,
+      "url": "https://www.themoviedb.org/tv/69088",
+      "fetched": "2026-12-28"
+    }
+  },
+  "team_thor_part_2": {
+    "audience": {
+      "source": "tmdb",
+      "score": 6.9,
+      "count": 394,
+      "url": "https://www.themoviedb.org/movie/441829",
+      "fetched": "2026-12-28"
+    }
+  },
+  "logan": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 93,
+      "count": 428,
+      "url": "https://www.rottentomatoes.com/m/logan_2017",
+      "via": "https://www.wikidata.org/wiki/Q24053263",
+      "asOf": "2026-01-11",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.8,
+      "count": 21309,
+      "url": "https://www.themoviedb.org/movie/263115",
+      "fetched": "2026-12-28"
+    }
+  },
+  "iron_fist_season_1": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 20,
+      "count": 85,
+      "url": "https://www.rottentomatoes.com/tv/marvels_iron_fist/s01",
+      "via": "https://en.wikipedia.org/wiki/Iron_Fist_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.8,
+      "count": 926,
+      "url": "https://www.themoviedb.org/tv/62127/season/1",
+      "fetched": "2026-12-28"
+    }
+  },
+  "guardians_of_the_galaxy_vol_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 85,
+      "count": 422,
+      "url": "https://www.rottentomatoes.com/m/guardians_of_the_galaxy_vol_2",
+      "via": "https://www.wikidata.org/wiki/Q20001199",
+      "asOf": "2026-06-29",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.6,
+      "count": 24003,
+      "url": "https://www.themoviedb.org/movie/283995",
+      "fetched": "2026-12-28"
+    }
+  },
+  "spider_man_homecoming": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 92,
+      "count": 396,
+      "url": "https://www.rottentomatoes.com/m/spider_man_homecoming",
+      "via": "https://www.wikidata.org/wiki/Q23010088",
+      "asOf": "2026-05-25",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.3,
+      "count": 24501,
+      "url": "https://www.themoviedb.org/movie/315635",
+      "fetched": "2026-12-28"
+    }
+  },
+  "the_defenders": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 78,
+      "count": 100,
+      "url": "https://www.rottentomatoes.com/tv/marvels_the_defenders",
+      "via": "https://en.wikipedia.org/wiki/The_Defenders_(miniseries)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7,
+      "count": 1796,
+      "url": "https://www.themoviedb.org/tv/62285",
+      "fetched": "2026-12-28"
+    }
+  },
+  "inhumans": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 11,
+      "count": 47,
+      "url": "https://www.rottentomatoes.com/tv/marvels_inhumans",
+      "via": "https://en.wikipedia.org/wiki/Inhumans_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 5.8,
+      "count": 825,
+      "url": "https://www.themoviedb.org/tv/68716",
+      "fetched": "2026-12-28"
+    }
+  },
+  "thor_ragnarok": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 93,
+      "count": 437,
+      "url": "https://www.rottentomatoes.com/m/thor_ragnarok_2017",
+      "via": "https://www.wikidata.org/wiki/Q22665878",
+      "asOf": "2026-06-29",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.6,
+      "count": 23013,
+      "url": "https://www.themoviedb.org/movie/284053",
+      "fetched": "2026-12-28"
+    }
+  },
+  "the_punisher_season_1": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 68,
+      "count": 82,
+      "url": "https://www.rottentomatoes.com/tv/marvels_the_punisher/s01",
+      "via": "https://en.wikipedia.org/wiki/The_Punisher_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 8,
+      "count": 1416,
+      "url": "https://www.themoviedb.org/tv/67178/season/1",
+      "fetched": "2026-12-28"
+    }
+  },
+  "runaways_season_1": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 85,
+      "count": 82,
+      "url": "https://www.rottentomatoes.com/tv/marvels_runaways/s01",
+      "via": "https://en.wikipedia.org/wiki/Runaways_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.4,
+      "count": 357,
+      "url": "https://www.themoviedb.org/tv/67466/season/1",
+      "fetched": "2026-12-28"
+    }
+  },
+  "agents_of_shield_season_5": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 100,
+      "count": 23,
+      "url": "https://www.rottentomatoes.com/tv/marvels_agents_of_shield/s05",
+      "via": "https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D.",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.9,
+      "count": 1127,
+      "url": "https://www.themoviedb.org/tv/1403/season/5",
+      "fetched": "2026-12-28"
+    }
+  },
+  "black_panther": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 96,
+      "count": 526,
+      "url": "https://www.rottentomatoes.com/m/black_panther_2018",
+      "via": "https://www.wikidata.org/wiki/Q23780734",
+      "asOf": "2026-05-25",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.4,
+      "count": 24488,
+      "url": "https://www.themoviedb.org/movie/284054",
+      "fetched": "2026-12-28"
+    }
+  },
+  "team_darryl": {
+    "audience": {
+      "source": "tmdb",
+      "score": 6.1,
+      "count": 216,
+      "url": "https://www.themoviedb.org/movie/505945",
+      "fetched": "2026-12-28"
+    }
+  },
+  "jessica_jones_season_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 82,
+      "count": 89,
+      "url": "https://www.rottentomatoes.com/tv/marvels_jessica_jones/s02",
+      "via": "https://en.wikipedia.org/wiki/Jessica_Jones_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.2,
+      "count": 889,
+      "url": "https://www.themoviedb.org/tv/38472/season/2",
+      "fetched": "2026-12-28"
+    }
+  },
+  "avengers_infinity_war": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 85,
+      "count": 486,
+      "url": "https://www.rottentomatoes.com/m/avengers_infinity_war",
+      "via": "https://www.wikidata.org/wiki/Q23780914",
+      "asOf": "2026-06-29",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 8.2,
+      "count": 33802,
+      "url": "https://www.themoviedb.org/movie/299536",
+      "fetched": "2026-12-28"
+    }
+  },
+  "deadpool_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 83,
+      "count": 417,
+      "url": "https://www.rottentomatoes.com/m/deadpool_2",
+      "via": "https://www.wikidata.org/wiki/Q25431158",
+      "asOf": "2025-08-30",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.5,
+      "count": 20158,
+      "url": "https://www.themoviedb.org/movie/383498",
+      "fetched": "2026-12-28"
+    }
+  },
+  "cloak_and_dagger_season_1": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 89,
+      "count": 54,
+      "url": "https://www.rottentomatoes.com/tv/marvels_cloak_and_dagger/s01",
+      "via": "https://en.wikipedia.org/wiki/Cloak_%26_Dagger_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.4,
+      "count": 226,
+      "url": "https://www.themoviedb.org/tv/66190/season/1",
+      "fetched": "2026-12-28"
+    }
+  },
+  "luke_cage_season_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 86,
+      "count": 63,
+      "url": "https://www.rottentomatoes.com/tv/luke_cage/s02",
+      "via": "https://en.wikipedia.org/wiki/Luke_Cage_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7,
+      "count": 670,
+      "url": "https://www.themoviedb.org/tv/62126/season/2",
+      "fetched": "2026-12-28"
+    }
+  },
+  "ant_man_and_the_wasp": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 87,
+      "count": 445,
+      "url": "https://www.rottentomatoes.com/m/ant_man_and_the_wasp",
+      "via": "https://www.wikidata.org/wiki/Q22957393",
+      "asOf": "2026-07-14",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.9,
+      "count": 14879,
+      "url": "https://www.themoviedb.org/movie/363088",
+      "fetched": "2026-12-28"
+    }
+  },
+  "iron_fist_season_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 56,
+      "count": 48,
+      "url": "https://www.rottentomatoes.com/tv/marvels_iron_fist/s02",
+      "via": "https://en.wikipedia.org/wiki/Iron_Fist_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.6,
+      "count": 560,
+      "url": "https://www.themoviedb.org/tv/62127/season/2",
+      "fetched": "2026-12-28"
+    }
+  },
+  "venom": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 30,
+      "count": 365,
+      "url": "https://www.rottentomatoes.com/m/venom_2018",
+      "via": "https://www.wikidata.org/wiki/Q23006268",
+      "asOf": "2023-10-28",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.8,
+      "count": 17975,
+      "url": "https://www.themoviedb.org/movie/335983",
+      "fetched": "2026-12-28"
+    }
+  },
+  "daredevil_season_3": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 97,
+      "count": 67,
+      "url": "https://www.rottentomatoes.com/tv/daredevil/s03",
+      "via": "https://en.wikipedia.org/wiki/Daredevil_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 8.1,
+      "count": 1304,
+      "url": "https://www.themoviedb.org/tv/61889/season/3",
+      "fetched": "2026-12-28"
+    }
+  },
+  "spider_man_into_the_spider_verse": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 97,
+      "count": 399,
+      "url": "https://www.rottentomatoes.com/m/spider_man_into_the_spider_verse",
+      "via": "https://www.wikidata.org/wiki/Q29588607",
+      "asOf": "2026-01-11",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 8.4,
+      "count": 18524,
+      "url": "https://www.themoviedb.org/movie/324857",
+      "fetched": "2026-12-28"
+    }
+  },
+  "runaways_season_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 84,
+      "count": 25,
+      "url": "https://www.rottentomatoes.com/tv/marvels_runaways/s02",
+      "via": "https://en.wikipedia.org/wiki/Runaways_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.5,
+      "count": 316,
+      "url": "https://www.themoviedb.org/tv/67466/season/2",
+      "fetched": "2026-12-28"
+    }
+  },
+  "the_punisher_season_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 61,
+      "count": 38,
+      "url": "https://www.rottentomatoes.com/tv/marvels_the_punisher/s02",
+      "via": "https://en.wikipedia.org/wiki/The_Punisher_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.9,
+      "count": 974,
+      "url": "https://www.themoviedb.org/tv/67178/season/2",
+      "fetched": "2026-12-28"
+    }
+  },
+  "captain_marvel": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 79,
+      "count": 545,
+      "url": "https://www.rottentomatoes.com/m/captain_marvel",
+      "via": "https://www.wikidata.org/wiki/Q23781129",
+      "asOf": "2026-06-29",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.8,
+      "count": 17566,
+      "url": "https://www.themoviedb.org/movie/299537",
+      "fetched": "2026-12-28"
+    }
+  },
+  "cloak_and_dagger_season_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 86,
+      "count": 7,
+      "url": "https://www.rottentomatoes.com/tv/marvels_cloak_and_dagger/s02",
+      "via": "https://en.wikipedia.org/wiki/Cloak_%26_Dagger_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.2,
+      "count": 165,
+      "url": "https://www.themoviedb.org/tv/66190/season/2",
+      "fetched": "2026-12-28"
+    }
+  },
+  "avengers_endgame": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 94,
+      "count": 551,
+      "url": "https://www.rottentomatoes.com/m/avengers_endgame",
+      "via": "https://www.wikidata.org/wiki/Q23781155",
+      "asOf": "2026-06-29",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 8.2,
+      "count": 29872,
+      "url": "https://www.themoviedb.org/movie/299534",
+      "fetched": "2026-12-28"
+    }
+  },
+  "agents_of_shield_season_6": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 93,
+      "count": 15,
+      "url": "https://www.rottentomatoes.com/tv/marvels_agents_of_shield/s06",
+      "via": "https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D.",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.5,
+      "count": 516,
+      "url": "https://www.themoviedb.org/tv/1403/season/6",
+      "fetched": "2026-12-28"
+    }
+  },
+  "dark_phoenix": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 22,
+      "count": 385,
+      "url": "https://www.rottentomatoes.com/m/dark_phoenix",
+      "via": "https://www.wikidata.org/wiki/Q31188935",
+      "asOf": "2026-01-24",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6,
+      "count": 7536,
+      "url": "https://www.themoviedb.org/movie/320288",
+      "fetched": "2026-12-28"
+    }
+  },
+  "jessica_jones_season_3": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 73,
+      "count": 40,
+      "url": "https://www.rottentomatoes.com/tv/marvels_jessica_jones/s03",
+      "via": "https://en.wikipedia.org/wiki/Jessica_Jones_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.2,
+      "count": 649,
+      "url": "https://www.themoviedb.org/tv/38472/season/3",
+      "fetched": "2026-12-28"
+    }
+  },
+  "spider_man_far_from_home": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 91,
+      "count": 454,
+      "url": "https://www.rottentomatoes.com/m/spider_man_far_from_home",
+      "via": "https://www.wikidata.org/wiki/Q27985819",
+      "asOf": "2026-07-14",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.4,
+      "count": 18152,
+      "url": "https://www.themoviedb.org/movie/429617",
+      "fetched": "2026-12-28"
+    }
+  },
+  "peter_s_to_do_list": {
+    "audience": {
+      "source": "tmdb",
+      "score": 6.9,
+      "count": 116,
+      "url": "https://www.themoviedb.org/movie/758025",
+      "fetched": "2026-12-28"
+    }
+  },
+  "runaways_season_3": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 83,
+      "count": 12,
+      "url": "https://www.rottentomatoes.com/tv/marvels_runaways/s03",
+      "via": "https://en.wikipedia.org/wiki/Runaways_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.5,
+      "count": 243,
+      "url": "https://www.themoviedb.org/tv/67466/season/3",
+      "fetched": "2026-12-28"
+    }
+  },
+  "agents_of_shield_season_7": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 100,
+      "count": 15,
+      "url": "https://www.rottentomatoes.com/tv/marvels_agents_of_shield/s07",
+      "via": "https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D.",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.5,
+      "count": 463,
+      "url": "https://www.themoviedb.org/tv/1403/season/7",
+      "fetched": "2026-12-28"
+    }
+  },
+  "the_new_mutants": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 36,
+      "count": 137,
+      "url": "https://www.rottentomatoes.com/m/the_new_mutants",
+      "via": "https://www.wikidata.org/wiki/Q28912376",
+      "asOf": "2026-01-24",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6,
+      "count": 3932,
+      "url": "https://www.themoviedb.org/movie/340102",
+      "fetched": "2026-12-28"
+    }
+  },
+  "helstrom": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 27,
+      "count": 26,
+      "url": "https://www.rottentomatoes.com/tv/marvels_helstrom",
+      "via": "https://en.wikipedia.org/wiki/Helstrom_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.7,
+      "count": 269,
+      "url": "https://www.themoviedb.org/tv/88987",
+      "fetched": "2026-12-28"
+    }
+  },
+  "wandavision": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 92,
+      "count": 428,
+      "url": "https://www.rottentomatoes.com/tv/wandavision",
+      "via": "https://en.wikipedia.org/wiki/WandaVision",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 8.2,
+      "count": 13149,
+      "url": "https://www.themoviedb.org/tv/85271",
+      "fetched": "2026-12-28"
+    }
+  },
+  "the_falcon_and_the_winter_soldier": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 84,
+      "count": 336,
+      "url": "https://www.rottentomatoes.com/tv/the_falcon_and_the_winter_soldier",
+      "via": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.6,
+      "count": 9151,
+      "url": "https://www.themoviedb.org/tv/88396",
+      "fetched": "2026-12-28"
+    }
+  },
+  "loki_season_1": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 92,
+      "count": 339,
+      "url": "https://www.rottentomatoes.com/tv/loki/s01",
+      "via": "https://en.wikipedia.org/wiki/Loki_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.8,
+      "count": 1284,
+      "url": "https://www.themoviedb.org/tv/84958/season/1",
+      "fetched": "2026-12-28"
+    }
+  },
+  "black_widow": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 79,
+      "count": 463,
+      "url": "https://www.rottentomatoes.com/m/black_widow_2021",
+      "via": "https://www.wikidata.org/wiki/Q23894626",
+      "asOf": "2026-05-25",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.1,
+      "count": 12025,
+      "url": "https://www.themoviedb.org/movie/497698",
+      "fetched": "2026-12-28"
+    }
+  },
+  "what_if": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 89,
+      "count": 123,
+      "url": "https://www.rottentomatoes.com/tv/what_if_/s01",
+      "via": "https://en.wikipedia.org/wiki/What_If...%3F_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7,
+      "count": 1311,
+      "url": "https://www.themoviedb.org/tv/91363/season/1",
+      "fetched": "2026-12-28"
+    }
+  },
+  "shang_chi": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 92,
+      "count": 344,
+      "url": "https://www.rottentomatoes.com/m/shang_chi_and_the_legend_of_the_ten_rings",
+      "via": "https://www.wikidata.org/wiki/Q65768589",
+      "asOf": "2026-07-14",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.5,
+      "count": 11200,
+      "url": "https://www.themoviedb.org/movie/566525",
+      "fetched": "2026-12-28"
+    }
+  },
+  "venom_let_there_be_carnage": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 57,
+      "count": 275,
+      "url": "https://www.rottentomatoes.com/m/venom_let_there_be_carnage",
+      "via": "https://www.wikidata.org/wiki/Q60498064",
+      "asOf": "2022-11-29",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.7,
+      "count": 11697,
+      "url": "https://www.themoviedb.org/movie/580489",
+      "fetched": "2026-12-28"
+    }
+  },
+  "eternals": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 48,
+      "count": 416,
+      "url": "https://www.rottentomatoes.com/m/eternals",
+      "via": "https://www.wikidata.org/wiki/Q23894629",
+      "asOf": "2026-06-29",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.7,
+      "count": 9732,
+      "url": "https://www.themoviedb.org/movie/524434",
+      "fetched": "2026-12-28"
+    }
+  },
+  "hawkeye": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 92,
+      "count": 174,
+      "url": "https://www.rottentomatoes.com/tv/hawkeye",
+      "via": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.8,
+      "count": 3985,
+      "url": "https://www.themoviedb.org/tv/88329",
+      "fetched": "2026-12-28"
+    }
+  },
+  "spider_man_no_way_home": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 93,
+      "count": 429,
+      "url": "https://www.rottentomatoes.com/m/spider_man_no_way_home",
+      "via": "https://www.wikidata.org/wiki/Q68934496",
+      "asOf": "2026-07-14",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.9,
+      "count": 23876,
+      "url": "https://www.themoviedb.org/movie/634649",
+      "fetched": "2026-12-28"
+    }
+  },
+  "moon_knight": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 86,
+      "count": 240,
+      "url": "https://www.rottentomatoes.com/tv/moon_knight",
+      "via": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.6,
+      "count": 3880,
+      "url": "https://www.themoviedb.org/tv/92749",
+      "fetched": "2026-12-28"
+    }
+  },
+  "morbius": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 15,
+      "count": 287,
+      "url": "https://www.rottentomatoes.com/m/morbius",
+      "via": "https://www.wikidata.org/wiki/Q55405369",
+      "asOf": "2024-08-02",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 5.9,
+      "count": 5136,
+      "url": "https://www.themoviedb.org/movie/526896",
+      "fetched": "2026-12-28"
+    }
+  },
+  "doctor_strange_in_the_multiverse_of_madness": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 73,
+      "count": 464,
+      "url": "https://www.rottentomatoes.com/m/doctor_strange_in_the_multiverse_of_madness",
+      "via": "https://www.wikidata.org/wiki/Q64211112",
+      "asOf": "2026-06-29",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.2,
+      "count": 11394,
+      "url": "https://www.themoviedb.org/movie/453395",
+      "fetched": "2026-12-28"
+    }
+  },
+  "ms_marvel": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 98,
+      "count": 303,
+      "url": "https://www.rottentomatoes.com/tv/ms_marvel",
+      "via": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.2,
+      "count": 1609,
+      "url": "https://www.themoviedb.org/tv/92782",
+      "fetched": "2026-12-28"
+    }
+  },
+  "thor_love_and_thunder": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 64,
+      "count": 448,
+      "url": "https://www.rottentomatoes.com/m/thor_love_and_thunder",
+      "via": "https://www.wikidata.org/wiki/Q65768604",
+      "asOf": "2026-06-29",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.3,
+      "count": 9360,
+      "url": "https://www.themoviedb.org/movie/616037",
+      "fetched": "2026-12-28"
+    }
+  },
+  "i_am_groot": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 87,
+      "count": 15,
+      "url": "https://www.rottentomatoes.com/tv/i_am_groot/s01",
+      "via": "https://en.wikipedia.org/wiki/I_Am_Groot",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.6,
+      "count": 116,
+      "url": "https://www.themoviedb.org/tv/232125/season/1",
+      "fetched": "2026-12-28"
+    }
+  },
+  "she_hulk": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 79,
+      "count": 614,
+      "url": "https://www.rottentomatoes.com/tv/she_hulk_attorney_at_law",
+      "via": "https://en.wikipedia.org/wiki/She-Hulk%3A_Attorney_at_Law",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6,
+      "count": 2695,
+      "url": "https://www.themoviedb.org/tv/92783",
+      "fetched": "2026-12-28"
+    }
+  },
+  "werewolf_by_night": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 90,
+      "count": 113,
+      "url": "https://www.rottentomatoes.com/m/werewolf_by_night",
+      "via": "https://www.wikidata.org/wiki/Q111426635",
+      "asOf": "2024-11-28",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7,
+      "count": 1692,
+      "url": "https://www.themoviedb.org/movie/894205",
+      "fetched": "2026-12-28"
+    }
+  },
+  "black_panther_wakanda_forever": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 84,
+      "count": 450,
+      "url": "https://www.rottentomatoes.com/m/black_panther_wakanda_forever",
+      "via": "https://www.wikidata.org/wiki/Q54860489",
+      "asOf": "2026-06-29",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7,
+      "count": 8135,
+      "url": "https://www.themoviedb.org/movie/505642",
+      "fetched": "2026-12-28"
+    }
+  },
+  "the_guardians_of_the_galaxy_holiday_special": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 93,
+      "count": 59,
+      "url": "https://www.rottentomatoes.com/m/the_guardians_of_the_galaxy_holiday_special",
+      "via": "https://www.wikidata.org/wiki/Q106729096",
+      "asOf": "2023-07-10",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.1,
+      "count": 2606,
+      "url": "https://www.themoviedb.org/movie/774752",
+      "fetched": "2026-12-28"
+    }
+  },
+  "moon_girl_and_devil_dinosaur_season_1": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 100,
+      "count": 16,
+      "url": "https://www.rottentomatoes.com/tv/marvels_moon_girl_and_devil_dinosaur/s01",
+      "via": "https://en.wikipedia.org/wiki/Moon_Girl_and_Devil_Dinosaur",
+      "fetched": "2026-12-28"
+    }
+  },
+  "ant_man_and_the_wasp_quantumania": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 46,
+      "count": 416,
+      "url": "https://www.rottentomatoes.com/m/ant_man_and_the_wasp_quantumania",
+      "via": "https://www.wikidata.org/wiki/Q105359456",
+      "asOf": "2026-01-11",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.2,
+      "count": 6421,
+      "url": "https://www.themoviedb.org/movie/640146",
+      "fetched": "2026-12-28"
+    }
+  },
+  "guardians_of_the_galaxy_vol_3": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 82,
+      "count": 408,
+      "url": "https://www.rottentomatoes.com/m/guardians_of_the_galaxy_vol_3",
+      "via": "https://www.wikidata.org/wiki/Q29226331",
+      "asOf": "2024-08-01",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.9,
+      "count": 9360,
+      "url": "https://www.themoviedb.org/movie/447365",
+      "fetched": "2026-12-28"
+    }
+  },
+  "spider_man_across_the_spider_verse": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 95,
+      "count": 385,
+      "url": "https://www.rottentomatoes.com/m/spider_man_across_the_spider_verse",
+      "via": "https://www.wikidata.org/wiki/Q76448600",
+      "asOf": "2024-01-30",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 8.3,
+      "count": 9778,
+      "url": "https://www.themoviedb.org/movie/569094",
+      "fetched": "2026-12-28"
+    }
+  },
+  "the_spider_within": {
+    "audience": {
+      "source": "tmdb",
+      "score": 7.1,
+      "count": 125,
+      "url": "https://www.themoviedb.org/movie/1106299",
+      "fetched": "2026-12-28"
+    }
+  },
+  "secret_invasion": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 52,
+      "count": 197,
+      "url": "https://www.rottentomatoes.com/tv/secret_invasion",
+      "via": "https://en.wikipedia.org/wiki/Secret_Invasion_(miniseries)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.4,
+      "count": 1544,
+      "url": "https://www.themoviedb.org/tv/114472",
+      "fetched": "2026-12-28"
+    }
+  },
+  "i_am_groot_season_2": {
+    "audience": {
+      "source": "tmdb",
+      "score": 6.8,
+      "count": 215,
+      "url": "https://www.themoviedb.org/tv/232125/season/2",
+      "fetched": "2026-12-28"
+    }
+  },
+  "loki_season_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 81,
+      "count": 180,
+      "url": "https://www.rottentomatoes.com/tv/loki/s02",
+      "via": "https://en.wikipedia.org/wiki/Loki_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.9,
+      "count": 839,
+      "url": "https://www.themoviedb.org/tv/84958/season/2",
+      "fetched": "2026-12-28"
+    }
+  },
+  "the_marvels": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 62,
+      "count": 369,
+      "url": "https://www.rottentomatoes.com/m/the_marvels",
+      "via": "https://www.wikidata.org/wiki/Q89474225",
+      "asOf": "2024-08-01",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 5.9,
+      "count": 3888,
+      "url": "https://www.themoviedb.org/movie/609681",
+      "fetched": "2026-12-28"
+    }
+  },
+  "what_if_season_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 90,
+      "count": 29,
+      "url": "https://www.rottentomatoes.com/tv/what_if_/s02",
+      "via": "https://en.wikipedia.org/wiki/What_If...%3F_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.5,
+      "count": 622,
+      "url": "https://www.themoviedb.org/tv/91363/season/2",
+      "fetched": "2026-12-28"
+    }
+  },
+  "echo": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 70,
+      "count": 88,
+      "url": "https://www.rottentomatoes.com/tv/echo",
+      "via": "https://en.wikipedia.org/wiki/Echo_(miniseries)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6,
+      "count": 708,
+      "url": "https://www.themoviedb.org/tv/122226",
+      "fetched": "2026-12-28"
+    }
+  },
+  "madame_web": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 11,
+      "count": 246,
+      "url": "https://www.rottentomatoes.com/m/madame_web",
+      "via": "https://www.wikidata.org/wiki/Q111677117",
+      "asOf": "2024-05-15",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 5.2,
+      "count": 2818,
+      "url": "https://www.themoviedb.org/movie/634492",
+      "fetched": "2026-12-28"
+    }
+  },
+  "x_men_97_season_1": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 99,
+      "count": 81,
+      "url": "https://www.rottentomatoes.com/tv/x_men_97/s01",
+      "via": "https://en.wikipedia.org/wiki/X-Men_'97",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 8.1,
+      "count": 403,
+      "url": "https://www.themoviedb.org/tv/138502/season/1",
+      "fetched": "2026-12-28"
+    }
+  },
+  "deadpool_and_wolverine": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 78,
+      "count": 413,
+      "url": "https://www.rottentomatoes.com/m/deadpool_and_wolverine",
+      "via": "https://www.wikidata.org/wiki/Q102180106",
+      "asOf": "2025-06-16",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.6,
+      "count": 10122,
+      "url": "https://www.themoviedb.org/movie/533535",
+      "fetched": "2026-12-28"
+    }
+  },
+  "agatha_all_along": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 84,
+      "count": 216,
+      "url": "https://www.rottentomatoes.com/tv/agatha_all_along",
+      "via": "https://en.wikipedia.org/wiki/Agatha_All_Along",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.4,
+      "count": 1154,
+      "url": "https://www.themoviedb.org/tv/138501",
+      "fetched": "2026-12-28"
+    }
+  },
+  "venom_the_last_dance": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 40,
+      "count": 219,
+      "url": "https://www.rottentomatoes.com/m/venom_the_last_dance",
+      "via": "https://www.wikidata.org/wiki/Q113371337",
+      "asOf": "2025-05-16",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.7,
+      "count": 4781,
+      "url": "https://www.themoviedb.org/movie/912649",
+      "fetched": "2026-12-28"
+    }
+  },
+  "kraven_the_hunter": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 15,
+      "count": 158,
+      "url": "https://www.rottentomatoes.com/m/kraven_the_hunter",
+      "via": "https://www.wikidata.org/wiki/Q107390449",
+      "asOf": "2025-07-03",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.4,
+      "count": 2659,
+      "url": "https://www.themoviedb.org/movie/539972",
+      "fetched": "2026-12-28"
+    }
+  },
+  "what_if_season_3": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 79,
+      "count": 29,
+      "url": "https://www.rottentomatoes.com/tv/what_if_/s03",
+      "via": "https://en.wikipedia.org/wiki/What_If...%3F_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 5.5,
+      "count": 385,
+      "url": "https://www.themoviedb.org/tv/91363/season/3",
+      "fetched": "2026-12-28"
+    }
+  },
+  "your_friendly_neighborhood_spider_man_season_1": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 97,
+      "count": 35,
+      "url": "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man",
+      "via": "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.4,
+      "count": 272,
+      "url": "https://www.themoviedb.org/tv/138503/season/1",
+      "fetched": "2026-12-28"
+    }
+  },
+  "captain_america_brave_new_world": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 48,
+      "count": 340,
+      "url": "https://www.rottentomatoes.com/m/captain_america_brave_new_world",
+      "via": "https://www.wikidata.org/wiki/Q112322116",
+      "asOf": "2025-05-16",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 5.9,
+      "count": 3801,
+      "url": "https://www.themoviedb.org/movie/822119",
+      "fetched": "2026-12-28"
+    }
+  },
+  "daredevil_born_again": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 87,
+      "count": 224,
+      "url": "https://www.rottentomatoes.com/tv/daredevil_born_again/s01",
+      "via": "https://en.wikipedia.org/wiki/Daredevil%3A_Born_Again",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 8.2,
+      "count": 629,
+      "url": "https://www.themoviedb.org/tv/202555/season/1",
+      "fetched": "2026-12-28"
+    }
+  },
+  "thunderbolts": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 88,
+      "count": 381,
+      "url": "https://www.rottentomatoes.com/m/thunderbolts",
+      "via": "https://www.wikidata.org/wiki/Q112322474",
+      "asOf": "2025-11-19",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.3,
+      "count": 4604,
+      "url": "https://www.themoviedb.org/movie/986056",
+      "fetched": "2026-12-28"
+    }
+  },
+  "ironheart": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 76,
+      "count": 131,
+      "url": "https://www.rottentomatoes.com/tv/ironheart",
+      "via": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 5.2,
+      "count": 549,
+      "url": "https://www.themoviedb.org/tv/114471",
+      "fetched": "2026-12-28"
+    }
+  },
+  "the_fantastic_four_first_steps": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 86,
+      "count": 406,
+      "url": "https://www.rottentomatoes.com/m/the_fantastic_four_first_steps",
+      "via": "https://www.wikidata.org/wiki/Q105105219",
+      "asOf": "2026-03-03",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.9,
+      "count": 4448,
+      "url": "https://www.themoviedb.org/movie/617126",
+      "fetched": "2026-12-28"
+    }
+  },
+  "eyes_of_wakanda": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 91,
+      "count": 34,
+      "url": "https://www.rottentomatoes.com/tv/eyes_of_wakanda",
+      "via": "https://en.wikipedia.org/wiki/Eyes_of_Wakanda",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.2,
+      "count": 225,
+      "url": "https://www.themoviedb.org/tv/241388",
+      "fetched": "2026-12-28"
+    }
+  },
+  "marvel_zombies": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 66,
+      "count": 35,
+      "url": "https://www.rottentomatoes.com/tv/marvel_zombies",
+      "via": "https://en.wikipedia.org/wiki/Marvel_Zombies_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.3,
+      "count": 467,
+      "url": "https://www.themoviedb.org/tv/138505",
+      "fetched": "2026-12-28"
+    }
+  },
+  "wonder_man": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 91,
+      "count": 112,
+      "url": "https://www.rottentomatoes.com/tv/wonder_man",
+      "via": "https://en.wikipedia.org/wiki/Wonder_Man_(TV_series)",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.1,
+      "count": 433,
+      "url": "https://www.themoviedb.org/tv/198178",
+      "fetched": "2026-12-28"
+    }
+  },
+  "daredevil_born_again_season_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 86,
+      "count": 133,
+      "url": "https://www.rottentomatoes.com/tv/daredevil_born_again/s02",
+      "via": "https://en.wikipedia.org/wiki/Daredevil%3A_Born_Again",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 8.1,
+      "count": 412,
+      "url": "https://www.themoviedb.org/tv/202555/season/2",
+      "fetched": "2026-12-28"
+    }
+  },
+  "the_punisher_one_last_kill": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 73,
+      "count": 75,
+      "url": "https://www.rottentomatoes.com/m/the_punisher_one_last_kill",
+      "via": "https://www.wikidata.org/wiki/Q135411818",
+      "asOf": "2026-11-09",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 8.2,
+      "count": 2503,
+      "url": "https://www.themoviedb.org/movie/1439930",
+      "fetched": "2026-12-28"
+    }
+  },
+  "spider_noir_season_1": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 92,
+      "count": 117,
+      "url": "https://www.rottentomatoes.com/tv/spider_noir/s01",
+      "via": "https://en.wikipedia.org/wiki/Spider-Noir",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.3,
+      "count": 439,
+      "url": "https://www.themoviedb.org/tv/220102/season/1",
+      "fetched": "2026-12-28"
+    }
+  },
+  "x_men_97_season_2": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 98,
+      "count": 43,
+      "url": "https://www.rottentomatoes.com/tv/x_men_97/s02",
+      "via": "https://en.wikipedia.org/wiki/X-Men_'97",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 7.5,
+      "count": 150,
+      "url": "https://www.themoviedb.org/tv/138502/season/2",
+      "fetched": "2026-12-28"
+    }
+  },
+  "spider_man_brand_new_day": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 90,
+      "count": 440,
+      "url": "https://www.rottentomatoes.com/m/spider_man_brand_new_day",
+      "via": "https://www.wikidata.org/wiki/Q113244935",
+      "asOf": "2026-11-15",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 8.4,
+      "count": 7942,
+      "url": "https://www.themoviedb.org/movie/969681",
+      "fetched": "2026-12-28"
+    }
+  },
+  "vision_quest": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 86,
+      "count": 97,
+      "url": "https://www.rottentomatoes.com/tv/visionquest",
+      "via": "https://en.wikipedia.org/wiki/VisionQuest",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 8.1,
+      "count": 700,
+      "url": "https://www.themoviedb.org/tv/213375",
+      "fetched": "2026-12-28"
+    }
+  },
+  "avengers_doomsday": {
+    "critics": {
+      "source": "rotten-tomatoes",
+      "score": 39,
+      "count": 380,
+      "url": "https://www.rottentomatoes.com/m/avengers_doomsday",
+      "via": "https://www.wikidata.org/wiki/Q113244839",
+      "asOf": "2026-12-24",
+      "fetched": "2026-12-28"
+    },
+    "audience": {
+      "source": "tmdb",
+      "score": 6.6,
+      "count": 1535,
+      "url": "https://www.themoviedb.org/movie/1003596",
+      "fetched": "2026-12-28"
+    }
+  },
+  "marvel_one_shot_all_hail_the_king": {
+    "audience": {
+      "source": "tmdb",
+      "score": 6.7,
+      "count": 681,
+      "url": "https://www.themoviedb.org/movie/253980",
+      "fetched": "2026-12-28"
+    }
+  }
+}

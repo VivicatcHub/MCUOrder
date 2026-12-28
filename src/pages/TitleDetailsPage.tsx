@@ -14,7 +14,7 @@ import {
   Tv,
 } from "lucide-react";
 import { useCatalog } from "@/app/providers/catalog-context";
-import { isUpcoming } from "@/domain/entities/title";
+import { isAbandoned, statusOf } from "@/domain/entities/title";
 import {
   formatDateRange,
   formatPartialDate,
@@ -29,23 +29,27 @@ import {
   isImdbGuess,
 } from "@/domain/services/external-links";
 import { sortTitles } from "@/domain/services/ordering";
+import { RELEASE_STATUS_TITLE } from "@/domain/services/release-filter";
 import { castByCharacter } from "@/domain/services/actor-filter";
+import { castByGroup } from "@/domain/services/cast-groups";
 import {
   billedCast,
   indexBillingOverrides,
   recurringCharacterIds,
 } from "@/domain/services/billing";
-import { useSpotlight } from "@/features/spotlight/hooks/useSpotlight";
 import { useWatched } from "@/features/watched/hooks/watched-context";
 import { useSpoilers } from "@/features/spoilers/hooks/spoiler-context";
 import { FeedbackButton } from "@/features/feedback/components/FeedbackButton";
 import { feedbackUrl } from "@/shared/lib/feedback";
 import { PosterArt } from "@/components/poster-art";
-import { PortraitAvatar } from "@/components/portrait-avatar";
 import { CastLensToggle } from "@/features/cast/CastLensToggle";
-import { useCastLens } from "@/features/cast/cast-lens";
-import { usePortraits } from "@/features/cast/use-portraits";
+import { CastByGroup } from "@/features/cast/CastByGroup";
+import { CastCards, CastFaces } from "@/features/cast/CastTiles";
+import { CastOrderToggle } from "@/features/cast/CastOrderToggle";
+import { useCastOrder } from "@/features/cast/cast-order";
 import { ImageZoom } from "@/features/image-zoom/ImageZoom";
+import { StatusBadge } from "@/components/status-badge";
+import { RatingPanel } from "@/features/ratings/ratings";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
@@ -55,6 +59,8 @@ import { ThemePicker } from "@/features/theme/ThemePicker";
 import type { ReactNode } from "react";
 
 const FULL_CAST = "cast";
+
+const hostOf = (url: string) => new URL(url).hostname.replace(/^www\./, "");
 
 function SectionTitle({ children }: { children: ReactNode }) {
   return (
@@ -83,9 +89,7 @@ export function TitleDetailsPage() {
   const { status, catalog, getTitle, getCharacter } = useCatalog();
   const { isWatched, toggle } = useWatched();
   const { isHidden } = useSpoilers();
-  const { setCharacter, setActor } = useSpotlight();
-  const [lens] = useCastLens();
-  const imageFor = usePortraits();
+  const [castOrder] = useCastOrder();
   const [searchParams] = useSearchParams();
   const showSupporting = searchParams.get(FULL_CAST) === "1";
 
@@ -110,6 +114,8 @@ export function TitleDetailsPage() {
 
   const watched = isWatched(title.id);
   const castHidden = isHidden(title.id);
+  // "status" is taken by the loading state of the catalog.
+  const releaseStatus = statusOf(title);
   const siblings = sortTitles(
     catalog.titles.filter((other) => other.franchise.id === title.franchise.id),
     "chronological",
@@ -132,6 +138,10 @@ export function TitleDetailsPage() {
 
       return pairs.map((actor) => ({ characterId, character, actor }));
     });
+
+  // A hidden cast must not show through its groups either.
+  const hasCast = !castHidden && title.characters.length > 0;
+  const inGroups = hasCast && castOrder === "group";
 
   return (
     <div className="min-h-dvh">
@@ -192,6 +202,12 @@ export function TitleDetailsPage() {
                 </Badge>
                 {title.phase && <Badge variant="outline">{title.phase}</Badge>}
                 <Badge variant="outline">{title.studio}</Badge>
+                {releaseStatus && (
+                  <StatusBadge
+                    status={releaseStatus}
+                    className="px-1.5 py-0.5 text-xs"
+                  />
+                )}
               </div>
 
               <h1 className="mt-3 text-4xl font-bold leading-[0.95] tracking-tight text-balance sm:text-6xl">
@@ -200,19 +216,47 @@ export function TitleDetailsPage() {
               <p className="mt-2 max-w-2xl text-sm text-muted-foreground sm:text-base">
                 {title.synopsis}
               </p>
+              {releaseStatus && (title.statusNote || title.statusSource) && (
+                <p className="mt-2 max-w-2xl text-sm">
+                  {title.statusNote ??
+                    `${RELEASE_STATUS_TITLE[releaseStatus]}.`}
+                  {title.statusSource && (
+                    <>
+                      {" "}
+                      <a
+                        href={title.statusSource}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="whitespace-nowrap text-muted-foreground underline underline-offset-2 hover:text-foreground"
+                      >
+                        Source: {hostOf(title.statusSource)}
+                      </a>
+                    </>
+                  )}
+                </p>
+              )}
+
+              <RatingPanel
+                ratings={title.ratings}
+                large
+                className="mt-5 max-w-sm"
+              />
 
               <div className="mt-5 flex flex-col gap-2 sm:flex-row">
-                <Button
-                  className={cn(
-                    "w-full sm:w-auto",
-                    watched && "bg-watched text-on-watched hover:bg-watched/90",
-                  )}
-                  variant={watched ? "default" : "outline"}
-                  onClick={() => toggle(title.id)}
-                >
-                  <Check className="size-4" strokeWidth={3} />
-                  {watched ? "Watched" : "Mark as watched"}
-                </Button>
+                {(releaseStatus !== "abandoned" || watched) && (
+                  <Button
+                    className={cn(
+                      "w-full sm:w-auto",
+                      watched &&
+                        "bg-watched text-on-watched hover:bg-watched/90",
+                    )}
+                    variant={watched ? "default" : "outline"}
+                    onClick={() => toggle(title.id)}
+                  >
+                    <Check className="size-4" strokeWidth={3} />
+                    {watched ? "Watched" : "Mark as watched"}
+                  </Button>
+                )}
 
                 <Button asChild variant="ghost" className="w-full sm:w-auto">
                   <a
@@ -238,7 +282,7 @@ export function TitleDetailsPage() {
             value={formatDateRange(title.loreStart, title.loreEnd)}
           />
           <Fact
-            label={isUpcoming(title) ? "Releases" : "Released"}
+            label={releaseStatus ? "Releases" : "Released"}
             value={
               title.releaseDate ? formatPartialDate(title.releaseDate) : null
             }
@@ -290,7 +334,9 @@ export function TitleDetailsPage() {
                       <span className="shrink-0 text-xs text-muted-foreground">
                         {sibling.releaseDate
                           ? formatPartialDate(sibling.releaseDate, "short")
-                          : "TBA"}
+                          : isAbandoned(sibling)
+                            ? "No date"
+                            : "TBA"}
                       </span>
                       {isWatched(sibling.id) && (
                         <Check
@@ -311,8 +357,11 @@ export function TitleDetailsPage() {
         <section>
           <div className="flex flex-wrap items-center justify-between gap-2">
             <SectionTitle>Cast</SectionTitle>
-            {!castHidden && (principal.length > 0 || supporting.length > 0) && (
-              <CastLensToggle />
+            {hasCast && (
+              <div className="flex flex-wrap gap-2">
+                <CastOrderToggle />
+                <CastLensToggle />
+              </div>
             )}
           </div>
           {castHidden && (
@@ -345,126 +394,27 @@ export function TitleDetailsPage() {
             </p>
           )}
 
-          {principal.length > 0 && (
-            <ul className="mt-4 grid grid-cols-3 gap-x-3 gap-y-4 sm:grid-cols-4 lg:grid-cols-6">
-              {credits(principal).map(({ characterId, character, actor }) => (
-                <li
-                  key={`${characterId}-${actor?.id ?? "unknown"}`}
-                  className="group/face min-w-0"
-                >
-                  {actor ? (
-                    <ImageZoom
-                      src={imageFor(lens, characterId) ?? actor.photo}
-                      label={`${character.name} · ${actor.name}`}
-                    >
-                      <Link
-                        to={`/?a=${actor.id}`}
-                        onClick={() => setActor(actor.id)}
-                        aria-label={`Follow ${actor.name}`}
-                        className="block w-full shrink-0 transition-transform duration-300 group-hover/face:-translate-y-0.5"
-                      >
-                        <PortraitAvatar
-                          image={imageFor(lens, characterId)}
-                          actor={actor}
-                          name={character.name}
-                          className="aspect-[3/4] h-auto w-full text-xl"
-                        />
-                      </Link>
-                    </ImageZoom>
-                  ) : (
-                    <span
-                      aria-hidden
-                      className="block aspect-[3/4] w-full shrink-0 rounded-[4px] border border-dashed"
-                    />
-                  )}
-
-                  <span className="mt-2 block min-w-0 max-w-full">
-                    <Link
-                      to={`/?c=${characterId}`}
-                      onClick={() => setCharacter(characterId)}
-                      className="block truncate text-sm font-semibold leading-tight transition-colors hover:text-metal-ink"
-                      title={
-                        character.aka
-                          ? `${character.name} — ${character.aka}`
-                          : character.name
-                      }
-                    >
-                      {character.name}
-                    </Link>
-                    {character.aka && (
-                      <span className="block truncate text-xs text-muted-foreground">
-                        {character.aka}
-                      </span>
-                    )}
-                    {actor ? (
-                      <Link
-                        to={`/?a=${actor.id}`}
-                        onClick={() => setActor(actor.id)}
-                        className="block truncate text-xs text-muted-foreground transition-colors hover:text-foreground"
-                      >
-                        {actor.name}
-                      </Link>
-                    ) : (
-                      <span className="block truncate text-xs text-muted-foreground/70">
-                        Uncredited here
-                      </span>
-                    )}
-                  </span>
-                </li>
-              ))}
-            </ul>
+          {inGroups && (
+            <CastByGroup
+              key={title.id}
+              groups={castByGroup(title, catalog.characterGroups)}
+              principal={principal}
+              creditsOf={credits}
+            />
           )}
 
-          {supporting.length > 0 && showSupporting && (
+          {!inGroups && principal.length > 0 && (
+            <div className="mt-4">
+              <CastFaces credits={credits(principal)} />
+            </div>
+          )}
+
+          {!inGroups && supporting.length > 0 && showSupporting && (
             <>
-              <h3 className="mt-8 text-sm font-semibold uppercase tracking-wide text-muted-foreground">
+              <h3 className="mb-3 mt-8 text-sm font-semibold uppercase tracking-wide text-muted-foreground">
                 Also appearing
               </h3>
-              <div className="mt-3 grid grid-cols-2 gap-1.5 sm:grid-cols-3 lg:grid-cols-5">
-                {credits(supporting).map(
-                  ({ characterId, character, actor }) => (
-                    <div
-                      key={`${characterId}-${actor?.id ?? "unknown"}`}
-                      className="flex items-center gap-2 rounded-lg border bg-card/60 p-1.5"
-                    >
-                      {actor ? (
-                        <ImageZoom
-                          src={imageFor(lens, characterId) ?? actor.photo}
-                          label={`${character.name} · ${actor.name}`}
-                        >
-                          <PortraitAvatar
-                            image={imageFor(lens, characterId)}
-                            actor={actor}
-                            name={character.name}
-                            className="size-9"
-                          />
-                        </ImageZoom>
-                      ) : (
-                        <span
-                          aria-hidden
-                          className="size-9 shrink-0 rounded-[25%] border border-dashed"
-                        />
-                      )}
-
-                      <span className="min-w-0 flex-1">
-                        <span
-                          className="block truncate text-xs font-medium"
-                          title={
-                            character.aka
-                              ? `${character.name} — ${character.aka}`
-                              : character.name
-                          }
-                        >
-                          {character.name}
-                        </span>
-                        <span className="block truncate text-[0.7rem] text-muted-foreground">
-                          {actor ? actor.name : "Uncredited here"}
-                        </span>
-                      </span>
-                    </div>
-                  ),
-                )}
-              </div>
+              <CastCards credits={credits(supporting)} />
             </>
           )}
 

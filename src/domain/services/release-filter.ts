@@ -1,30 +1,71 @@
-import { isUpcoming, type Title } from "../entities/title";
+import {
+  isUpcoming,
+  statusOf,
+  type ReleaseStatus,
+  type Title,
+} from "../entities/title.ts";
 
-export type ReleaseFilter = "all" | "released" | "upcoming";
+/** One value, so "out" can never be combined with a status: ?release=planned */
+export type ReleaseFilter = "all" | "released" | "upcoming" | ReleaseStatus;
 
-export const RELEASE_FILTERS: readonly ReleaseFilter[] = [
+export const RELEASE_STATUSES: readonly ReleaseStatus[] = [
+  "planned",
+  "announced",
+  "abandoned",
+  "unknown",
+];
+
+export const RELEASE_STATUS_LABEL: Record<ReleaseStatus, string> = {
+  planned: "Planned",
+  announced: "Announced",
+  abandoned: "Abandoned",
+  unknown: "Unknown",
+};
+
+export const RELEASE_STATUS_TITLE: Record<ReleaseStatus, string> = {
+  planned: "Official, with a date or a year",
+  announced: "Official, no date yet",
+  abandoned: "No longer being made",
+  unknown: "Not confirmed by the studio",
+};
+
+export type ReleaseStage = "all" | "released" | "upcoming";
+
+export const RELEASE_STAGES: readonly ReleaseStage[] = [
   "all",
   "released",
   "upcoming",
 ];
 
-export const RELEASE_FILTER_LABEL: Record<ReleaseFilter, string> = {
+export const RELEASE_STAGE_LABEL: Record<ReleaseStage, string> = {
   all: "All",
   released: "Out",
-  upcoming: "Upcoming",
+  upcoming: "Not out",
 };
 
-export const RELEASE_FILTER_TITLE: Record<ReleaseFilter, string> = {
-  all: "Released and upcoming titles",
-  released: "Hide upcoming titles",
-  upcoming: "Upcoming titles only",
+export const RELEASE_STAGE_TITLE: Record<ReleaseStage, string> = {
+  all: "Titles that are out and titles that are not",
+  released: "Only titles that are out",
+  upcoming: "Only titles that are not out",
 };
+
+export function isReleaseStatus(value: unknown): value is ReleaseStatus {
+  return RELEASE_STATUSES.includes(value as ReleaseStatus);
+}
+
+/** Every status belongs to the titles that are not out. */
+export function stageOf(filter: ReleaseFilter): ReleaseStage {
+  return isReleaseStatus(filter) ? "upcoming" : filter;
+}
 
 export function matchesRelease(title: Title, filter: ReleaseFilter): boolean {
   if (filter === "all") return true;
+  if (isReleaseStatus(filter)) return statusOf(title) === filter;
   return (filter === "upcoming") === isUpcoming(title);
 }
 
 export function isReleaseFilter(value: unknown): value is ReleaseFilter {
-  return RELEASE_FILTERS.includes(value as ReleaseFilter);
+  return (
+    RELEASE_STAGES.includes(value as ReleaseStage) || isReleaseStatus(value)
+  );
 }

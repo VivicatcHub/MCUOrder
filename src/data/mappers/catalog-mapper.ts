@@ -8,15 +8,24 @@ import type {
   Title,
 } from "@/domain/entities/title";
 import type { FilmDependency } from "@/domain/entities/dependency";
+import {
+  isCharacterGroup,
+  type CharacterGroupIndex,
+  type GroupTags,
+} from "@/domain/entities/character-group";
+import type { Rating } from "@/domain/entities/rating";
 import { characterIdsOf } from "@/domain/services/actor-filter";
 import type {
   ActorDto,
   BillingOverrideDto,
   CatalogDto,
   CharacterDto,
+  CharacterGroupsDto,
   DependencyDto,
   FranchiseDto,
+  RatingDto,
   TitleDto,
+  TitleRatingsDto,
 } from "../dto/catalog-dto";
 
 function toFranchise(dto: FranchiseDto): Franchise {
@@ -80,8 +89,47 @@ function toDependency(
   };
 }
 
+// Like the portraits, a tag for a character or a title the catalog no longer
+// has is dropped. A group that does not exist is a typo, so it stops here.
+function toCharacterGroups(
+  dto: CharacterGroupsDto,
+  characters: ReadonlySet<string>,
+  titleIds: ReadonlySet<string>,
+): CharacterGroupIndex {
+  const toTags = (entries: Record<string, string[]>) => {
+    const tags = new Map<string, GroupTags>();
+    for (const [characterId, groups] of Object.entries(entries)) {
+      if (!characters.has(characterId)) continue;
+      if (groups.length === 0 || !groups.every(isCharacterGroup))
+        throw new Error(`Character "${characterId}" has an unknown group`);
+      tags.set(characterId, groups as GroupTags);
+    }
+    return tags;
+  };
+
+  return {
+    everywhere: toTags(dto.everywhere),
+    perTitle: new Map(
+      Object.entries(dto.perTitle)
+        .filter(([titleId]) => titleIds.has(titleId))
+        .map(([titleId, entries]) => [titleId, toTags(entries)]),
+    ),
+  };
+}
+
+function toRating(dto: RatingDto): Rating {
+  return {
+    source: dto.source,
+    score: dto.score,
+    count: dto.count,
+    url: dto.url,
+    readOn: dto.asOf ?? dto.fetched,
+  };
+}
+
 function toTitle(
   dto: TitleDto,
+  ratings: TitleRatingsDto | undefined,
   franchises: ReadonlyMap<string, Franchise>,
   known: { characters: ReadonlySet<string>; actors: ReadonlySet<string> },
 ): Title {
@@ -108,6 +156,9 @@ function toTitle(
     id: dto.id,
     title: dto.title,
     type: dto.type,
+    status: dto.status ?? null,
+    statusNote: dto.statusNote ?? null,
+    statusSource: dto.statusSource ?? null,
     studio: dto.studio,
     animated: dto.animated ?? false,
     universe: dto.universe,
@@ -125,6 +176,10 @@ function toTitle(
     synopsis: dto.synopsis,
     poster: dto.poster ?? null,
     imdbId: dto.imdbId ?? null,
+    ratings: {
+      critics: ratings?.critics ? toRating(ratings.critics) : null,
+      audience: ratings?.audience ? toRating(ratings.audience) : null,
+    },
   };
 }
 
@@ -141,7 +196,9 @@ export function toCatalog(dto: CatalogDto): Catalog {
     actors: new Set(actors.map((actor) => actor.id)),
   };
 
-  const titles = dto.titles.map((title) => toTitle(title, byId, known));
+  const titles = dto.titles.map((title) =>
+    toTitle(title, dto.ratings[title.id], byId, known),
+  );
   const titleIds = new Set(titles.map((title) => title.id));
 
   return {
@@ -156,6 +213,11 @@ export function toCatalog(dto: CatalogDto): Catalog {
     // A picture for a character the catalog no longer has is dropped, not an error.
     characterPortraits: dto.characterPortraits.filter((portrait) =>
       known.characters.has(portrait.characterId),
+    ),
+    characterGroups: toCharacterGroups(
+      dto.characterGroups,
+      known.characters,
+      titleIds,
     ),
   };
 }

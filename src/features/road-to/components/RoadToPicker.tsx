@@ -11,7 +11,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import type { FilmDependency } from "@/domain/entities/dependency";
-import type { Title, TitleId } from "@/domain/entities/title";
+import { isAbandoned, type Title, type TitleId } from "@/domain/entities/title";
 import { FilterField } from "@/features/spotlight/components/FilterField";
 
 interface RoadToPickerProps {
@@ -43,7 +43,7 @@ export function RoadToPicker({
         }))
         .filter(
           (road): road is { dependency: FilmDependency; title: Title } =>
-            road.title !== undefined,
+            road.title !== undefined && !isAbandoned(road.title),
         ),
     [dependencies, titleMap],
   );

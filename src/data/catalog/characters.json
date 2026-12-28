@@ -59,10 +59,6 @@
     "name": "Jimmy"
   },
   {
-    "id": "pratt",
-    "name": "Pratt"
-  },
-  {
     "id": "ramirez",
     "name": "Ramirez"
   },
@@ -87,24 +83,8 @@
     "name": "Amira Ahmed"
   },
   {
-    "id": "colonel_craig",
-    "name": "Colonel Craig"
-  },
-  {
-    "id": "dealer_at_craps_table",
-    "name": "Dealer at Craps Table"
-  },
-  {
     "id": "woman_at_craps_table",
     "name": "Woman at Craps Table"
-  },
-  {
-    "id": "engineer",
-    "name": "Engineer"
-  },
-  {
-    "id": "air_force_officer",
-    "name": "Air Force Officer"
   },
   {
     "id": "jim_cramer",
@@ -139,10 +119,6 @@
     "name": "Stan Lee"
   },
   {
-    "id": "air_force_lieutenant",
-    "name": "Air Force Lieutenant"
-  },
-  {
     "id": "zorianna_kit",
     "name": "Zorianna Kit"
   },
@@ -153,10 +129,6 @@
   {
     "id": "caoc_analyst",
     "name": "CAOC Analyst"
-  },
-  {
-    "id": "gulmira_villager",
-    "name": "Gulmira Villager"
   },
   {
     "id": "nick_fury",
@@ -213,10 +185,6 @@
     "name": "Commando"
   },
   {
-    "id": "helicopter_soldier",
-    "name": "Helicopter Soldier"
-  },
-  {
     "id": "grad_student",
     "name": "Grad Student"
   },
@@ -253,10 +221,6 @@
     "name": "Medical Technician"
   },
   {
-    "id": "plant_manager",
-    "name": "Plant Manager"
-  },
-  {
     "id": "sniper",
     "name": "Sniper"
   },
@@ -283,10 +247,6 @@
   {
     "id": "market_vendor",
     "name": "Market Vendor"
-  },
-  {
-    "id": "supply_driver",
-    "name": "Supply Driver"
   },
   {
     "id": "army_base_doctor",
@@ -325,14 +285,6 @@
     "name": "Brave Cop"
   },
   {
-    "id": "bope_officer",
-    "name": "BOPE Officer"
-  },
-  {
-    "id": "medic_soldier",
-    "name": "Medic Soldier"
-  },
-  {
     "id": "handsome_soldier",
     "name": "Handsome Soldier"
   },
@@ -349,20 +301,8 @@
     "name": "Female Medical Assistant"
   },
   {
-    "id": "humvee_driver",
-    "name": "Humvee Driver"
-  },
-  {
     "id": "sterns_lab_soldier",
     "name": "Sterns Lab Soldier"
-  },
-  {
-    "id": "large_woman",
-    "name": "Large Woman"
-  },
-  {
-    "id": "female_bartender",
-    "name": "Female Bartender"
   },
   {
     "id": "dr_davis",
@@ -373,20 +313,12 @@
     "name": "Bartender"
   },
   {
-    "id": "hopscotch_girl",
-    "name": "Hopscotch Girl"
-  },
-  {
     "id": "a_soldier",
     "name": "A Soldier"
   },
   {
     "id": "intelligence_officer",
     "name": "Intelligence Officer"
-  },
-  {
-    "id": "helicopter_co_pilot",
-    "name": "Helicopter Co-Pilot"
   },
   {
     "id": "warehouse_worker",
@@ -401,20 +333,8 @@
     "name": "Bus Driver"
   },
   {
-    "id": "brazilian_liaison_officer",
-    "name": "Brazilian Liaison Officer"
-  },
-  {
-    "id": "test_subject",
-    "name": "Test Subject"
-  },
-  {
     "id": "man",
     "name": "Man"
-  },
-  {
-    "id": "super_soldier_med_technician",
-    "name": "Super Soldier Med-Technician"
   },
   {
     "id": "fbi_agent",
@@ -433,18 +353,6 @@
     "name": "Sorority Girl"
   },
   {
-    "id": "college_student",
-    "name": "College Student"
-  },
-  {
-    "id": "tank_operator",
-    "name": "Tank Operator"
-  },
-  {
-    "id": "frightened_harlem_pedestrian",
-    "name": "Frightened Harlem Pedestrian"
-  },
-  {
     "id": "keg_guy",
     "name": "Keg Guy"
   },
@@ -455,10 +363,6 @@
   {
     "id": "news_crew",
     "name": "News Crew"
-  },
-  {
-    "id": "student_in_lab",
-    "name": "Student in Lab"
   },
   {
     "id": "student",
@@ -548,10 +452,6 @@
     "name": "Anton Vanko"
   },
   {
-    "id": "av_operator",
-    "name": "AV Operator"
-  },
-  {
     "id": "rebecca",
     "name": "Rebecca"
   },
@@ -620,14 +520,6 @@
     "name": "French Prison Guard"
   },
   {
-    "id": "watermelon_girl",
-    "name": "Watermelon Girl"
-  },
-  {
-    "id": "stark_expo_attendee",
-    "name": "Stark Expo Attendee"
-  },
-  {
     "id": "pepper_s_party_guest",
     "name": "Pepper's Party Guest"
   },
@@ -640,10 +532,6 @@
     "name": "Senate Page"
   },
   {
-    "id": "prison_guard_chevalier",
-    "name": "Prison Guard Chevalier"
-  },
-  {
     "id": "swat_sergeant_bellows",
     "name": "SWAT Sergeant Bellows"
   },
@@ -654,18 +542,6 @@
   {
     "id": "security_guard_fighting_happy_hogan",
     "name": "Security Guard Fighting Happy Hogan"
-  },
-  {
-    "id": "senator",
-    "name": "Senator"
-  },
-  {
-    "id": "tony_stark_usher",
-    "name": "Tony Stark Usher"
-  },
-  {
-    "id": "vip_expo_guest",
-    "name": "VIP Expo Guest"
   },
   {
     "id": "peter_parker",
@@ -961,10 +837,6 @@
     "name": "4F Doctor"
   },
   {
-    "id": "loud_jerk",
-    "name": "Loud Jerk"
-  },
-  {
     "id": "connie",
     "name": "Connie"
   },
@@ -1005,20 +877,12 @@
     "name": "Project Rebirth Nurse"
   },
   {
-    "id": "kruger_s_aide",
-    "name": "Kruger's Aide"
-  },
-  {
     "id": "undercover_bum",
     "name": "Undercover Bum"
   },
   {
     "id": "kruger_s_driver",
     "name": "Kruger's Driver"
-  },
-  {
-    "id": "boy_at_dock",
-    "name": "Boy at Dock"
   },
   {
     "id": "roeder",
@@ -1061,10 +925,6 @@
     "name": "HYDRA Guard"
   },
   {
-    "id": "stark_s_engineer",
-    "name": "Stark's Engineer"
-  },
-  {
     "id": "clerk",
     "name": "Clerk"
   },
@@ -1083,10 +943,6 @@
   {
     "id": "uso_dancer",
     "name": "USO Dancer"
-  },
-  {
-    "id": "uso_drummer",
-    "name": "USO Drummer"
   },
   {
     "id": "brooklyn_tour_guide",
@@ -1165,10 +1021,6 @@
     "name": "Waitress"
   },
   {
-    "id": "japanese_family",
-    "name": "Japanese Family"
-  },
-  {
     "id": "police_sergeant",
     "name": "Police Sergeant"
   },
@@ -1225,16 +1077,8 @@
     "name": "Museum Gala Patron"
   },
   {
-    "id": "stuttgart_biergarten_patron",
-    "name": "Stuttgart Biergarten patron"
-  },
-  {
     "id": "museum_gala_guest",
     "name": "Museum Gala Guest"
-  },
-  {
-    "id": "stuttgart_citizen",
-    "name": "Stuttgart Citizen"
   },
   {
     "id": "mercenary",
@@ -1245,22 +1089,6 @@
     "name": "Hostage"
   },
   {
-    "id": "limo_driver",
-    "name": "Limo Driver"
-  },
-  {
-    "id": "helicarrier_medical_team_leader",
-    "name": "Helicarrier Medical Team Leader"
-  },
-  {
-    "id": "stuttgart_driver",
-    "name": "Stuttgart Driver"
-  },
-  {
-    "id": "cafe_patron",
-    "name": "Cafe Patron"
-  },
-  {
     "id": "new_york_pedestrian",
     "name": "New York Pedestrian"
   },
@@ -1269,32 +1097,12 @@
     "name": "Shiel Employee"
   },
   {
-    "id": "helicarrier_shield_agent",
-    "name": "Helicarrier Shield Agent"
-  },
-  {
-    "id": "shield_agent_loki_escort",
-    "name": "Shield Agent — Loki Escort"
-  },
-  {
     "id": "stuttgart_gala_patron",
     "name": "Stuttgart Gala Patron"
   },
   {
-    "id": "restaurant_patron",
-    "name": "Restaurant Patron"
-  },
-  {
-    "id": "new_york_city_police_officer",
-    "name": "New York City Police Officer"
-  },
-  {
     "id": "new_york_police_officer_in_firefight",
     "name": "New York Police Officer in Firefight"
-  },
-  {
-    "id": "stuttgart_beer_garden_patron",
-    "name": "Stuttgart Beer Garden Patron"
   },
   {
     "id": "child_on_news",
@@ -1385,10 +1193,6 @@
     "name": "Ho Yinsen"
   },
   {
-    "id": "annoying_conference_guy",
-    "name": "Annoying Conference Guy"
-  },
-  {
     "id": "josh_elliott",
     "name": "Josh Elliott"
   },
@@ -1403,18 +1207,6 @@
   {
     "id": "joan_rivers",
     "name": "Joan Rivers"
-  },
-  {
-    "id": "george_kotsiopoulos",
-    "name": "George Kotsiopoulos"
-  },
-  {
-    "id": "neptune_s_net_girl",
-    "name": "Neptune's Net Girl"
-  },
-  {
-    "id": "neptune_s_net_boy",
-    "name": "Neptune's Net Boy"
   },
   {
     "id": "taggart",
@@ -1445,14 +1237,6 @@
     "name": "Sheriff"
   },
   {
-    "id": "rose_hill_deputy",
-    "name": "Rose Hill Deputy"
-  },
-  {
-    "id": "rose_hill_christmas_tree_shopper",
-    "name": "Rose Hill Christmas Tree Shopper"
-  },
-  {
     "id": "junior_technician",
     "name": "Junior Technician"
   },
@@ -1469,20 +1253,12 @@
     "name": "Technical Director"
   },
   {
-    "id": "vice_president_s_analyst",
-    "name": "Vice President's Analyst"
-  },
-  {
     "id": "thomas_richards",
     "name": "Thomas Richards"
   },
   {
     "id": "scared_insurgent",
     "name": "Scared Insurgent"
-  },
-  {
-    "id": "laughing_insurgent",
-    "name": "Laughing Insurgent"
   },
   {
     "id": "pageant_emcee",
@@ -1535,10 +1311,6 @@
   {
     "id": "ponytail_express",
     "name": "Ponytail Express"
-  },
-  {
-    "id": "reluctant_aim_guard",
-    "name": "Reluctant AIM Guard"
   },
   {
     "id": "aim_ping_pong_girl",
@@ -1622,14 +1394,6 @@
     "name": "John"
   },
   {
-    "id": "navid",
-    "name": "Navid"
-  },
-  {
-    "id": "maddie",
-    "name": "Maddie"
-  },
-  {
     "id": "volstagg_s_wife",
     "name": "Volstagg's Wife"
   },
@@ -1640,10 +1404,6 @@
   {
     "id": "desk_officer",
     "name": "Desk Officer"
-  },
-  {
-    "id": "sad_child",
-    "name": "Sad Child"
   },
   {
     "id": "woman_on_platform",
@@ -1764,10 +1524,6 @@
     "name": "French Radio Pirate"
   },
   {
-    "id": "skinny_steve",
-    "name": "Skinny Steve"
-  },
-  {
     "id": "launch_tech",
     "name": "Launch Tech"
   },
@@ -1850,10 +1606,6 @@
   {
     "id": "committee_member",
     "name": "Committee Member"
-  },
-  {
-    "id": "little_boy_in_the_smithsonian",
-    "name": "Little Boy in the Smithsonian"
   },
   {
     "id": "dr_list",
@@ -2053,10 +1805,6 @@
   {
     "id": "park_ranger",
     "name": "Park Ranger"
-  },
-  {
-    "id": "ferry_kid",
-    "name": "Ferry Kid"
   },
   {
     "id": "ferry_mom",
@@ -2276,10 +2024,6 @@
     "name": "Opera Singer"
   },
   {
-    "id": "caricaturist",
-    "name": "Caricaturist"
-  },
-  {
     "id": "tourist_in_venice",
     "name": "Tourist in Venice"
   },
@@ -2312,24 +2056,12 @@
     "name": "Soren"
   },
   {
-    "id": "italian_builder_in_venice",
-    "name": "Italian Builder in Venice"
-  },
-  {
-    "id": "poliziotto",
-    "name": "Poliziotto"
-  },
-  {
     "id": "high_school_student",
     "name": "High School Student"
   },
   {
     "id": "london_passerby",
     "name": "London Passerby"
-  },
-  {
-    "id": "post_office_customer",
-    "name": "Post Office Customer"
   },
   {
     "id": "victoria_s_crew",
@@ -2350,14 +2082,6 @@
   {
     "id": "charity_event_mom",
     "name": "Charity Event Mom"
-  },
-  {
-    "id": "local_venetian",
-    "name": "Local Venetian"
-  },
-  {
-    "id": "courier",
-    "name": "Courier"
   },
   {
     "id": "mexican_survivor",
@@ -2386,22 +2110,6 @@
   {
     "id": "partygoer",
     "name": "Partygoer"
-  },
-  {
-    "id": "sneezy_tour_guide",
-    "name": "Sneezy Tour Guide"
-  },
-  {
-    "id": "airport_kid_traveler",
-    "name": "Airport Kid Traveler"
-  },
-  {
-    "id": "bar_customer",
-    "name": "Bar Customer"
-  },
-  {
-    "id": "midtown_high_school_student",
-    "name": "Midtown High School Student"
   },
   {
     "id": "traffic_warden",
@@ -2468,10 +2176,6 @@
     "name": "Party Goer"
   },
   {
-    "id": "american_tourist",
-    "name": "American Tourist"
-  },
-  {
     "id": "london_tourist",
     "name": "London Tourist"
   },
@@ -2484,24 +2188,12 @@
     "name": "Pawn Shop Owner"
   },
   {
-    "id": "armed_security_officer",
-    "name": "Armed Security Officer"
-  },
-  {
     "id": "peter_s_art_classmate",
     "name": "Peter's Art Classmate"
   },
   {
     "id": "italian_boy",
     "name": "Italian Boy"
-  },
-  {
-    "id": "yearbook_student",
-    "name": "Yearbook Student"
-  },
-  {
-    "id": "venice_fish_seller",
-    "name": "Venice Fish Seller"
   },
   {
     "id": "traveler",
@@ -2562,10 +2254,6 @@
     "name": "Arena Bystander"
   },
   {
-    "id": "dad_in_car",
-    "name": "Dad in Car"
-  },
-  {
     "id": "mom_in_car",
     "name": "Mom in Car"
   },
@@ -2614,14 +2302,6 @@
     "name": "Donut Shop Patron"
   },
   {
-    "id": "guy_with_phone",
-    "name": "Guy with Phone"
-  },
-  {
-    "id": "fred_the_janitor",
-    "name": "Fred the Janitor"
-  },
-  {
     "id": "eddie_brock",
     "name": "Eddie Brock",
     "aka": "Venom"
@@ -2637,10 +2317,6 @@
   {
     "id": "paparazzi",
     "name": "Paparazzi"
-  },
-  {
-    "id": "daily_bugle_producer",
-    "name": "Daily Bugle Producer"
   },
   {
     "id": "frank_castle",
@@ -2696,14 +2372,6 @@
     "name": "NYC Street Driver"
   },
   {
-    "id": "scooter_kid",
-    "name": "Scooter Kid"
-  },
-  {
-    "id": "tour_bus_guide",
-    "name": "Tour Bus Guide"
-  },
-  {
     "id": "dodc_escort_guard",
     "name": "DODC Escort Guard"
   },
@@ -2716,16 +2384,8 @@
     "name": "DODC Box Guard"
   },
   {
-    "id": "dodc_box_agent",
-    "name": "DODC Box Agent"
-  },
-  {
     "id": "dodc_crew_chief",
     "name": "DODC Crew Chief"
-  },
-  {
-    "id": "bathhouse_attendant",
-    "name": "Bathhouse Attendant"
   },
   {
     "id": "female_dodc_guard",
@@ -2734,10 +2394,6 @@
   {
     "id": "dodc_weapons_tech",
     "name": "DODC Weapons Tech"
-  },
-  {
-    "id": "bodega_clerk",
-    "name": "Bodega Clerk"
   },
   {
     "id": "the_boyfriend",
@@ -2776,10 +2432,6 @@
     "name": "Balcony Guy"
   },
   {
-    "id": "balcony_girl",
-    "name": "Balcony Girl"
-  },
-  {
     "id": "lucy",
     "name": "Lucy"
   },
@@ -2788,28 +2440,12 @@
     "name": "Cater-Waiter"
   },
   {
-    "id": "marriage_heli_pilot",
-    "name": "Marriage Heli Pilot"
-  },
-  {
-    "id": "night_driver",
-    "name": "Night Driver"
-  },
-  {
     "id": "dodc_prison_yard_guard",
     "name": "DODC Prison Yard Guard"
   },
   {
     "id": "dodc_containment_guard",
     "name": "DODC Containment Guard"
-  },
-  {
-    "id": "snow",
-    "name": "Snow"
-  },
-  {
-    "id": "web_kid",
-    "name": "Web Kid"
   },
   {
     "id": "victor_von_doom",
@@ -2825,10 +2461,6 @@
     "id": "scott_lang",
     "name": "Scott Lang",
     "aka": "Ant-Man"
-  },
-  {
-    "id": "baby_scott_lang",
-    "name": "Baby Scott Lang"
   },
   {
     "id": "young_scott_lang",
@@ -2887,10 +2519,6 @@
   {
     "id": "shuri",
     "name": "Shuri"
-  },
-  {
-    "id": "alexei",
-    "name": "Alexei"
   },
   {
     "id": "robert_reynolds",
@@ -3023,10 +2651,6 @@
     "name": "Meredith's Brother"
   },
   {
-    "id": "meredith_s_best_friend",
-    "name": "Meredith's Best Friend"
-  },
-  {
     "id": "dr_fitzgibbon",
     "name": "Dr. Fitzgibbon"
   },
@@ -3133,10 +2757,6 @@
   {
     "id": "knowhere_dispatcher",
     "name": "Knowhere Dispatcher"
-  },
-  {
-    "id": "sad_krylorian_girl",
-    "name": "Sad Krylorian Girl"
   },
   {
     "id": "one_eyed_ravager",
@@ -3374,14 +2994,6 @@
   {
     "id": "nathaniel_pietro_barton",
     "name": "Nathaniel Pietro Barton"
-  },
-  {
-    "id": "youth",
-    "name": "Youth"
-  },
-  {
-    "id": "sokovian_boy",
-    "name": "Sokovian Boy"
   },
   {
     "id": "sokovian",
@@ -3819,10 +3431,6 @@
     "name": "Man at Kiosk"
   },
   {
-    "id": "gsg9_task_force_gunner",
-    "name": "GSG9 Task Force Gunner"
-  },
-  {
     "id": "gsg9_task_force_pilot",
     "name": "GSG9 Task Force Pilot"
   },
@@ -3857,10 +3465,6 @@
   {
     "id": "choir",
     "name": "Choir"
-  },
-  {
-    "id": "busboy",
-    "name": "Busboy"
   },
   {
     "id": "drake",
@@ -3911,20 +3515,12 @@
     "name": "Crossbones’ Mercenary"
   },
   {
-    "id": "mit_graduate_student",
-    "name": "MIT Graduate Student"
-  },
-  {
     "id": "waiter",
     "name": "Waiter"
   },
   {
     "id": "funeral_mourner",
     "name": "Funeral Mourner"
-  },
-  {
-    "id": "night_waitress",
-    "name": "Night Waitress"
   },
   {
     "id": "claire_wise",
@@ -3965,10 +3561,6 @@
   {
     "id": "inmate_prisoner",
     "name": "Inmate Prisoner"
-  },
-  {
-    "id": "prison_inmate",
-    "name": "Prison Inmate"
   },
   {
     "id": "dr_stephen_strange",
@@ -4125,10 +3717,6 @@
     "aka": "Grandmaster"
   },
   {
-    "id": "tech_nerd",
-    "name": "Tech Nerd"
-  },
-  {
     "id": "the_bartender",
     "name": "The Bartender"
   },
@@ -4202,10 +3790,6 @@
   {
     "id": "lobby_guard_richard",
     "name": "Lobby Guard Richard"
-  },
-  {
-    "id": "allie",
-    "name": "Allie"
   },
   {
     "id": "eddie_s_tv_producer",
@@ -4292,10 +3876,6 @@
   {
     "id": "ops_director",
     "name": "Ops Director"
-  },
-  {
-    "id": "flight_trajectory_specialist",
-    "name": "Flight Trajectory Specialist"
   },
   {
     "id": "l_f_security_guard",
@@ -4494,16 +4074,8 @@
     "name": "Check-In Girl"
   },
   {
-    "id": "little_billy",
-    "name": "Little Billy"
-  },
-  {
     "id": "billy_s_mom",
     "name": "Billy's Mom"
-  },
-  {
-    "id": "times_square_child",
-    "name": "Times Square Child"
   },
   {
     "id": "macy_gray",
@@ -4546,14 +4118,6 @@
     "name": "Subway Guitarist"
   },
   {
-    "id": "lady_dogwalker",
-    "name": "Lady Dogwalker"
-  },
-  {
-    "id": "office_lady",
-    "name": "Office Lady"
-  },
-  {
     "id": "opinionated_cop",
     "name": "Opinionated Cop"
   },
@@ -4574,10 +4138,6 @@
     "name": "Boy in Tram"
   },
   {
-    "id": "tram_group_mother",
-    "name": "Tram Group Mother"
-  },
-  {
     "id": "new_yorker_on_bridge",
     "name": "New Yorker on Bridge"
   },
@@ -4588,10 +4148,6 @@
   {
     "id": "lab_tour_guide",
     "name": "Lab Tour Guide"
-  },
-  {
-    "id": "colonel",
-    "name": "Colonel"
   },
   {
     "id": "crying_girl_in_tram",
@@ -4640,10 +4196,6 @@
   {
     "id": "mary_jane_s_friend",
     "name": "Mary Jane's Friend"
-  },
-  {
-    "id": "boat_light_man",
-    "name": "Boat Light Man"
   },
   {
     "id": "pentagon_officer",
@@ -4710,10 +4262,6 @@
     "name": "Receptionist"
   },
   {
-    "id": "henry_jackson",
-    "name": "Henry Jackson"
-  },
-  {
     "id": "man_on_balcony",
     "name": "Man on Balcony"
   },
@@ -4748,14 +4296,6 @@
   {
     "id": "pizza_heist_witness",
     "name": "Pizza \"Heist\" Witness"
-  },
-  {
-    "id": "boy_saved_by_spider_man",
-    "name": "Boy saved by Spider-Man"
-  },
-  {
-    "id": "girl_saved_by_spider_man",
-    "name": "Girl saved by Spider-Man"
   },
   {
     "id": "poker_player",
@@ -4798,24 +4338,12 @@
     "name": "Woman at Fire"
   },
   {
-    "id": "child_in_burning_building",
-    "name": "Child in Burning Building"
-  },
-  {
     "id": "train_conductor",
     "name": "Train Conductor"
   },
   {
-    "id": "boy_with_mask",
-    "name": "Boy with Mask"
-  },
-  {
     "id": "nypd_officer",
     "name": "NYPD Officer"
-  },
-  {
-    "id": "pizza_man",
-    "name": "Pizza Man"
   },
   {
     "id": "chinese_daughter",
@@ -4834,20 +4362,12 @@
     "name": "Screaming Woman"
   },
   {
-    "id": "columbia_university_student",
-    "name": "Columbia University Student"
-  },
-  {
     "id": "man_at_web",
     "name": "Man at Web"
   },
   {
     "id": "bearded_doctor",
     "name": "Bearded Doctor"
-  },
-  {
-    "id": "priest_at_mary_jane_s_wedding",
-    "name": "Priest at Mary Jane's Wedding"
   },
   {
     "id": "hot_dog_vendor",
@@ -4862,18 +4382,6 @@
     "name": "Stock Broker"
   },
   {
-    "id": "middle_eastern_taxi_driver",
-    "name": "Middle Eastern Taxi Driver"
-  },
-  {
-    "id": "bank_employee",
-    "name": "Bank Employee"
-  },
-  {
-    "id": "robbie_s_assistant",
-    "name": "Robbie's Assistant"
-  },
-  {
     "id": "phone_booth_girl",
     "name": "Phone Booth Girl"
   },
@@ -4882,16 +4390,8 @@
     "name": "Jane, Engineer"
   },
   {
-    "id": "female_onlooker_on_street",
-    "name": "Female Onlooker on Street"
-  },
-  {
     "id": "uptight_businessman",
     "name": "Uptight Businessman"
-  },
-  {
-    "id": "doc_ock_lab_assistant",
-    "name": "Doc Ock Lab Assistant"
   },
   {
     "id": "university_student_with_bag",
@@ -4950,10 +4450,6 @@
     "name": "Crane Operator"
   },
   {
-    "id": "kid_in_times_square",
-    "name": "Kid in Times Square"
-  },
-  {
     "id": "woman_outside_theater",
     "name": "Woman Outside Theater"
   },
@@ -4972,22 +4468,6 @@
   {
     "id": "crane_disaster_radio_policeman",
     "name": "Crane Disaster Radio Policeman"
-  },
-  {
-    "id": "cop_at_crane_disaster",
-    "name": "Cop at Crane Disaster"
-  },
-  {
-    "id": "mary_jane_s_replacement",
-    "name": "Mary Jane's Replacement"
-  },
-  {
-    "id": "boy_at_key_to_the_city_ceremony",
-    "name": "Boy at Key to the City Ceremony"
-  },
-  {
-    "id": "councilwoman",
-    "name": "Councilwoman"
   },
   {
     "id": "policeman_at_sand_truck",
@@ -5010,10 +4490,6 @@
     "name": "Congratulatory Woman at Daily Bugle"
   },
   {
-    "id": "coffee_shop_waitress",
-    "name": "Coffee Shop Waitress"
-  },
-  {
     "id": "jazz_club_waitress",
     "name": "Jazz Club Waitress"
   },
@@ -5026,14 +4502,6 @@
     "name": "Girl With Camera"
   },
   {
-    "id": "boy_at_the_final_battle",
-    "name": "Boy at the Final Battle"
-  },
-  {
-    "id": "girl_at_the_final_battle",
-    "name": "Girl at the Final Battle"
-  },
-  {
     "id": "jazz_club_musician",
     "name": "Jazz Club Musician"
   },
@@ -5042,16 +4510,8 @@
     "name": "Bucket Boy"
   },
   {
-    "id": "photoshoot_client",
-    "name": "Photoshoot Client"
-  },
-  {
     "id": "theater_patron",
     "name": "Theater Patron"
-  },
-  {
-    "id": "jazz_club_girl",
-    "name": "Jazz Club Girl"
   },
   {
     "id": "columbia_grad_student",
@@ -5060,10 +4520,6 @@
   {
     "id": "automobile_driver",
     "name": "Automobile Driver"
-  },
-  {
-    "id": "news_spectator",
-    "name": "News Spectator"
   },
   {
     "id": "girl_at_key_ceremony",
@@ -5090,10 +4546,6 @@
     "name": "Oscorp Receptionist"
   },
   {
-    "id": "girl_in_times_square",
-    "name": "Girl in Times Square"
-  },
-  {
     "id": "beautiful_woman",
     "name": "Beautiful Woman"
   },
@@ -5106,20 +4558,8 @@
     "name": "Sandman Victim"
   },
   {
-    "id": "bad_girl",
-    "name": "Bad Girl"
-  },
-  {
     "id": "city_hall_cheerer",
     "name": "City Hall Cheerer"
-  },
-  {
-    "id": "cafe_girl",
-    "name": "Café Girl"
-  },
-  {
-    "id": "jazz_club_guest",
-    "name": "Jazz Club Guest"
   },
   {
     "id": "jazz_club_patron",
@@ -5132,10 +4572,6 @@
   {
     "id": "radioman",
     "name": "Radioman"
-  },
-  {
-    "id": "cop_at_the_rescue_if_mary_jane_watson",
-    "name": "Cop at the rescue if Mary Jane Watson"
   },
   {
     "id": "rajit_ratha",
@@ -5330,28 +4766,12 @@
     "name": "Kevin Bacon"
   },
   {
-    "id": "sobbing_woman",
-    "name": "Sobbing Woman"
-  },
-  {
-    "id": "statue_guy",
-    "name": "Statue Guy"
-  },
-  {
     "id": "gobot",
     "name": "Gobot"
   },
   {
     "id": "tourist_mom",
     "name": "Tourist Mom"
-  },
-  {
-    "id": "handsome_man",
-    "name": "Handsome Man"
-  },
-  {
-    "id": "officer_r_bobbitt",
-    "name": "Officer R. Bobbitt"
   },
   {
     "id": "upside_down_cop",
@@ -5372,10 +4792,6 @@
   {
     "id": "gurb",
     "name": "Gurb"
-  },
-  {
-    "id": "drunken_knowherean",
-    "name": "Drunken Knowherean"
   },
   {
     "id": "ego",
@@ -5478,10 +4894,6 @@
     "name": "The Form of David Hasselhoff"
   },
   {
-    "id": "weird_old_man",
-    "name": "Weird Old Man"
-  },
-  {
     "id": "weird_old_man_s_mistress",
     "name": "Weird Old Man's Mistress"
   },
@@ -5512,10 +4924,6 @@
   {
     "id": "kree_monk",
     "name": "Kree Monk"
-  },
-  {
-    "id": "lovebot",
-    "name": "Lovebot"
   },
   {
     "id": "sovereign_leader",
@@ -5646,10 +5054,6 @@
     "name": "Gladiator"
   },
   {
-    "id": "asgardian_child",
-    "name": "Asgardian Child"
-  },
-  {
     "id": "karli_morgenthau",
     "name": "Karli Morgenthau"
   },
@@ -5706,16 +5110,8 @@
     "name": "Neighborhood Kid"
   },
   {
-    "id": "drumline_drum_major",
-    "name": "Drumline Drum Major"
-  },
-  {
     "id": "brass_monkey_goon",
     "name": "Brass Monkey Goon"
-  },
-  {
-    "id": "drumline_dancer",
-    "name": "Drumline Dancer"
   },
   {
     "id": "selby",
@@ -5732,10 +5128,6 @@
   {
     "id": "sharon_s_bodyguard",
     "name": "Sharon's Bodyguard"
-  },
-  {
-    "id": "brave_girl",
-    "name": "Brave Girl"
   },
   {
     "id": "mama_donya_madani",
@@ -5850,10 +5242,6 @@
   {
     "id": "older_man_s_friend",
     "name": "Older Man's Friend"
-  },
-  {
-    "id": "alonso_barber",
-    "name": "Alonso Barber"
   },
   {
     "id": "prime_minister_lacont",
@@ -5996,20 +5384,12 @@
     "name": "Patient"
   },
   {
-    "id": "san_quentin_guard",
-    "name": "San Quentin Guard"
-  },
-  {
     "id": "girl",
     "name": "Girl"
   },
   {
     "id": "mother",
     "name": "Mother"
-  },
-  {
-    "id": "child",
-    "name": "Child"
   },
   {
     "id": "billy",
@@ -6040,10 +5420,6 @@
     "name": "Dancer"
   },
   {
-    "id": "carter",
-    "name": "Carter"
-  },
-  {
     "id": "walker",
     "name": "Walker"
   },
@@ -6070,10 +5446,6 @@
   {
     "id": "speaker",
     "name": "Speaker"
-  },
-  {
-    "id": "cook",
-    "name": "Cook"
   },
   {
     "id": "young_bob",
@@ -6133,20 +5505,12 @@
     "name": "Rogue's Father"
   },
   {
-    "id": "contender",
-    "name": "Contender"
-  },
-  {
     "id": "waterboy",
     "name": "Waterboy"
   },
   {
     "id": "stu",
     "name": "Stu"
-  },
-  {
-    "id": "stu_s_buddy",
-    "name": "Stu's Buddy"
   },
   {
     "id": "kitty",
@@ -6166,10 +5530,6 @@
     "name": "John Allerdyce"
   },
   {
-    "id": "lily_pond_kid",
-    "name": "Lily Pond Kid"
-  },
-  {
     "id": "boy_on_raft",
     "name": "Boy on Raft"
   },
@@ -6178,20 +5538,12 @@
     "name": "Tommy"
   },
   {
-    "id": "tommy_s_sister",
-    "name": "Tommy's Sister"
-  },
-  {
     "id": "guy_on_line",
     "name": "Guy on Line"
   },
   {
     "id": "lead_cop",
     "name": "Lead Cop"
-  },
-  {
-    "id": "sabretooth_cop",
-    "name": "Sabretooth Cop"
   },
   {
     "id": "toad_cop",
@@ -6206,14 +5558,6 @@
     "name": "U.N. Secretary General"
   },
   {
-    "id": "president",
-    "name": "President"
-  },
-  {
-    "id": "secret_service",
-    "name": "Secret Service"
-  },
-  {
     "id": "museum_cop",
     "name": "Museum Cop"
   },
@@ -6226,36 +5570,16 @@
     "name": "German Soldier"
   },
   {
-    "id": "jewish_prisoner_of_war",
-    "name": "Jewish Prisoner of War"
-  },
-  {
     "id": "mother_on_train",
     "name": "Mother on Train"
-  },
-  {
-    "id": "man_at_train_station",
-    "name": "Man at Train Station"
   },
   {
     "id": "bar_patron",
     "name": "Bar Patron"
   },
   {
-    "id": "ellis_island_dignitary",
-    "name": "Ellis Island Dignitary"
-  },
-  {
     "id": "man_at_beach",
     "name": "Man at Beach"
-  },
-  {
-    "id": "weapon_x_program_surgeon",
-    "name": "Weapon X Program Surgeon"
-  },
-  {
-    "id": "student_at_xavier_school",
-    "name": "Student at Xavier School"
   },
   {
     "id": "hot_dog_stand_patron",
@@ -6316,14 +5640,6 @@
     "name": "White House Tour Guide"
   },
   {
-    "id": "president_s_secretary",
-    "name": "President's Secretary"
-  },
-  {
-    "id": "white_house_checkpoint_agent",
-    "name": "White House Checkpoint Agent"
-  },
-  {
     "id": "white_house_agent",
     "name": "White House Agent"
   },
@@ -6359,10 +5675,6 @@
   {
     "id": "stryker_at_age",
     "name": "Stryker at age"
-  },
-  {
-    "id": "augmentation_room_doctor",
-    "name": "Augmentation Room Doctor"
   },
   {
     "id": "stryker_soldier_lyman",
@@ -6468,16 +5780,8 @@
     "name": "FBI Mystique Interrogator"
   },
   {
-    "id": "flea",
-    "name": "Flea"
-  },
-  {
     "id": "mutant_theatre_organizer",
     "name": "Mutant Theatre Organizer"
-  },
-  {
-    "id": "lizard_man",
-    "name": "Lizard Man"
   },
   {
     "id": "little_phat",
@@ -6510,10 +5814,6 @@
   {
     "id": "worthington_technician",
     "name": "Worthington Technician"
-  },
-  {
-    "id": "prison_truck_driver",
-    "name": "Prison Truck Driver"
   },
   {
     "id": "spike",
@@ -6609,10 +5909,6 @@
     "name": "Firing Squad Leader"
   },
   {
-    "id": "carnival_guy",
-    "name": "Carnival Guy"
-  },
-  {
     "id": "school_child",
     "name": "School Child"
   },
@@ -6633,10 +5929,6 @@
     "name": "Van Mier"
   },
   {
-    "id": "dr_cornelius",
-    "name": "Dr. Cornelius"
-  },
-  {
     "id": "dr_carol_frost",
     "name": "Dr. Carol Frost"
   },
@@ -6651,18 +5943,6 @@
   {
     "id": "platoon_leader",
     "name": "Platoon Leader"
-  },
-  {
-    "id": "muttering_man",
-    "name": "Muttering Man"
-  },
-  {
-    "id": "nervous_african_woman",
-    "name": "Nervous African Woman"
-  },
-  {
-    "id": "stryker_aide",
-    "name": "Stryker Aide"
   },
   {
     "id": "curtis",
@@ -6682,20 +5962,12 @@
     "name": "Huge Doorman"
   },
   {
-    "id": "drunken_man_in_alley",
-    "name": "Drunken Man in Alley"
-  },
-  {
     "id": "african_businessman",
     "name": "African Businessman"
   },
   {
     "id": "special_forces_commander",
     "name": "Special Forces Commander"
-  },
-  {
-    "id": "vietnamese_child",
-    "name": "Vietnamese Child"
   },
   {
     "id": "hunter",
@@ -6880,10 +6152,6 @@
     "name": "German Bartender"
   },
   {
-    "id": "russian_chopper_pilot",
-    "name": "Russian Chopper Pilot"
-  },
-  {
     "id": "russian_general_s_bodyguard",
     "name": "Russian General's Bodyguard"
   },
@@ -6898,10 +6166,6 @@
   {
     "id": "russian_soldier",
     "name": "Russian Soldier"
-  },
-  {
-    "id": "mafia_boss",
-    "name": "Mafia Boss"
   },
   {
     "id": "porter",
@@ -6951,10 +6215,6 @@
     "name": "Buddhist Priest"
   },
   {
-    "id": "fruit_cart_vendor",
-    "name": "Fruit Cart Vendor"
-  },
-  {
     "id": "red_beard",
     "name": "Red Beard"
   },
@@ -6967,24 +6227,12 @@
     "name": "Yukon Bar Patron"
   },
   {
-    "id": "mieko",
-    "name": "Mieko"
-  },
-  {
-    "id": "hitoshi",
-    "name": "Hitoshi"
-  },
-  {
     "id": "cashier",
     "name": "Cashier"
   },
   {
     "id": "japanese_businessman",
     "name": "Japanese Businessman"
-  },
-  {
-    "id": "tower_guard",
-    "name": "Tower Guard"
   },
   {
     "id": "lead_officer",
@@ -7007,28 +6255,8 @@
     "name": "Army Officer"
   },
   {
-    "id": "train_commuter",
-    "name": "Train Commuter"
-  },
-  {
     "id": "yashida_security_guard",
     "name": "Yashida Security Guard"
-  },
-  {
-    "id": "mariko_staff",
-    "name": "Mariko Staff"
-  },
-  {
-    "id": "saki",
-    "name": "Saki"
-  },
-  {
-    "id": "shizu",
-    "name": "Shizu"
-  },
-  {
-    "id": "pat_down_guy",
-    "name": "Pat Down Guy"
   },
   {
     "id": "killer",
@@ -7037,10 +6265,6 @@
   {
     "id": "mutant",
     "name": "Mutant"
-  },
-  {
-    "id": "allied_p_o_w",
-    "name": "Allied P.O.W"
   },
   {
     "id": "donald_menken",
@@ -7131,10 +6355,6 @@
     "name": "Armed Robber"
   },
   {
-    "id": "ravencroft_guard",
-    "name": "Ravencroft Guard"
-  },
-  {
     "id": "bully",
     "name": "Bully"
   },
@@ -7165,10 +6385,6 @@
   {
     "id": "agent_berkley",
     "name": "Agent Berkley"
-  },
-  {
-    "id": "times_square_tourist",
-    "name": "Times Square Tourist"
   },
   {
     "id": "young_peter_s_friend",
@@ -7207,10 +6423,6 @@
     "name": "President Richard Nixon"
   },
   {
-    "id": "young_mutant_scavenger",
-    "name": "Young Mutant Scavenger"
-  },
-  {
     "id": "gwen",
     "name": "Gwen"
   },
@@ -7247,10 +6459,6 @@
     "name": "Quarantine Doctor"
   },
   {
-    "id": "quarantine_nurse",
-    "name": "Quarantine Nurse"
-  },
-  {
     "id": "senator_brickman",
     "name": "Senator Brickman"
   },
@@ -7263,24 +6471,12 @@
     "name": "Congresman Davis"
   },
   {
-    "id": "congressman_mccarter",
-    "name": "Congressman McCarter"
-  },
-  {
     "id": "trask_secretary",
     "name": "Trask Secretary"
   },
   {
     "id": "pentagon_tour_guide",
     "name": "Pentagon Tour Guide"
-  },
-  {
-    "id": "pentagon_young_boy",
-    "name": "Pentagon Young Boy"
-  },
-  {
-    "id": "pentagon_young_girl",
-    "name": "Pentagon Young Girl"
   },
   {
     "id": "surveillance_guard",
@@ -7307,20 +6503,8 @@
     "name": "General Nhuan"
   },
   {
-    "id": "vietnamese_captain",
-    "name": "Vietnamese Captain"
-  },
-  {
     "id": "general_petrov",
     "name": "General Petrov"
-  },
-  {
-    "id": "vietnamese_translator",
-    "name": "Vietnamese Translator"
-  },
-  {
-    "id": "russian_translator",
-    "name": "Russian Translator"
   },
   {
     "id": "chinese_translator",
@@ -7460,10 +6644,6 @@
     "name": "David Cunningham"
   },
   {
-    "id": "chinatown_merchant",
-    "name": "Chinatown Merchant"
-  },
-  {
     "id": "whisper_girlfriend",
     "name": "Whisper Girlfriend"
   },
@@ -7568,20 +6748,8 @@
     "name": "Horseman — War"
   },
   {
-    "id": "lead_conspiracy_guard",
-    "name": "Lead Conspiracy Guard"
-  },
-  {
     "id": "conspirator_guard",
     "name": "Conspirator Guard"
-  },
-  {
-    "id": "high_priest",
-    "name": "High Priest"
-  },
-  {
-    "id": "old_apocalypse",
-    "name": "Old Apocalypse"
   },
   {
     "id": "scott_s_teacher",
@@ -7636,10 +6804,6 @@
     "name": "Milosz"
   },
   {
-    "id": "polish_worker",
-    "name": "Polish Worker"
-  },
-  {
     "id": "lead_polish_inspector",
     "name": "Lead Polish Inspector"
   },
@@ -7650,14 +6814,6 @@
   {
     "id": "polish_police_archer",
     "name": "Polish Police Archer"
-  },
-  {
-    "id": "threatening_cairo_vendor",
-    "name": "Threatening Cairo Vendor"
-  },
-  {
-    "id": "egyptian_street_vendor",
-    "name": "Egyptian Street Vendor"
   },
   {
     "id": "caliban",
@@ -7700,28 +6856,12 @@
     "name": "Foyer Student"
   },
   {
-    "id": "fish_bowl_girl",
-    "name": "Fish Bowl Girl"
-  },
-  {
     "id": "kissing_girl",
     "name": "Kissing Girl"
   },
   {
     "id": "kissing_guy",
     "name": "Kissing Guy"
-  },
-  {
-    "id": "computer_guy",
-    "name": "Computer Guy"
-  },
-  {
-    "id": "darts_guy",
-    "name": "Darts Guy"
-  },
-  {
-    "id": "tab_girl",
-    "name": "Tab Girl"
   },
   {
     "id": "student_in_drapes",
@@ -7932,28 +7072,12 @@
     "name": "Jackson's Henchman"
   },
   {
-    "id": "screaming_casino_woman",
-    "name": "Screaming Casino Woman"
-  },
-  {
-    "id": "bumpy_skinned_kid",
-    "name": "Bumpy Skinned Kid"
-  },
-  {
-    "id": "border_guard",
-    "name": "Border Guard"
-  },
-  {
     "id": "special_forces",
     "name": "Special Forces"
   },
   {
     "id": "casino_patron",
     "name": "Casino Patron"
-  },
-  {
-    "id": "special_forces_solider",
-    "name": "Special Forces Solider"
   },
   {
     "id": "pastor",
@@ -8073,20 +7197,12 @@
     "name": "French Ambassador"
   },
   {
-    "id": "basketball_kid",
-    "name": "Basketball Kid"
-  },
-  {
     "id": "hot_dog_kid",
     "name": "Hot Dog Kid"
   },
   {
     "id": "young_oakland_kid",
     "name": "Young Oakland Kid"
-  },
-  {
-    "id": "wakandan_child",
-    "name": "Wakandan Child"
   },
   {
     "id": "jabari_woman",
@@ -8143,10 +7259,6 @@
   {
     "id": "border_tribe_warrior",
     "name": "Border Tribe Warrior"
-  },
-  {
-    "id": "washington_square_park_waitress",
-    "name": "Washington Square Park Waitress"
   },
   {
     "id": "sanitation_worker",
@@ -8277,10 +7389,6 @@
     "name": "Zoo Kid"
   },
   {
-    "id": "strip_club_dancer",
-    "name": "Strip Club Dancer"
-  },
-  {
     "id": "strip_club_baddie",
     "name": "Strip Club Baddie"
   },
@@ -8389,10 +7497,6 @@
     "name": "Tourist Husband"
   },
   {
-    "id": "wharf_cop",
-    "name": "Wharf Cop"
-  },
-  {
     "id": "sister_ana_maria",
     "name": "Sister Ana Maria"
   },
@@ -8463,14 +7567,6 @@
   {
     "id": "precision_driver",
     "name": "Precision Driver"
-  },
-  {
-    "id": "uc_berkeley_student",
-    "name": "UC Berkeley Student"
-  },
-  {
-    "id": "pier_39_pedestrian",
-    "name": "Pier 39 Pedestrian"
   },
   {
     "id": "carol_danvers",
@@ -8555,10 +7651,6 @@
     "name": "Skrull Tech"
   },
   {
-    "id": "mall_security_guard",
-    "name": "Mall Security Guard"
-  },
-  {
     "id": "surfer_girl_talos",
     "name": "Surfer Girl Talos"
   },
@@ -8573,14 +7665,6 @@
   {
     "id": "agent_whitcher",
     "name": "Agent Whitcher"
-  },
-  {
-    "id": "monica_s_grandmother",
-    "name": "Monica's Grandmother"
-  },
-  {
-    "id": "monica_s_grandfather",
-    "name": "Monica's Grandfather"
   },
   {
     "id": "talos_daughter",
@@ -8679,10 +7763,6 @@
     "name": "Diner Owner"
   },
   {
-    "id": "diner_cook",
-    "name": "Diner Cook"
-  },
-  {
     "id": "kid_on_bike",
     "name": "Kid on Bike"
   },
@@ -8769,10 +7849,6 @@
     "name": "Dinner Party Guest"
   },
   {
-    "id": "party_guest",
-    "name": "Party Guest"
-  },
-  {
     "id": "woods_party_mutant",
     "name": "Woods Party Mutant"
   },
@@ -8813,10 +7889,6 @@
     "name": "Dive Bar Elderly Man"
   },
   {
-    "id": "5th_avenue_dog",
-    "name": "5th Avenue Dog"
-  },
-  {
     "id": "national_guard_officer",
     "name": "National Guard Officer"
   },
@@ -8827,14 +7899,6 @@
   {
     "id": "un_delegate_haiti",
     "name": "UN Delegate Haiti"
-  },
-  {
-    "id": "un_guard",
-    "name": "UN Guard"
-  },
-  {
-    "id": "national_guard",
-    "name": "National Guard"
   },
   {
     "id": "un_delegate_spain",
@@ -8855,10 +7919,6 @@
   {
     "id": "nypd",
     "name": "NYPD"
-  },
-  {
-    "id": "u_n_lead_guard",
-    "name": "U.N. Lead Guard"
   },
   {
     "id": "jean_grey_s_uncle",
@@ -8899,10 +7959,6 @@
   {
     "id": "reverend_craig",
     "name": "Reverend Craig"
-  },
-  {
-    "id": "smiling_man",
-    "name": "Smiling Man"
   },
   {
     "id": "sam_s_father",
@@ -8947,10 +8003,6 @@
     "name": "Hunter U-92"
   },
   {
-    "id": "gobi_villager",
-    "name": "Gobi Villager"
-  },
-  {
     "id": "french_boy",
     "name": "French Boy"
   },
@@ -8965,10 +8017,6 @@
   {
     "id": "warehouse_employee",
     "name": "Warehouse Employee"
-  },
-  {
-    "id": "country_hoss",
-    "name": "Country Hoss"
   },
   {
     "id": "archives_shusher",
@@ -8999,16 +8047,8 @@
     "name": "Lamentian Mother"
   },
   {
-    "id": "lamentian_bartender",
-    "name": "Lamentian Bartender"
-  },
-  {
     "id": "wealthy_man",
     "name": "Wealthy Man"
-  },
-  {
-    "id": "wealthy_woman",
-    "name": "Wealthy Woman"
   },
   {
     "id": "young_slyvie",
@@ -9029,10 +8069,6 @@
   {
     "id": "kro",
     "name": "Kro"
-  },
-  {
-    "id": "screaming_man",
-    "name": "Screaming Man"
   },
   {
     "id": "time_keepers_on_set_reader",
@@ -9112,24 +8148,8 @@
     "name": "Ohio Agent"
   },
   {
-    "id": "budapest_clerk",
-    "name": "Budapest Clerk"
-  },
-  {
-    "id": "man_in_bmw",
-    "name": "Man In BMW"
-  },
-  {
     "id": "mechanic",
     "name": "Mechanic"
-  },
-  {
-    "id": "mechanic_s_wife",
-    "name": "Mechanic's Wife"
-  },
-  {
-    "id": "mechanic_s_child",
-    "name": "Mechanic's Child"
   },
   {
     "id": "tattoo_gulag_inmate",
@@ -9142,10 +8162,6 @@
   {
     "id": "gulag_cookie_guard",
     "name": "Gulag Cookie Guard"
-  },
-  {
-    "id": "strudel_gulag_guard",
-    "name": "Strudel Gulag Guard"
   },
   {
     "id": "red_room_scientist",
@@ -9162,18 +8178,6 @@
   {
     "id": "super_soldier",
     "name": "Super Soldier"
-  },
-  {
-    "id": "russian_spetnaz",
-    "name": "Russian Spetnaz"
-  },
-  {
-    "id": "gulag_prisoner",
-    "name": "Gulag Prisoner"
-  },
-  {
-    "id": "gulag_inmate",
-    "name": "Gulag Inmate"
   },
   {
     "id": "prison_riot_guard",
@@ -9244,10 +8248,6 @@
     "name": "Jon Jon"
   },
   {
-    "id": "bmw_driver",
-    "name": "BMW Driver"
-  },
-  {
     "id": "yuchen",
     "name": "Yuchen"
   },
@@ -9262,10 +8262,6 @@
   {
     "id": "gang_leader",
     "name": "Gang Leader"
-  },
-  {
-    "id": "chinese_bouncer",
-    "name": "Chinese Bouncer"
   },
   {
     "id": "wenwu_s_captain",
@@ -9288,10 +8284,6 @@
     "name": "Old Lady on Bus"
   },
   {
-    "id": "jie",
-    "name": "Jie"
-  },
-  {
     "id": "trash_truck_driver",
     "name": "Trash Truck Driver"
   },
@@ -9307,10 +8299,6 @@
   {
     "id": "ta_lo_warrior",
     "name": "Ta Lo Warrior"
-  },
-  {
-    "id": "crime_boss",
-    "name": "Crime Boss"
   },
   {
     "id": "sung_town_villager",
@@ -9330,10 +8318,6 @@
     "name": "Mugging Victim"
   },
   {
-    "id": "beaten_mugger",
-    "name": "Beaten Mugger"
-  },
-  {
     "id": "little_simz",
     "name": "Little Simz"
   },
@@ -9348,14 +8332,6 @@
   {
     "id": "siegfried",
     "name": "Siegfried"
-  },
-  {
-    "id": "host_two",
-    "name": "Host Two"
-  },
-  {
-    "id": "host_three",
-    "name": "Host Three"
   },
   {
     "id": "reveler",
@@ -9376,14 +8352,6 @@
   {
     "id": "plunger_man",
     "name": "Plunger Man"
-  },
-  {
-    "id": "tie_down_guard",
-    "name": "Tie Down Guard"
-  },
-  {
-    "id": "gas_station_attendant",
-    "name": "Gas Station Attendant"
   },
   {
     "id": "grieving_father",
@@ -9418,10 +8386,6 @@
     "name": "Ravenscroft Orderly"
   },
   {
-    "id": "sympathetic_guard",
-    "name": "Sympathetic Guard"
-  },
-  {
     "id": "detective_in_bathroom",
     "name": "Detective in Bathroom"
   },
@@ -9432,10 +8396,6 @@
   {
     "id": "max_irazabal",
     "name": "Max Irázabal"
-  },
-  {
-    "id": "talkative_red_jacket_reveller",
-    "name": "Talkative Red Jacket Reveller"
   },
   {
     "id": "sersi",
@@ -9530,10 +8490,6 @@
     "name": "Aztec Child"
   },
   {
-    "id": "ancient_babylon_farmer",
-    "name": "Ancient Babylon Farmer"
-  },
-  {
     "id": "ancient_babylon_smuggler",
     "name": "Ancient Babylon Smuggler"
   },
@@ -9542,20 +8498,12 @@
     "name": "Gupta Hindu Priest"
   },
   {
-    "id": "mesopotamian_grandmother",
-    "name": "Mesopotamian Grandmother"
-  },
-  {
     "id": "bollywood_dancer",
     "name": "Bollywood Dancer"
   },
   {
     "id": "babylon_villager",
     "name": "Babylon Villager"
-  },
-  {
-    "id": "gupta_street_kid",
-    "name": "Gupta Street Kid"
   },
   {
     "id": "lecture_kid",
@@ -9614,16 +8562,8 @@
     "name": "Campus Security Guard"
   },
   {
-    "id": "little_girl_in_theater",
-    "name": "Little Girl in Theater"
-  },
-  {
     "id": "guy_in_theater_men_s_room",
     "name": "Guy in Theater Men's Room"
-  },
-  {
-    "id": "chinese_restaurant_waiter",
-    "name": "Chinese Restaurant Waiter"
   },
   {
     "id": "dee",
@@ -9644,22 +8584,6 @@
   {
     "id": "karate_teacher",
     "name": "Karate Teacher"
-  },
-  {
-    "id": "cranky_pete_s_waiter",
-    "name": "Cranky Pete's Waiter"
-  },
-  {
-    "id": "audiologoist",
-    "name": "Audiologoist"
-  },
-  {
-    "id": "mma_fighter",
-    "name": "MMA Fighter"
-  },
-  {
-    "id": "bigger_karate_kid",
-    "name": "Bigger Karate Kid"
   },
   {
     "id": "little_maya",
@@ -9694,10 +8618,6 @@
     "name": "Man with Ana"
   },
   {
-    "id": "4_year_old_with_ana",
-    "name": "4 year old with Ana"
-  },
-  {
     "id": "uber_driver",
     "name": "Uber Driver"
   },
@@ -9714,16 +8634,8 @@
     "name": "Lead New Yorker"
   },
   {
-    "id": "musical_iron_man",
-    "name": "Musical Iron Man"
-  },
-  {
     "id": "musical_hawkeye",
     "name": "Musical Hawkeye"
-  },
-  {
-    "id": "musical_hulk",
-    "name": "Musical Hulk"
   },
   {
     "id": "musical_thor",
@@ -9736,10 +8648,6 @@
   {
     "id": "musical_ant_man",
     "name": "Musical Ant-Man"
-  },
-  {
-    "id": "musical_captain_america",
-    "name": "Musical Captain America"
   },
   {
     "id": "musical_loki",
@@ -9824,20 +8732,8 @@
     "name": "Little Girl in Museum"
   },
   {
-    "id": "female_photo_patron",
-    "name": "Female Photo Patron"
-  },
-  {
-    "id": "alpine_guard",
-    "name": "Alpine Guard"
-  },
-  {
     "id": "alpine_man",
     "name": "Alpine Man"
-  },
-  {
-    "id": "alpine_woman",
-    "name": "Alpine Woman"
   },
   {
     "id": "cupcake_van_driver",
@@ -9850,14 +8746,6 @@
   {
     "id": "elevator_lady",
     "name": "Elevator Lady"
-  },
-  {
-    "id": "museum_disciple",
-    "name": "Museum Disciple"
-  },
-  {
-    "id": "male_photo_patron",
-    "name": "Male Photo Patron"
   },
   {
     "id": "steakhouse_waiter",
@@ -9874,10 +8762,6 @@
   {
     "id": "storage_employee",
     "name": "Storage Employee"
-  },
-  {
-    "id": "jamila",
-    "name": "Jamila"
   },
   {
     "id": "female_on_looker",
@@ -9900,14 +8784,6 @@
     "name": "Young Punk"
   },
   {
-    "id": "juice_vendor",
-    "name": "Juice Vendor"
-  },
-  {
-    "id": "felucca_woman",
-    "name": "Felucca Woman"
-  },
-  {
     "id": "donna",
     "name": "Donna"
   },
@@ -9916,20 +8792,12 @@
     "name": "Crawley"
   },
   {
-    "id": "heka_priest",
-    "name": "Heka Priest"
-  },
-  {
     "id": "dr_grant",
     "name": "Dr. Grant"
   },
   {
     "id": "rosser",
     "name": "Rosser"
-  },
-  {
-    "id": "psychiatric_ward_patient",
-    "name": "Psychiatric Ward Patient"
   },
   {
     "id": "elias_spector",
@@ -9942,18 +8810,6 @@
   {
     "id": "randall_spector",
     "name": "Randall Spector"
-  },
-  {
-    "id": "young_marc",
-    "name": "Young Marc"
-  },
-  {
-    "id": "teenage_marc",
-    "name": "Teenage Marc"
-  },
-  {
-    "id": "abdallah_el_faouly",
-    "name": "Abdallah El-Faouly"
   },
   {
     "id": "on_set_ammit",
@@ -9986,14 +8842,6 @@
   {
     "id": "patrol_guard",
     "name": "Patrol Guard"
-  },
-  {
-    "id": "young_egyptian_woman",
-    "name": "Young Egyptian Woman"
-  },
-  {
-    "id": "female_nurse",
-    "name": "Female Nurse"
   },
   {
     "id": "ammit_follower",
@@ -10108,10 +8956,6 @@
     "name": "NY Businessman"
   },
   {
-    "id": "nobel_prize_tuxedo_guest",
-    "name": "Nobel Prize Tuxedo Guest"
-  },
-  {
     "id": "america_chavez",
     "name": "America Chavez"
   },
@@ -10164,40 +9008,12 @@
     "name": "Amalia Chavez"
   },
   {
-    "id": "kamar_taj_teacher",
-    "name": "Kamar-Taj Teacher"
-  },
-  {
     "id": "rag_tag",
     "name": "Rag Tag"
   },
   {
-    "id": "shield_bearer",
-    "name": "Shield Bearer"
-  },
-  {
     "id": "ny_passerby_616",
     "name": "NY Passerby 616"
-  },
-  {
-    "id": "doctor_strange_fan",
-    "name": "Doctor Strange Fan"
-  },
-  {
-    "id": "gargantos_fight_spectator",
-    "name": "Gargantos Fight Spectator"
-  },
-  {
-    "id": "christine_s_father",
-    "name": "Christine's Father"
-  },
-  {
-    "id": "bio_room_staff",
-    "name": "Bio Room Staff"
-  },
-  {
-    "id": "rag_tag_student",
-    "name": "Rag Tag Student"
   },
   {
     "id": "office_worker",
@@ -10206,10 +9022,6 @@
   {
     "id": "scared_woman",
     "name": "Scared Woman"
-  },
-  {
-    "id": "sanctuary_guard",
-    "name": "Sanctuary Guard"
   },
   {
     "id": "charlie_s_best_man",
@@ -10265,16 +9077,8 @@
     "name": "Audience Member"
   },
   {
-    "id": "avengercon_announcer",
-    "name": "AvengerCon Announcer"
-  },
-  {
     "id": "mosque_bro",
     "name": "Mosque Bro"
-  },
-  {
-    "id": "snapchat_girl",
-    "name": "Snapchat Girl"
   },
   {
     "id": "gym_teacher",
@@ -10297,24 +9101,8 @@
     "name": "Shawn"
   },
   {
-    "id": "girl_student",
-    "name": "Girl Student"
-  },
-  {
-    "id": "korg_kid",
-    "name": "Korg Kid"
-  },
-  {
     "id": "paul",
     "name": "Paul"
-  },
-  {
-    "id": "hameed_s_parent",
-    "name": "Hameed's Parent"
-  },
-  {
-    "id": "onlooker",
-    "name": "OnLooker"
   },
   {
     "id": "guy_student",
@@ -10331,10 +9119,6 @@
   {
     "id": "auntie_shirin",
     "name": "Auntie Shirin"
-  },
-  {
-    "id": "auntie_zara",
-    "name": "Auntie Zara"
   },
   {
     "id": "gabe",
@@ -10377,80 +9161,8 @@
     "name": "Red Dagger"
   },
   {
-    "id": "saleem",
-    "name": "Saleem"
-  },
-  {
-    "id": "zainab",
-    "name": "Zainab"
-  },
-  {
-    "id": "owais",
-    "name": "Owais"
-  },
-  {
-    "id": "rukhsana_auntie",
-    "name": "Rukhsana Auntie"
-  },
-  {
-    "id": "muadhim",
-    "name": "Muadhim"
-  },
-  {
-    "id": "flight_passenger",
-    "name": "Flight Passenger"
-  },
-  {
-    "id": "red_dagger_s_friend",
-    "name": "Red Dagger's Friend"
-  },
-  {
-    "id": "soda_man",
-    "name": "Soda Man"
-  },
-  {
-    "id": "heritage_walk_photographer",
-    "name": "Heritage Walk Photographer"
-  },
-  {
-    "id": "heritage_walk_shirt_vendor",
-    "name": "Heritage Walk Shirt Vendor"
-  },
-  {
-    "id": "heritage_walk_sunglasses_vendor",
-    "name": "Heritage Walk Sunglasses Vendor"
-  },
-  {
-    "id": "woman_at_partition",
-    "name": "Woman at Partition"
-  },
-  {
-    "id": "mother_at_partition",
-    "name": "Mother at Partition"
-  },
-  {
-    "id": "father_at_partition",
-    "name": "Father at Partition"
-  },
-  {
-    "id": "son_at_partition",
-    "name": "Son at Partition"
-  },
-  {
-    "id": "10_year_old_girl_at_partition",
-    "name": "10-Year-Old Girl at Partition"
-  },
-  {
-    "id": "rohan",
-    "name": "Rohan"
-  },
-  {
     "id": "aisha",
     "name": "Aisha"
-  },
-  {
-    "id": "aadam",
-    "name": "Aadam"
   },
   {
     "id": "hasan",
@@ -10469,10 +9181,6 @@
     "name": "Agent Barrie"
   },
   {
-    "id": "mosque_member",
-    "name": "Mosque Member"
-  },
-  {
     "id": "g_willow_wilson",
     "name": "G. Willow Wilson"
   },
@@ -10483,10 +9191,6 @@
   {
     "id": "najaf",
     "name": "Najaf"
-  },
-  {
-    "id": "brown_jovi_lead_singer",
-    "name": "Brown-Jovi Lead Singer"
   },
   {
     "id": "zoe",
@@ -10537,10 +9241,6 @@
     "name": "Darryl The Tour Guide"
   },
   {
-    "id": "asgard_tourist",
-    "name": "Asgard Tourist"
-  },
-  {
     "id": "ship_tourist",
     "name": "Ship Tourist"
   },
@@ -10585,20 +9285,8 @@
     "name": "Alien Woman"
   },
   {
-    "id": "baby_thor",
-    "name": "Baby Thor"
-  },
-  {
-    "id": "kid_thor",
-    "name": "Kid Thor"
-  },
-  {
     "id": "teenage_thor",
     "name": "Teenage Thor"
-  },
-  {
-    "id": "asgardian_pan_flute_player",
-    "name": "Asgardian Pan Flute Player"
   },
   {
     "id": "grace",
@@ -10615,10 +9303,6 @@
   {
     "id": "lycan_kid",
     "name": "Lycan Kid"
-  },
-  {
-    "id": "blue_girl",
-    "name": "Blue Girl"
   },
   {
     "id": "cocoon_girl",
@@ -10685,10 +9369,6 @@
     "name": "Zeus Pretty Boy"
   },
   {
-    "id": "zeus_harpist",
-    "name": "Zeus Harpist"
-  },
-  {
     "id": "dancing_god",
     "name": "Dancing God"
   },
@@ -10705,16 +9385,8 @@
     "name": "Science Friend"
   },
   {
-    "id": "kronan_dwayne",
-    "name": "Kronan Dwayne"
-  },
-  {
     "id": "asgardian_kid",
     "name": "Asgardian Kid"
-  },
-  {
-    "id": "asgardian_parent",
-    "name": "Asgardian Parent"
   },
   {
     "id": "jennifer_walters",
@@ -10741,10 +9413,6 @@
   {
     "id": "dennis_bukowski",
     "name": "Dennis Bukowski"
-  },
-  {
-    "id": "defense_lawyer",
-    "name": "Defense Lawyer"
   },
   {
     "id": "bathroom_girl",
@@ -10815,10 +9483,6 @@
     "name": "Wrecker"
   },
   {
-    "id": "runa",
-    "name": "Runa"
-  },
-  {
     "id": "gideon_wilson",
     "name": "Gideon Wilson"
   },
@@ -10833,10 +9497,6 @@
   {
     "id": "parole_officer",
     "name": "Parole Officer"
-  },
-  {
-    "id": "emotional_guard",
-    "name": "Emotional Guard"
   },
   {
     "id": "literacy_program_guy",
@@ -10891,10 +9551,6 @@
     "name": "Amberleigh"
   },
   {
-    "id": "judge_hanna",
-    "name": "Judge Hanna"
-  },
-  {
     "id": "delivery_person",
     "name": "Delivery Person"
   },
@@ -10943,16 +9599,8 @@
     "name": "Eugene Patilio"
   },
   {
-    "id": "ex_husband",
-    "name": "Ex-Husband"
-  },
-  {
     "id": "lab_worker",
     "name": "Lab Worker"
-  },
-  {
-    "id": "man_bull",
-    "name": "Man-Bull"
   },
   {
     "id": "el_aguila",
@@ -10971,24 +9619,8 @@
     "name": "Porcupine"
   },
   {
-    "id": "tow_truck_guy",
-    "name": "Tow Truck Guy"
-  },
-  {
     "id": "todd_phelps",
     "name": "Todd Phelps"
-  },
-  {
-    "id": "barbara_wells",
-    "name": "Barbara Wells"
-  },
-  {
-    "id": "presenter",
-    "name": "Presenter"
-  },
-  {
-    "id": "bro",
-    "name": "Bro"
   },
   {
     "id": "skaar",
@@ -11015,20 +9647,12 @@
     "name": "EPK Interviewer"
   },
   {
-    "id": "judge_price",
-    "name": "Judge Price"
-  },
-  {
     "id": "on_set_she_hulk_reference",
     "name": "On-Set She-Hulk Reference"
   },
   {
     "id": "savage_she_hulk",
     "name": "Savage She-Hulk"
-  },
-  {
-    "id": "college_guy",
-    "name": "College Guy"
   },
   {
     "id": "riri",
@@ -11051,28 +9675,12 @@
     "name": "WDG Scientist"
   },
   {
-    "id": "jemini",
-    "name": "Jemini"
-  },
-  {
-    "id": "funeral_singer",
-    "name": "Funeral Singer"
-  },
-  {
-    "id": "assembly_chairperson",
-    "name": "Assembly Chairperson"
-  },
-  {
     "id": "u_s_secretary_of_state",
     "name": "U.S. Secretary of State"
   },
   {
     "id": "french_secretary_of_state",
     "name": "French Secretary of State"
-  },
-  {
-    "id": "young_mali_technician",
-    "name": "Young Mali Technician"
   },
   {
     "id": "smitty",
@@ -11095,10 +9703,6 @@
     "name": "Anderson Cooper"
   },
   {
-    "id": "river_barrier_naval_guard",
-    "name": "River Barrier Naval Guard"
-  },
-  {
     "id": "naval_officer",
     "name": "Naval Officer"
   },
@@ -11113,14 +9717,6 @@
   {
     "id": "fbi_special_agent",
     "name": "FBI Special Agent"
-  },
-  {
-    "id": "haitian_school_kid",
-    "name": "Haitian School Kid"
-  },
-  {
-    "id": "talokanil_guard",
-    "name": "Talokanil Guard"
   },
   {
     "id": "female_mayan_elder",
@@ -11147,20 +9743,12 @@
     "name": "Terrified Man"
   },
   {
-    "id": "wakandan_kid",
-    "name": "Wakandan Kid"
-  },
-  {
     "id": "naval_engineer",
     "name": "Naval Engineer"
   },
   {
     "id": "flower_shop_owner",
     "name": "Flower Shop Owner"
-  },
-  {
-    "id": "haitian_taxi_passenger",
-    "name": "Haitian Taxi Passenger"
   },
   {
     "id": "toussaint",
@@ -11233,10 +9821,6 @@
     "name": "Quantumnaut Scientist"
   },
   {
-    "id": "quantumnaut_lieutenant",
-    "name": "Quantumnaut Lieutenant"
-  },
-  {
     "id": "book_signing_audience",
     "name": "Book Signing Audience"
   },
@@ -11279,10 +9863,6 @@
   {
     "id": "janet_van_dyne_acting_double",
     "name": "Janet Van Dyne Acting Double"
-  },
-  {
-    "id": "lord_krylar_acting_photo_double",
-    "name": "Lord Krylar Acting Photo Double"
   },
   {
     "id": "n_brij",
@@ -11337,10 +9917,6 @@
     "name": "Floor"
   },
   {
-    "id": "krugarr",
-    "name": "Krugarr"
-  },
-  {
     "id": "beardy_ravager",
     "name": "Beardy Ravager"
   },
@@ -11353,20 +9929,12 @@
     "name": "Fitz-Gibbonok"
   },
   {
-    "id": "humanimal_turtle_experiment",
-    "name": "Humanimal Turtle Experiment"
-  },
-  {
     "id": "administrator_kwol",
     "name": "Administrator Kwol"
   },
   {
     "id": "master_karja",
     "name": "Master Karja"
-  },
-  {
-    "id": "the_boss_s_nephew",
-    "name": "The Boss's Nephew"
   },
   {
     "id": "bletelsnort",
@@ -11389,14 +9957,6 @@
     "name": "Gamora Shoots This Guy!"
   },
   {
-    "id": "carrot_head_guard",
-    "name": "Carrot Head Guard"
-  },
-  {
-    "id": "carrot_head_s_friend",
-    "name": "Carrot Head's Friend"
-  },
-  {
     "id": "kitty_orgosentry",
     "name": "Kitty Orgosentry"
   },
@@ -11407,10 +9967,6 @@
   {
     "id": "violent_orgosentry",
     "name": "Violent Orgosentry"
-  },
-  {
-    "id": "humanimal_rabbit",
-    "name": "Humanimal Rabbit"
   },
   {
     "id": "humanimal_kangaroo",
@@ -11433,24 +9989,12 @@
     "name": "Neelie"
   },
   {
-    "id": "blue_jay_postal_worker",
-    "name": "Blue Jay Postal Worker"
-  },
-  {
     "id": "rabbit_businessman",
     "name": "Rabbit Businessman"
   },
   {
-    "id": "humanimal_bush_baby_toddler",
-    "name": "Humanimal Bush Baby Toddler"
-  },
-  {
     "id": "humanimal_hyena",
     "name": "Humanimal Hyena"
-  },
-  {
-    "id": "humanimal_bat_child",
-    "name": "Humanimal Bat Child"
   },
   {
     "id": "till",
@@ -11645,10 +10189,6 @@
     "name": "Bob Fairbanks"
   },
   {
-    "id": "zachary_fairbanks",
-    "name": "Zachary Fairbanks"
-  },
-  {
     "id": "submarine_commander",
     "name": "Submarine Commander"
   },
@@ -11657,20 +10197,8 @@
     "name": "London Banker"
   },
   {
-    "id": "security_man",
-    "name": "Security Man"
-  },
-  {
-    "id": "mustached_man",
-    "name": "Mustached Man"
-  },
-  {
     "id": "jogging_woman",
     "name": "Jogging Woman"
-  },
-  {
-    "id": "diner_waitress",
-    "name": "Diner Waitress"
   },
   {
     "id": "sas_officer",
@@ -11679,14 +10207,6 @@
   {
     "id": "chief_of_staff",
     "name": "Chief of Staff"
-  },
-  {
-    "id": "nuro",
-    "name": "Nuro"
-  },
-  {
-    "id": "window_agent",
-    "name": "Window Agent"
   },
   {
     "id": "k9_guard",
@@ -11743,10 +10263,6 @@
     "name": "Chris Stearns"
   },
   {
-    "id": "refugee",
-    "name": "Refugee"
-  },
-  {
     "id": "ouroboros_ob",
     "name": "Ouroboros 'OB'"
   },
@@ -11784,16 +10300,8 @@
     "name": "Councilman"
   },
   {
-    "id": "behemoth",
-    "name": "Behemoth"
-  },
-  {
     "id": "newsie",
     "name": "Newsie"
-  },
-  {
-    "id": "young_victor_timely",
-    "name": "Young Victor Timely"
   },
   {
     "id": "on_set_miss_minutes",
@@ -11826,14 +10334,6 @@
   {
     "id": "book_store_worker",
     "name": "Book Store Worker"
-  },
-  {
-    "id": "robber_baron_goon",
-    "name": "Robber Baron Goon"
-  },
-  {
-    "id": "girl_with_broken_arm",
-    "name": "Girl with Broken Arm"
   },
   {
     "id": "dar_benn",
@@ -11876,16 +10376,8 @@
     "name": "Kree Announcer"
   },
   {
-    "id": "skrull_young_adult",
-    "name": "Skrull Young Adult"
-  },
-  {
     "id": "skrull_young_girl",
     "name": "Skrull Young Girl"
-  },
-  {
-    "id": "skrull_child",
-    "name": "Skrull Child"
   },
   {
     "id": "skrull_woman",
@@ -11900,14 +10392,6 @@
     "name": "Aladnean Child"
   },
   {
-    "id": "joyous_aladnean",
-    "name": "Joyous Aladnean"
-  },
-  {
-    "id": "royal_attache",
-    "name": "Royal Attaché"
-  },
-  {
     "id": "awed_kree_soldier",
     "name": "Awed Kree Soldier"
   },
@@ -11918,10 +10402,6 @@
   {
     "id": "kree_with_mask",
     "name": "Kree with Mask"
-  },
-  {
-    "id": "kree_with_mask_comrade",
-    "name": "Kree with Mask Comrade"
   },
   {
     "id": "aladnean_citizen",
@@ -11972,20 +10452,8 @@
     "name": "Ancestor"
   },
   {
-    "id": "asl_interpreter",
-    "name": "ASL Interpreter"
-  },
-  {
     "id": "davy",
     "name": "Davy"
-  },
-  {
-    "id": "bg_kingpin_goon",
-    "name": "BG Kingpin Goon"
-  },
-  {
-    "id": "skater",
-    "name": "Skater"
   },
   {
     "id": "zane",
@@ -12010,14 +10478,6 @@
   {
     "id": "russ",
     "name": "Russ"
-  },
-  {
-    "id": "ramona",
-    "name": "Ramona"
-  },
-  {
-    "id": "totsuwa",
-    "name": "Totsuwa"
   },
   {
     "id": "out_of_towner",
@@ -12052,10 +10512,6 @@
     "name": "Bandit"
   },
   {
-    "id": "militia_mommy_podcaster",
-    "name": "Militia Mommy Podcaster"
-  },
-  {
     "id": "ice_cream_vendor",
     "name": "Ice Cream Vendor"
   },
@@ -12074,22 +10530,6 @@
   {
     "id": "ottertrail_drummer",
     "name": "Ottertrail Drummer"
-  },
-  {
-    "id": "ottertrail_singer",
-    "name": "Ottertrail Singer"
-  },
-  {
-    "id": "thunder_boys_drummer",
-    "name": "Thunder Boys Drummer"
-  },
-  {
-    "id": "thunder_boys_singer",
-    "name": "Thunder Boys Singer"
-  },
-  {
-    "id": "errol_louis",
-    "name": "Errol Louis"
   },
   {
     "id": "chafa",
@@ -12212,10 +10652,6 @@
     "name": "Elliot Chipman"
   },
   {
-    "id": "kevin_chipman",
-    "name": "Kevin Chipman"
-  },
-  {
     "id": "minuteman_leader",
     "name": "Minuteman Leader"
   },
@@ -12240,10 +10676,6 @@
     "name": "TVA Office Agent"
   },
   {
-    "id": "welshpool",
-    "name": "Welshpool"
-  },
-  {
     "id": "canadapool",
     "name": "Canadapool"
   },
@@ -12262,10 +10694,6 @@
   {
     "id": "zenpool",
     "name": "Zenpool"
-  },
-  {
-    "id": "comic_accurate_wolverine_body_double",
-    "name": "Comic-Accurate Wolverine Body Double"
   },
   {
     "id": "tva_agent",
@@ -12365,10 +10793,6 @@
     "name": "Event Planner"
   },
   {
-    "id": "rabbi_levin",
-    "name": "Rabbi Levin"
-  },
-  {
     "id": "nicholas_scratch",
     "name": "Nicholas Scratch"
   },
@@ -12458,10 +10882,6 @@
     "name": "Guard On Watch"
   },
   {
-    "id": "snowmobile_guard",
-    "name": "Snowmobile Guard"
-  },
-  {
     "id": "tatted_inmate",
     "name": "Tatted Inmate"
   },
@@ -12478,24 +10898,12 @@
     "name": "Dr. Aliya Kimani"
   },
   {
-    "id": "corrupt_prison_guard",
-    "name": "Corrupt Prison Guard"
-  },
-  {
     "id": "prison_officer",
     "name": "Prison Officer"
   },
   {
     "id": "turkish_policeman",
     "name": "Turkish Policeman"
-  },
-  {
-    "id": "cargo_plane_pilot",
-    "name": "Cargo Plane Pilot"
-  },
-  {
-    "id": "cemetery_priest",
-    "name": "Cemetery Priest"
   },
   {
     "id": "law_firm_receptionist",
@@ -12512,10 +10920,6 @@
   {
     "id": "elevator_guy",
     "name": "Elevator Guy"
-  },
-  {
-    "id": "heiress_assassin",
-    "name": "Heiress Assassin"
   },
   {
     "id": "bodyguard_assassin",
@@ -12590,16 +10994,8 @@
     "name": "Sergeant Payumo"
   },
   {
-    "id": "still_cameraman",
-    "name": "Still Cameraman"
-  },
-  {
     "id": "jackal",
     "name": "Jackal"
-  },
-  {
-    "id": "whiskey",
-    "name": "Whiskey"
   },
   {
     "id": "japanese_pilot",
@@ -12608,10 +11004,6 @@
   {
     "id": "ops_specialist",
     "name": "Ops Specialist"
-  },
-  {
-    "id": "josh_robin",
-    "name": "Josh Robin"
   },
   {
     "id": "sharon_tazewell",
@@ -12656,14 +11048,6 @@
   {
     "id": "ozaki_aide",
     "name": "Ozaki Aide"
-  },
-  {
-    "id": "murder_victim",
-    "name": "Murder Victim"
-  },
-  {
-    "id": "jbab_guard",
-    "name": "JBAB Guard"
   },
   {
     "id": "heather_glenn",
@@ -12730,10 +11114,6 @@
     "name": "Roger Cressna"
   },
   {
-    "id": "diana_montoya",
-    "name": "Diana Montoya"
-  },
-  {
     "id": "powell",
     "name": "Powell"
   },
@@ -12752,10 +11132,6 @@
   {
     "id": "forrest_tam",
     "name": "Forrest Tam"
-  },
-  {
-    "id": "musician",
-    "name": "Musician"
   },
   {
     "id": "nicky_torres",
@@ -12782,24 +11158,12 @@
     "name": "Family Member"
   },
   {
-    "id": "nervous_lady",
-    "name": "Nervous Lady"
-  },
-  {
     "id": "hector_ayala",
     "name": "Hector Ayala"
   },
   {
     "id": "michael_burgos",
     "name": "Michael Burgos"
-  },
-  {
-    "id": "jury_foreperson",
-    "name": "Jury Foreperson"
-  },
-  {
-    "id": "gianna_morena",
-    "name": "Gianna Morena"
   },
   {
     "id": "new_guy",
@@ -12826,24 +11190,8 @@
     "name": "Cece"
   },
   {
-    "id": "officer_wilcox",
-    "name": "Officer Wilcox"
-  },
-  {
-    "id": "officer_san_miguel",
-    "name": "Officer San Miguel"
-  },
-  {
-    "id": "jenna_jumper",
-    "name": "Jenna Jumper"
-  },
-  {
     "id": "jacob",
     "name": "Jacob"
-  },
-  {
-    "id": "ellen_sumann",
-    "name": "Ellen Sumann"
   },
   {
     "id": "host",
@@ -12852,10 +11200,6 @@
   {
     "id": "karlis_irbe",
     "name": "Karlis Irbe"
-  },
-  {
-    "id": "coroner",
-    "name": "Coroner"
   },
   {
     "id": "surveyor",
@@ -12882,10 +11226,6 @@
     "name": "Johnny Santini"
   },
   {
-    "id": "swat_captain_rodriguez",
-    "name": "SWAT Captain Rodriguez"
-  },
-  {
     "id": "agent_rodriguez",
     "name": "Agent Rodriguez"
   },
@@ -12896,10 +11236,6 @@
   {
     "id": "blue",
     "name": "Blue"
-  },
-  {
-    "id": "yellow",
-    "name": "Yellow"
   },
   {
     "id": "purple",
@@ -12934,24 +11270,12 @@
     "name": "Debra"
   },
   {
-    "id": "club_goer",
-    "name": "Club Goer"
-  },
-  {
     "id": "detective_flynn",
     "name": "Detective Flynn"
   },
   {
-    "id": "csi_tech",
-    "name": "CSI Tech"
-  },
-  {
     "id": "guard_charlie",
     "name": "Guard Charlie"
-  },
-  {
-    "id": "rikers_surgeon",
-    "name": "Rikers Surgeon"
   },
   {
     "id": "guard_franklin",
@@ -12962,36 +11286,12 @@
     "name": "Thomas Madison"
   },
   {
-    "id": "band_singer",
-    "name": "Band Singer"
-  },
-  {
-    "id": "band_player",
-    "name": "Band Player"
-  },
-  {
     "id": "choreographer",
     "name": "Choreographer"
   },
   {
-    "id": "asst_choreographer",
-    "name": "Asst. Choreographer"
-  },
-  {
-    "id": "female_dancer",
-    "name": "Female Dancer"
-  },
-  {
     "id": "male_dancer",
     "name": "Male Dancer"
-  },
-  {
-    "id": "editor",
-    "name": "Editor"
-  },
-  {
-    "id": "ollie",
-    "name": "Ollie"
   },
   {
     "id": "young_matt",
@@ -13010,16 +11310,8 @@
     "name": "Luke"
   },
   {
-    "id": "deputy_speaker",
-    "name": "Deputy Speaker"
-  },
-  {
     "id": "task_force_burt",
     "name": "Task Force Burt"
-  },
-  {
-    "id": "task_force_saunders",
-    "name": "Task Force Saunders"
   },
   {
     "id": "phil_krause",
@@ -13038,14 +11330,6 @@
     "name": "Lt. Governor Gomez"
   },
   {
-    "id": "achilleo",
-    "name": "Achilleo"
-  },
-  {
-    "id": "longshoreman",
-    "name": "Longshoreman"
-  },
-  {
     "id": "seminarian",
     "name": "Seminarian"
   },
@@ -13054,16 +11338,8 @@
     "name": "Trainer"
   },
   {
-    "id": "task_force_bob",
-    "name": "Task Force Bob"
-  },
-  {
     "id": "task_force_doug",
     "name": "Task Force Doug"
-  },
-  {
-    "id": "nypd_tommy",
-    "name": "NYPD Tommy"
   },
   {
     "id": "mcdaniel",
@@ -13076,14 +11352,6 @@
   {
     "id": "amanda_valcik",
     "name": "Amanda Valcik"
-  },
-  {
-    "id": "jo_cooper",
-    "name": "Jo Cooper"
-  },
-  {
-    "id": "brat_crew",
-    "name": "Brat Crew"
   },
   {
     "id": "javi_espinosa",
@@ -13102,24 +11370,8 @@
     "name": "Judge Grimes"
   },
   {
-    "id": "judge_luna",
-    "name": "Judge Luna"
-  },
-  {
-    "id": "vanessa_s_aide",
-    "name": "Vanessa's Aide"
-  },
-  {
-    "id": "dougie",
-    "name": "Dougie"
-  },
-  {
     "id": "night_crew_foreman",
     "name": "Night Crew Foreman"
-  },
-  {
-    "id": "new_york_man",
-    "name": "New York Man"
   },
   {
     "id": "new_york_woman",
@@ -13146,10 +11398,6 @@
     "name": "Matterhorn Melendez"
   },
   {
-    "id": "state_attorney_general_steverud",
-    "name": "State Attorney General Steverud"
-  },
-  {
     "id": "referee",
     "name": "Referee"
   },
@@ -13158,16 +11406,8 @@
     "name": "Annika Pergament"
   },
   {
-    "id": "basic_dude",
-    "name": "Basic Dude"
-  },
-  {
     "id": "ring_annoucner",
     "name": "Ring Annoucner"
-  },
-  {
-    "id": "chip",
-    "name": "Chip"
   },
   {
     "id": "dr_merati",
@@ -13198,16 +11438,8 @@
     "name": "Installer"
   },
   {
-    "id": "processing_officer",
-    "name": "Processing Officer"
-  },
-  {
     "id": "jeff_levine",
     "name": "Jeff Levine"
-  },
-  {
-    "id": "danielle",
-    "name": "Danielle"
   },
   {
     "id": "gloria_blake",
@@ -13222,14 +11454,6 @@
     "name": "Morgue Attendant"
   },
   {
-    "id": "dock_worker",
-    "name": "Dock Worker"
-  },
-  {
-    "id": "salon_owner",
-    "name": "Salon Owner"
-  },
-  {
     "id": "brett_mahoney",
     "name": "Brett Mahoney"
   },
@@ -13240,10 +11464,6 @@
   {
     "id": "mitchell_ellison",
     "name": "Mitchell Ellison"
-  },
-  {
-    "id": "nypd_uniform",
-    "name": "NYPD Uniform"
   },
   {
     "id": "task_force_freddy",
@@ -13407,36 +11627,12 @@
     "name": "Caden"
   },
   {
-    "id": "aiden",
-    "name": "Aiden"
-  },
-  {
-    "id": "braden",
-    "name": "Braden"
-  },
-  {
-    "id": "senior_student",
-    "name": "Senior Student"
-  },
-  {
     "id": "harini",
     "name": "Harini"
   },
   {
     "id": "preacher",
     "name": "Preacher"
-  },
-  {
-    "id": "young_natalie",
-    "name": "Young Natalie"
-  },
-  {
-    "id": "cat_caller",
-    "name": "Cat Caller"
-  },
-  {
-    "id": "ronnie_s_friend",
-    "name": "Ronnie's Friend"
   },
   {
     "id": "arthur_robbins",
@@ -13467,10 +11663,6 @@
     "name": "Madeline"
   },
   {
-    "id": "bassist",
-    "name": "Bassist"
-  },
-  {
     "id": "zelma",
     "name": "Zelma"
   },
@@ -13485,14 +11677,6 @@
   {
     "id": "mephisto",
     "name": "Mephisto"
-  },
-  {
-    "id": "diner_mom",
-    "name": "Diner Mom"
-  },
-  {
-    "id": "diner_kid",
-    "name": "Diner Kid"
   },
   {
     "id": "booking_guard",
@@ -13546,10 +11730,6 @@
     "name": "Channel 9 Newscaster Carolyn Haynes"
   },
   {
-    "id": "larry_the_lobbyist",
-    "name": "Larry the Lobbyist"
-  },
-  {
     "id": "yancy_street_man",
     "name": "Yancy Street Man"
   },
@@ -13574,24 +11754,12 @@
     "name": "Pundit"
   },
   {
-    "id": "sue_speech_crowd",
-    "name": "Sue Speech Crowd"
-  },
-  {
     "id": "lagos_family",
     "name": "Lagos Family"
   },
   {
     "id": "new_york_family",
     "name": "New York Family"
-  },
-  {
-    "id": "new_york_apartment_father",
-    "name": "New York Apartment Father"
-  },
-  {
-    "id": "shalla_bal_s_daughter",
-    "name": "Shalla-Bal's Daughter"
   },
   {
     "id": "sally_the_makeup_artist",
@@ -13608,10 +11776,6 @@
   {
     "id": "ted_gilbert_show_dancer",
     "name": "Ted Gilbert Show Dancer"
-  },
-  {
-    "id": "moloid_child",
-    "name": "Moloid Child"
   },
   {
     "id": "simon_williams",
@@ -13662,10 +11826,6 @@
     "name": "First AD"
   },
   {
-    "id": "kiran",
-    "name": "Kiran"
-  },
-  {
     "id": "talent_agent",
     "name": "Talent Agent"
   },
@@ -13680,10 +11840,6 @@
   {
     "id": "casting_assistant",
     "name": "Casting Assistant"
-  },
-  {
-    "id": "stunt_alien",
-    "name": "Stunt Alien"
   },
   {
     "id": "joe_pantoliano",
@@ -13754,16 +11910,8 @@
     "name": "Earl Reed"
   },
   {
-    "id": "julia",
-    "name": "Julia"
-  },
-  {
     "id": "leigh_pruden",
     "name": "Leigh Pruden"
-  },
-  {
-    "id": "brent_willard",
-    "name": "Brent Willard"
   },
   {
     "id": "chris_beindorff",
@@ -13776,18 +11924,6 @@
   {
     "id": "mike_murphy",
     "name": "Mike Murphy"
-  },
-  {
-    "id": "new_door_guy",
-    "name": "New Door Guy"
-  },
-  {
-    "id": "midtown_tonight_pa",
-    "name": "Midtown Tonight PA"
-  },
-  {
-    "id": "josh_s_bodyguard",
-    "name": "Josh's Bodyguard"
   },
   {
     "id": "day_player",
@@ -13868,10 +12004,6 @@
   {
     "id": "bonnie_eastman",
     "name": "Bonnie Eastman"
-  },
-  {
-    "id": "lucy_eastman",
-    "name": "Lucy Eastman"
   },
   {
     "id": "connor_eastman",
@@ -14006,10 +12138,6 @@
     "name": "Pallantine"
   },
   {
-    "id": "japanese_doorman",
-    "name": "Japanese Doorman"
-  },
-  {
     "id": "kam",
     "name": "Kam"
   },
@@ -14018,20 +12146,12 @@
     "name": "Paramedic"
   },
   {
-    "id": "pragmatic_policeman",
-    "name": "Pragmatic Policeman"
-  },
-  {
     "id": "blood_club_bouncer",
     "name": "Blood Club Bouncer"
   },
   {
     "id": "martial_arts_kid",
     "name": "Martial Arts Kid"
-  },
-  {
-    "id": "reichardt",
-    "name": "Reichardt"
   },
   {
     "id": "menacing_stud",
@@ -14058,10 +12178,6 @@
     "name": "Pleading Goon"
   },
   {
-    "id": "party_girl",
-    "name": "Party Girl"
-  },
-  {
     "id": "slavic_vampire_lord",
     "name": "Slavic Vampire Lord"
   },
@@ -14070,24 +12186,12 @@
     "name": "Russian Vampire"
   },
   {
-    "id": "vampire_victim",
-    "name": "Vampire Victim"
-  },
-  {
     "id": "blood_bath_vampire",
     "name": "Blood Bath Vampire"
   },
   {
-    "id": "blood_club",
-    "name": "Blood Club"
-  },
-  {
     "id": "vampire_at_rave",
     "name": "Vampire at Rave"
-  },
-  {
-    "id": "sword_thrower",
-    "name": "Sword Thrower"
   },
   {
     "id": "resident",
@@ -14175,32 +12279,12 @@
     "name": "Blood Bank Guard"
   },
   {
-    "id": "vampire_with_exposed_spine",
-    "name": "Vampire with Exposed Spine"
-  },
-  {
-    "id": "st_cloud",
-    "name": "St. Cloud"
-  },
-  {
-    "id": "choad",
-    "name": "Choad"
-  },
-  {
     "id": "little_g",
     "name": "Little G"
   },
   {
-    "id": "tea_bag",
-    "name": "Tea Bag"
-  },
-  {
     "id": "man_in_london_porno_shop",
     "name": "Man in London Porno Shop"
-  },
-  {
-    "id": "moscow_vampire",
-    "name": "Moscow Vampire"
   },
   {
     "id": "prostitute",
@@ -14271,10 +12355,6 @@
     "name": "Stone"
   },
   {
-    "id": "woman_bystander",
-    "name": "Woman Bystander"
-  },
-  {
     "id": "dingo",
     "name": "Dingo"
   },
@@ -14291,10 +12371,6 @@
     "name": "Gedge"
   },
   {
-    "id": "campbell",
-    "name": "Campbell"
-  },
-  {
     "id": "denlinger",
     "name": "Denlinger"
   },
@@ -14307,28 +12383,12 @@
     "name": "Doh"
   },
   {
-    "id": "emond",
-    "name": "Emond"
-  },
-  {
     "id": "squid",
     "name": "Squid"
   },
   {
-    "id": "flick",
-    "name": "Flick"
-  },
-  {
-    "id": "proof",
-    "name": "Proof"
-  },
-  {
     "id": "agent",
     "name": "Agent"
-  },
-  {
-    "id": "goth_guy_wannabe",
-    "name": "Goth Guy Wannabe"
   },
   {
     "id": "goth_vixen_wannabe",
@@ -14337,18 +12397,6 @@
   {
     "id": "hoop",
     "name": "Hoop"
-  },
-  {
-    "id": "hysterical_mother",
-    "name": "Hysterical Mother"
-  },
-  {
-    "id": "vance_s_assistant",
-    "name": "Vance's Assistant"
-  },
-  {
-    "id": "biomedica_technician",
-    "name": "Biomedica Technician"
   },
   {
     "id": "drake_creature",
@@ -14387,10 +12435,6 @@
     "name": "Lord Verdelet"
   },
   {
-    "id": "sherri",
-    "name": "Sherri"
-  },
-  {
     "id": "john_flynn",
     "name": "John Flynn"
   },
@@ -14423,24 +12467,12 @@
     "name": "Old Vet"
   },
   {
-    "id": "colton_hill",
-    "name": "Colton Hill"
-  },
-  {
     "id": "nick_koumalatsos",
     "name": "Nick Koumalatsos"
   },
   {
-    "id": "lisa",
-    "name": "Lisa"
-  },
-  {
     "id": "charli",
     "name": "Charli"
-  },
-  {
-    "id": "frank_jr",
-    "name": "Frank Jr."
   },
   {
     "id": "debbie",
@@ -14451,20 +12483,12 @@
     "name": "Mickey"
   },
   {
-    "id": "barry",
-    "name": "Barry"
-  },
-  {
     "id": "isaiah",
     "name": "Isaiah"
   },
   {
     "id": "isaiah_s_mother",
     "name": "Isaiah's Mother"
-  },
-  {
-    "id": "gruff_man",
-    "name": "Gruff Man"
   },
   {
     "id": "adnan",
@@ -14477,14 +12501,6 @@
   {
     "id": "bobby_gnucci",
     "name": "Bobby Gnucci"
-  },
-  {
-    "id": "eddie_jr",
-    "name": "Eddie Jr."
-  },
-  {
-    "id": "carlo_gnucci",
-    "name": "Carlo Gnucci"
   },
   {
     "id": "marine",
@@ -14667,10 +12683,6 @@
     "name": "Tipsy Guy"
   },
   {
-    "id": "tall_bouncer",
-    "name": "Tall Bouncer"
-  },
-  {
     "id": "winston",
     "name": "Winston"
   },
@@ -14745,10 +12757,6 @@
   {
     "id": "ssr_informant",
     "name": "SSR Informant"
-  },
-  {
-    "id": "leviathan_soldier",
-    "name": "Leviathan Soldier"
   },
   {
     "id": "10_year_old_dottie",
@@ -15015,10 +13023,6 @@
     "name": "Sato"
   },
   {
-    "id": "tomio",
-    "name": "Tomio"
-  },
-  {
     "id": "tarrone",
     "name": "Tarrone"
   },
@@ -15027,48 +13031,16 @@
     "name": "Laccone"
   },
   {
-    "id": "musso",
-    "name": "Musso"
-  },
-  {
-    "id": "ginny",
-    "name": "Ginny"
-  },
-  {
-    "id": "ginny_s_girlfriend",
-    "name": "Ginny's Girlfriend"
-  },
-  {
     "id": "sophia",
     "name": "Sophia"
-  },
-  {
-    "id": "cathy",
-    "name": "Cathy"
-  },
-  {
-    "id": "caterina",
-    "name": "Caterina"
-  },
-  {
-    "id": "dominic",
-    "name": "Dominic"
   },
   {
     "id": "robert",
     "name": "Robert"
   },
   {
-    "id": "mario",
-    "name": "Mario"
-  },
-  {
     "id": "french_leader",
     "name": "French Leader"
-  },
-  {
-    "id": "cutter_captain",
-    "name": "Cutter Captain"
   },
   {
     "id": "o_banion",
@@ -15077,10 +13049,6 @@
   {
     "id": "julie_castle",
     "name": "Julie Castle"
-  },
-  {
-    "id": "felice_castle",
-    "name": "Felice Castle"
   },
   {
     "id": "annie_castle",
@@ -15095,14 +13063,6 @@
     "name": "Danny"
   },
   {
-    "id": "joey",
-    "name": "Joey"
-  },
-  {
-    "id": "peeing_man",
-    "name": "Peeing Man"
-  },
-  {
     "id": "joe",
     "name": "Joe"
   },
@@ -15111,28 +13071,8 @@
     "name": "Tim"
   },
   {
-    "id": "hood",
-    "name": "Hood"
-  },
-  {
-    "id": "mafia_man",
-    "name": "Mafia Man"
-  },
-  {
-    "id": "ito",
-    "name": "Ito"
-  },
-  {
-    "id": "man_in_bar",
-    "name": "Man in Bar"
-  },
-  {
     "id": "laurie_silvers",
     "name": "Laurie Silvers"
-  },
-  {
-    "id": "housemaid",
-    "name": "Housemaid"
   },
   {
     "id": "general",
@@ -15168,20 +13108,8 @@
     "name": "Abusive Father"
   },
   {
-    "id": "meat_packer",
-    "name": "Meat Packer"
-  },
-  {
     "id": "quesada_attorney",
     "name": "Quesada Attorney"
-  },
-  {
-    "id": "angela_sutton",
-    "name": "Angela Sutton"
-  },
-  {
-    "id": "judge",
-    "name": "Judge"
   },
   {
     "id": "ny_cop",
@@ -15208,10 +13136,6 @@
     "name": "Forensic Assistant"
   },
   {
-    "id": "quesada_s_friend",
-    "name": "Quesada's Friend"
-  },
-  {
     "id": "boxing_referee",
     "name": "Boxing Referee"
   },
@@ -15220,65 +13144,24 @@
     "name": "Old Man at Crossing"
   },
   {
-    "id": "greek_priest",
-    "name": "Greek Priest"
-  },
-  {
     "id": "fisk_bodyguard",
     "name": "Fisk Bodyguard"
-  },
-  {
-    "id": "stavros_friend",
-    "name": "Stavros' Friend"
   },
   {
     "id": "man_with_pen_in_head",
     "name": "Man with Pen in Head"
   },
   {
-    "id": "irish_drunk",
-    "name": "Irish Drunk"
-  },
-  {
     "id": "man_at_the_ball",
     "name": "Man at the Ball"
-  },
-  {
-    "id": "gangster_at_bar",
-    "name": "Gangster at Bar"
-  },
-  {
-    "id": "boy_at_funeral",
-    "name": "Boy at Funeral"
-  },
-  {
-    "id": "girl_in_pub",
-    "name": "Girl in Pub",
-    "aka": "Voice on Answering Machine"
   },
   {
     "id": "body_guard",
     "name": "Body Guard"
   },
   {
-    "id": "party_member",
-    "name": "Party Member"
-  },
-  {
     "id": "fallon_s_bodyguard",
     "name": "Fallon's Bodyguard"
-  },
-  {
-    "id": "dancer_at_party",
-    "name": "Dancer at Party"
-  },
-  {
-    "id": "ups_man",
-    "name": "UPS Man"
-  },
-  {
-    "id": "model_at_ball",
-    "name": "Model at Ball"
   },
   {
     "id": "fallon",
@@ -15303,10 +13186,6 @@
   {
     "id": "dante_jackson",
     "name": "Dante Jackson"
-  },
-  {
-    "id": "biker_girl",
-    "name": "Biker Girl"
   },
   {
     "id": "robert_mckensie",
@@ -15426,10 +13305,6 @@
     "name": "Agent Moss"
   },
   {
-    "id": "gunman_at_club",
-    "name": "Gunman at Club"
-  },
-  {
     "id": "castle_family_member",
     "name": "Castle Family Member"
   },
@@ -15438,40 +13313,12 @@
     "name": "Castle Family Friend"
   },
   {
-    "id": "beach_visitor",
-    "name": "Beach Visitor"
-  },
-  {
     "id": "casino_gambler",
     "name": "Casino Gambler"
   },
   {
-    "id": "sales_person",
-    "name": "Sales Person"
-  },
-  {
     "id": "lieutenant",
     "name": "Lieutenant"
-  },
-  {
-    "id": "major_mars",
-    "name": "Major Mars"
-  },
-  {
-    "id": "mafia_thug",
-    "name": "Mafia Thug"
-  },
-  {
-    "id": "frantic_businessman",
-    "name": "Frantic Businessman"
-  },
-  {
-    "id": "nightclub_patron",
-    "name": "Nightclub Patron"
-  },
-  {
-    "id": "bar_manager_for_howard_saint",
-    "name": "Bar Manager for Howard Saint"
   },
   {
     "id": "abby",
@@ -15538,10 +13385,6 @@
     "name": "Young Elektra's Mother"
   },
   {
-    "id": "glowering_ikuren",
-    "name": "Glowering Ikuren"
-  },
-  {
     "id": "first_paramedic",
     "name": "First Paramedic"
   },
@@ -15556,10 +13399,6 @@
   {
     "id": "fight_instructor",
     "name": "Fight Instructor"
-  },
-  {
-    "id": "weatherman",
-    "name": "Weatherman"
   },
   {
     "id": "demarco",
@@ -15626,10 +13465,6 @@
     "name": "Chief Fireman"
   },
   {
-    "id": "corvette_redhead",
-    "name": "Corvette Redhead"
-  },
-  {
     "id": "lv_receptionist",
     "name": "LV Receptionist"
   },
@@ -15650,13 +13485,13 @@
     "name": "Old Lady With Car"
   },
   {
-    "id": "kenney_bartram",
-    "name": "Kenney Bartram",
-    "aka": "Cowboy Kenney"
+    "id": "little_girl",
+    "name": "Little Girl"
   },
   {
-    "id": "ronnie_renner",
-    "name": "Ronnie Renner"
+    "id": "kenney_bartram",
+    "name": "Kenny Bartram",
+    "aka": "Cowboy Kenny"
   },
   {
     "id": "x_games_rider",
@@ -15671,14 +13506,6 @@
     "name": "Willie Lumpkin"
   },
   {
-    "id": "girl_in_park",
-    "name": "Girl in Park"
-  },
-  {
-    "id": "goth_guy",
-    "name": "Goth Guy"
-  },
-  {
     "id": "newsstand_pedestrian",
     "name": "Newsstand Pedestrian"
   },
@@ -15687,127 +13514,12 @@
     "name": "Homeless Woman"
   },
   {
-    "id": "homeless_guy",
-    "name": "Homeless Guy"
-  },
-  {
-    "id": "little_girl_on_bridge",
-    "name": "Little Girl On Bridge"
-  },
-  {
-    "id": "storm_s_fan",
-    "name": "Storm's Fan"
-  },
-  {
-    "id": "newsstand_vendor",
-    "name": "Newsstand Vendor"
-  },
-  {
-    "id": "etalk_daily_ctv",
-    "name": "Etalk Daily CTV"
-  },
-  {
-    "id": "citytv",
-    "name": "CityTV"
-  },
-  {
-    "id": "kcop",
-    "name": "KCOP",
-    "aka": "KTTV"
-  },
-  {
-    "id": "kmax_tv_sacramento",
-    "name": "KMAX-TV Sacramento"
-  },
-  {
-    "id": "aol_com",
-    "name": "Aol.com"
-  },
-  {
-    "id": "the_comcast_network",
-    "name": "The Comcast Network"
-  },
-  {
-    "id": "king_tv_seattle",
-    "name": "King-TV Seattle"
-  },
-  {
-    "id": "abc_kgun_9_tv_tucson",
-    "name": "ABC-KGUN 9-TV Tucson"
-  },
-  {
-    "id": "nbc_tampa",
-    "name": "NBC Tampa"
-  },
-  {
-    "id": "wizard_the_comics_magazine",
-    "name": "Wizard: The Comics Magazine"
-  },
-  {
-    "id": "fx",
-    "name": "FX"
-  },
-  {
-    "id": "yahoo_entertainment",
-    "name": "Yahoo Entertainment"
-  },
-  {
-    "id": "msn_com",
-    "name": "MSN.com"
-  },
-  {
-    "id": "tribute_tv",
-    "name": "Tribute TV"
-  },
-  {
-    "id": "ktvk_tv_phoenix",
-    "name": "KTVK-TV Phoenix"
-  },
-  {
-    "id": "fox_5",
-    "name": "Fox 5",
-    "aka": "WAGA Atlanta"
-  },
-  {
-    "id": "kron_tv_san_francisco",
-    "name": "KRON-TV San Francisco"
-  },
-  {
-    "id": "kusa_tv_denver",
-    "name": "KUSA-TV Denver"
-  },
-  {
-    "id": "ktla",
-    "name": "KTLA"
-  },
-  {
-    "id": "muchmusic",
-    "name": "MuchMusic"
-  },
-  {
-    "id": "whyy_tv_philadelphia",
-    "name": "WHYY-TV Philadelphia"
-  },
-  {
-    "id": "fox_2_detroit",
-    "name": "Fox 2 Detroit"
-  },
-  {
-    "id": "talking_pictures",
-    "name": "Talking Pictures",
-    "aka": "KJZZ-TV Salt Lake City"
-  },
-  {
     "id": "fireman_hanging_off_bridge",
     "name": "Fireman Hanging Off Bridge"
   },
   {
     "id": "ship_worker",
     "name": "Ship Worker"
-  },
-  {
-    "id": "sue_richards",
-    "name": "Sue Richards"
   },
   {
     "id": "general_hager",
@@ -15855,28 +13567,12 @@
     "name": "Airline Woman"
   },
   {
-    "id": "pub_owner",
-    "name": "Pub Owner"
-  },
-  {
-    "id": "gift_shop_kid",
-    "name": "Gift Shop Kid"
-  },
-  {
     "id": "rejected_wedding_guest",
     "name": "Rejected Wedding Guest"
   },
   {
-    "id": "wedding_planner",
-    "name": "Wedding Planner"
-  },
-  {
     "id": "wedding_security",
     "name": "Wedding Security"
-  },
-  {
-    "id": "japanese_fisherman",
-    "name": "Japanese Fisherman"
   },
   {
     "id": "egyptian_tour_guide",
@@ -15965,18 +13661,6 @@
     "name": "Cesare"
   },
   {
-    "id": "arm_candy",
-    "name": "Arm Candy"
-  },
-  {
-    "id": "mrs_gordlock",
-    "name": "Mrs. Gordlock"
-  },
-  {
-    "id": "micro_s_mother",
-    "name": "Micro's Mother"
-  },
-  {
     "id": "plastic_surgeon",
     "name": "Plastic Surgeon"
   },
@@ -15985,48 +13669,12 @@
     "name": "Ice Team Leader"
   },
   {
-    "id": "asylum_orderly",
-    "name": "Asylum Orderly"
-  },
-  {
     "id": "bodyguard",
     "name": "Bodyguard"
   },
   {
-    "id": "harlem_gangleader",
-    "name": "Harlem Gangleader"
-  },
-  {
-    "id": "frank_s_son",
-    "name": "Frank's Son"
-  },
-  {
     "id": "alpha_dog",
     "name": "Alpha Dog"
-  },
-  {
-    "id": "nicki_s_dad",
-    "name": "Nicki's Dad"
-  },
-  {
-    "id": "nicki_s_mom",
-    "name": "Nicki's Mom"
-  },
-  {
-    "id": "wiseguy",
-    "name": "Wiseguy"
-  },
-  {
-    "id": "cesare_wiseguy",
-    "name": "Cesare Wiseguy"
-  },
-  {
-    "id": "fbi_van_agent",
-    "name": "FBI Van Agent"
-  },
-  {
-    "id": "schoolboy",
-    "name": "Schoolboy"
   },
   {
     "id": "daisy_skye_johnson",
@@ -16105,10 +13753,6 @@
   {
     "id": "tony_diaz",
     "name": "Tony Diaz"
-  },
-  {
-    "id": "baker",
-    "name": "Baker"
   },
   {
     "id": "adam_cross",
@@ -16456,10 +14100,6 @@
     "name": "James Rondell"
   },
   {
-    "id": "dove",
-    "name": "Dove"
-  },
-  {
     "id": "anatoly",
     "name": "Anatoly"
   },
@@ -16512,20 +14152,12 @@
     "name": "Brunette"
   },
   {
-    "id": "second_cop",
-    "name": "Second Cop"
-  },
-  {
     "id": "john_healy",
     "name": "John Healy"
   },
   {
     "id": "oscar",
     "name": "Oscar"
-  },
-  {
-    "id": "prohaszka",
-    "name": "Prohaszka"
   },
   {
     "id": "prosecutor",
@@ -16538,10 +14170,6 @@
   {
     "id": "female_juror",
     "name": "Female Juror"
-  },
-  {
-    "id": "frat_boy",
-    "name": "Frat Boy"
   },
   {
     "id": "dmitry",
@@ -16644,16 +14272,8 @@
     "name": "Suicide Drug Runner"
   },
   {
-    "id": "desk_sgt_thomas",
-    "name": "Desk Sgt. Thomas"
-  },
-  {
     "id": "officer_sullivan",
     "name": "Officer Sullivan"
-  },
-  {
-    "id": "officer_pinski",
-    "name": "Officer Pinski"
   },
   {
     "id": "esu_bravo_1",
@@ -16662,10 +14282,6 @@
   {
     "id": "esu_bravo_6",
     "name": "ESU Bravo-6"
-  },
-  {
-    "id": "aito",
-    "name": "Aito"
   },
   {
     "id": "black_sky",
@@ -16704,18 +14320,6 @@
     "name": "Dr. Murray"
   },
   {
-    "id": "dr_rosenberg",
-    "name": "Dr. Rosenberg"
-  },
-  {
-    "id": "sick_child",
-    "name": "Sick Child"
-  },
-  {
-    "id": "mother_of_sick_child",
-    "name": "Mother of Sick Child"
-  },
-  {
     "id": "nurse_schwab",
     "name": "Nurse Schwab"
   },
@@ -16730,10 +14334,6 @@
   {
     "id": "blind_worker",
     "name": "Blind Worker"
-  },
-  {
-    "id": "blind_female_worker",
-    "name": "Blind Female Worker"
   },
   {
     "id": "another_worker",
@@ -16856,44 +14456,20 @@
     "name": "Triad Fighter"
   },
   {
-    "id": "teen_ward_meachum",
-    "name": "Teen Ward Meachum"
-  },
-  {
     "id": "female_receptionist",
     "name": "Female Receptionist"
-  },
-  {
-    "id": "first_rand_security_guard",
-    "name": "First Rand Security Guard"
-  },
-  {
-    "id": "caleb",
-    "name": "Caleb"
   },
   {
     "id": "dink",
     "name": "Dink"
   },
   {
-    "id": "joe_the_orderly",
-    "name": "Joe the Orderly"
-  },
-  {
     "id": "nurse_smith",
     "name": "Nurse Smith"
   },
   {
-    "id": "sparring_partner",
-    "name": "Sparring Partner"
-  },
-  {
     "id": "rusty",
     "name": "Rusty"
-  },
-  {
-    "id": "jennifer_many",
-    "name": "Jennifer Many"
   },
   {
     "id": "ringmaster",
@@ -16908,20 +14484,8 @@
     "name": "Sales Rep"
   },
   {
-    "id": "russian_gangster",
-    "name": "Russian Gangster"
-  },
-  {
     "id": "melvin_ortiz",
     "name": "Melvin Ortiz"
-  },
-  {
-    "id": "regina_fitzgerald",
-    "name": "Regina Fitzgerald"
-  },
-  {
-    "id": "investor",
-    "name": "Investor"
   },
   {
     "id": "andrei_veznikov",
@@ -16938,14 +14502,6 @@
   {
     "id": "scythe",
     "name": "Scythe"
-  },
-  {
-    "id": "sabina",
-    "name": "Sabina"
-  },
-  {
-    "id": "wayne_olsen",
-    "name": "Wayne Olsen"
   },
   {
     "id": "delicia",
@@ -16984,10 +14540,6 @@
     "name": "Donald Hooper"
   },
   {
-    "id": "maria_rodriguez",
-    "name": "Maria Rodriguez"
-  },
-  {
     "id": "gil",
     "name": "Gil"
   },
@@ -17004,28 +14556,12 @@
     "name": "Kevin Singleton"
   },
   {
-    "id": "becca",
-    "name": "Becca"
-  },
-  {
     "id": "nurse_stacy_hill",
     "name": "Nurse Stacy Hill"
   },
   {
-    "id": "nurse_michaels",
-    "name": "Nurse Michaels"
-  },
-  {
-    "id": "dea_agent",
-    "name": "DEA Agent"
-  },
-  {
     "id": "thembi_wallace",
     "name": "Thembi Wallace"
-  },
-  {
-    "id": "peanut_vendor",
-    "name": "Peanut Vendor"
   },
   {
     "id": "lei_kung",
@@ -17072,10 +14608,6 @@
     "name": "Sarah Lieberman"
   },
   {
-    "id": "hayley",
-    "name": "Hayley"
-  },
-  {
     "id": "major_schoonover",
     "name": "Major Schoonover"
   },
@@ -17120,32 +14652,16 @@
     "name": "Scut"
   },
   {
-    "id": "leo",
-    "name": "Leo"
-  },
-  {
     "id": "paulie",
     "name": "Paulie"
-  },
-  {
-    "id": "lance",
-    "name": "Lance"
   },
   {
     "id": "donny_chavez",
     "name": "Donny Chavez"
   },
   {
-    "id": "mickey_o_hare",
-    "name": "Mickey O'Hare"
-  },
-  {
     "id": "mazur",
     "name": "Mazur"
-  },
-  {
-    "id": "doughy_man",
-    "name": "Doughy Man"
   },
   {
     "id": "oig_agent",
@@ -17491,22 +15007,6 @@
     "name": "Delia"
   },
   {
-    "id": "sketchy_man",
-    "name": "Sketchy Man"
-  },
-  {
-    "id": "nana",
-    "name": "Nana"
-  },
-  {
-    "id": "groomsman",
-    "name": "Groomsman"
-  },
-  {
-    "id": "elmer",
-    "name": "Elmer"
-  },
-  {
     "id": "benny",
     "name": "Benny"
   },
@@ -17539,20 +15039,12 @@
     "name": "Miss Ainsley"
   },
   {
-    "id": "duane",
-    "name": "Duane"
-  },
-  {
     "id": "keg_kid",
     "name": "Keg Kid"
   },
   {
     "id": "young_tandy",
     "name": "Young Tandy"
-  },
-  {
-    "id": "jeremiah",
-    "name": "Jeremiah"
   },
   {
     "id": "big_chief_roland_duplantier",
@@ -17563,20 +15055,12 @@
     "name": "Choo Choo Broussard"
   },
   {
-    "id": "patrolman_hannigan",
-    "name": "Patrolman Hannigan"
-  },
-  {
     "id": "louden",
     "name": "Louden"
   },
   {
     "id": "judy",
     "name": "Judy"
-  },
-  {
-    "id": "laurel",
-    "name": "Laurel"
   },
   {
     "id": "caruthers",
@@ -17591,16 +15075,8 @@
     "name": "Stan"
   },
   {
-    "id": "kev",
-    "name": "Kev"
-  },
-  {
     "id": "duane_s_girlfriend",
     "name": "Duane's Girlfriend"
-  },
-  {
-    "id": "mud_man",
-    "name": "Mud Man"
   },
   {
     "id": "engineer_sam",
@@ -17609,10 +15085,6 @@
   {
     "id": "chief_of_police_duchamp",
     "name": "Chief of Police Duchamp"
-  },
-  {
-    "id": "dan",
-    "name": "Dan"
   },
   {
     "id": "brunette_woman",
@@ -17625,14 +15097,6 @@
   {
     "id": "officer_lafayette",
     "name": "Officer Lafayette"
-  },
-  {
-    "id": "native_american_girl",
-    "name": "Native American Girl"
-  },
-  {
-    "id": "native_american_boy",
-    "name": "Native American Boy"
   },
   {
     "id": "wounded_soldier",
@@ -17649,10 +15113,6 @@
   {
     "id": "bobo",
     "name": "Bobo"
-  },
-  {
-    "id": "basketball_referee",
-    "name": "Basketball Referee"
   },
   {
     "id": "joe_robbie_robertson",
@@ -17687,10 +15147,6 @@
     "name": "Chief McNamara"
   },
   {
-    "id": "gio",
-    "name": "Gio"
-  },
-  {
     "id": "dr_faber",
     "name": "Dr. Faber"
   },
@@ -17715,10 +15171,6 @@
     "name": "Gertrude"
   },
   {
-    "id": "sylvia",
-    "name": "Sylvia"
-  },
-  {
     "id": "thelma",
     "name": "Thelma"
   },
@@ -17733,18 +15185,6 @@
   {
     "id": "chief_s_wife",
     "name": "Chief's Wife"
-  },
-  {
-    "id": "spider_soldier",
-    "name": "Spider Soldier"
-  },
-  {
-    "id": "corporal_jones",
-    "name": "Corporal Jones"
-  },
-  {
-    "id": "corporal",
-    "name": "Corporal"
   },
   {
     "id": "alcove_bartender",
@@ -17763,10 +15203,6 @@
     "name": "Man in a Lab Coat"
   },
   {
-    "id": "concerned_citizen",
-    "name": "Concerned Citizen"
-  },
-  {
     "id": "male_shop_owner",
     "name": "Male Shop Owner"
   },
@@ -17775,20 +15211,12 @@
     "name": "Diner Newsie"
   },
   {
-    "id": "bellhop",
-    "name": "Bellhop"
-  },
-  {
     "id": "assistant_in_dress_shop",
     "name": "Assistant in Dress Shop"
   },
   {
     "id": "patrolman_jones",
     "name": "Patrolman Jones"
-  },
-  {
-    "id": "sergeant",
-    "name": "Sergeant"
   },
   {
     "id": "mobster",
@@ -17803,10 +15231,6 @@
     "name": "Mayor's Heavy"
   },
   {
-    "id": "hoover_villager",
-    "name": "Hoover Villager"
-  },
-  {
     "id": "military_receptionist",
     "name": "Military Receptionist"
   },
@@ -17817,10 +15241,6 @@
   {
     "id": "mustachioed_cop",
     "name": "Mustachioed Cop"
-  },
-  {
-    "id": "private",
-    "name": "Private"
   },
   {
     "id": "masked_surgeon",
@@ -18218,10 +15638,6 @@
     "name": "Anton Petrov"
   },
   {
-    "id": "xiao_chen",
-    "name": "Xiao Chen"
-  },
-  {
     "id": "ellen_king",
     "name": "Ellen King"
   },
@@ -18394,10 +15810,6 @@
     "name": "Kirk Vogel"
   },
   {
-    "id": "ex_hydra_follower",
-    "name": "Ex-Hydra Follower"
-  },
-  {
     "id": "mayan",
     "name": "Mayan"
   },
@@ -18475,10 +15887,6 @@
     "name": "Gabriel Reyes"
   },
   {
-    "id": "airman_richardson",
-    "name": "Airman Richardson"
-  },
-  {
     "id": "motel_clerk",
     "name": "Motel Clerk"
   },
@@ -18489,14 +15897,6 @@
   {
     "id": "agent_prince",
     "name": "Agent Prince"
-  },
-  {
-    "id": "felix",
-    "name": "Felix"
-  },
-  {
-    "id": "blondie",
-    "name": "Blondie"
   },
   {
     "id": "skinhead",
@@ -18535,10 +15935,6 @@
     "name": "Briggs"
   },
   {
-    "id": "pistol_punk",
-    "name": "Pistol Punk"
-  },
-  {
     "id": "slugger_punk",
     "name": "Slugger Punk"
   },
@@ -18561,10 +15957,6 @@
   {
     "id": "watchdog",
     "name": "Watchdog"
-  },
-  {
-    "id": "elliot",
-    "name": "Elliot"
   },
   {
     "id": "santino_noguera",
@@ -18605,10 +15997,6 @@
   {
     "id": "tac_team_leader",
     "name": "TAC Team Leader"
-  },
-  {
-    "id": "peng",
-    "name": "Peng"
   },
   {
     "id": "sunjna_nadeer",
@@ -18659,10 +16047,6 @@
     "name": "Agent Slate"
   },
   {
-    "id": "chris_adler",
-    "name": "Chris Adler"
-  },
-  {
     "id": "hope_mackenzie",
     "name": "Hope Mackenzie"
   },
@@ -18675,14 +16059,6 @@
     "name": "Hydra Special Agent"
   },
   {
-    "id": "serious_man",
-    "name": "Serious Man"
-  },
-  {
-    "id": "hydra_gate_guard",
-    "name": "Hydra Gate Guard"
-  },
-  {
     "id": "agent_moore",
     "name": "Agent Moore"
   },
@@ -18693,10 +16069,6 @@
   {
     "id": "woman_with_glasses",
     "name": "Woman with Glasses"
-  },
-  {
-    "id": "hope_s_friend",
-    "name": "Hope's Friend"
   },
   {
     "id": "gedrick",
@@ -18939,10 +16311,6 @@
     "name": "Mouse"
   },
   {
-    "id": "comms_agent",
-    "name": "Comms Agent"
-  },
-  {
     "id": "12_year_old_robin",
     "name": "12-Year-Old Robin"
   },
@@ -18953,10 +16321,6 @@
   {
     "id": "doyle",
     "name": "Doyle"
-  },
-  {
-    "id": "kree_doctor",
-    "name": "Kree Doctor"
   },
   {
     "id": "confederacy_leader_joqo",
@@ -19255,20 +16619,12 @@
     "name": "Patrolman Fischer"
   },
   {
-    "id": "salty_waitress",
-    "name": "Salty Waitress"
-  },
-  {
     "id": "alya",
     "name": "Alya"
   },
   {
     "id": "barb",
     "name": "Barb"
-  },
-  {
-    "id": "genesis",
-    "name": "Genesis"
   },
   {
     "id": "blake_tower",
@@ -19503,10 +16859,6 @@
     "name": "Lead Dealer Gosnell"
   },
   {
-    "id": "chaney",
-    "name": "Chaney"
-  },
-  {
     "id": "speed",
     "name": "Speed"
   },
@@ -19521,10 +16873,6 @@
   {
     "id": "vain_thug",
     "name": "Vain Thug"
-  },
-  {
-    "id": "ms_jacinto",
-    "name": "Ms. Jacinto"
   },
   {
     "id": "benjamin_donovan",
@@ -19579,36 +16927,12 @@
     "name": "Old Albanian Woman"
   },
   {
-    "id": "albanian_mob_boss",
-    "name": "Albanian Mob Boss"
-  },
-  {
     "id": "dr_myman",
     "name": "Dr. Myman"
   },
   {
     "id": "lily_ellison",
     "name": "Lily Ellison"
-  },
-  {
-    "id": "jason_ellison",
-    "name": "Jason Ellison"
-  },
-  {
-    "id": "agent_mockta",
-    "name": "Agent Mockta"
-  },
-  {
-    "id": "arlene",
-    "name": "Arlene"
-  },
-  {
-    "id": "vexed_cop",
-    "name": "Vexed Cop"
-  },
-  {
-    "id": "wealthy_guest",
-    "name": "Wealthy Guest"
   },
   {
     "id": "hotel_staffer",
@@ -19627,44 +16951,12 @@
     "name": "FDIC Field Supervisor Tanya Mills"
   },
   {
-    "id": "front_guard",
-    "name": "Front Guard"
-  },
-  {
-    "id": "entrance_guard",
-    "name": "Entrance Guard"
-  },
-  {
-    "id": "albanian_inmate",
-    "name": "Albanian Inmate"
-  },
-  {
-    "id": "spying_inmate",
-    "name": "Spying Inmate"
-  },
-  {
-    "id": "albanian_guard",
-    "name": "Albanian Guard"
-  },
-  {
-    "id": "rowdy_officer",
-    "name": "Rowdy Officer"
-  },
-  {
-    "id": "lanky_thug",
-    "name": "Lanky Thug"
-  },
-  {
     "id": "aunt_jeanie_nelson",
     "name": "Aunt Jeanie Nelson"
   },
   {
     "id": "dr_eileen_mercer",
     "name": "Dr. Eileen Mercer"
-  },
-  {
-    "id": "teenage_dex",
-    "name": "Teenage Dex"
   },
   {
     "id": "coach_bradley",
@@ -19691,20 +16983,8 @@
     "name": "Jasper Evans"
   },
   {
-    "id": "elton_evans",
-    "name": "Elton Evans"
-  },
-  {
     "id": "old_lady_evans",
     "name": "Old Lady Evans"
-  },
-  {
-    "id": "female_security_guard",
-    "name": "Female Security Guard"
-  },
-  {
-    "id": "betsy_beatty",
-    "name": "Betsy Beatty"
   },
   {
     "id": "saanvi_nadeem",
@@ -19715,16 +16995,8 @@
     "name": "Warden Riggle"
   },
   {
-    "id": "parolee",
-    "name": "Parolee"
-  },
-  {
     "id": "andrea_morales",
     "name": "Andrea Morales"
-  },
-  {
-    "id": "uncle_timmy_nelson",
-    "name": "Uncle Timmy Nelson"
   },
   {
     "id": "mr_gerlach",
@@ -19743,10 +17015,6 @@
     "name": "Tall Painter"
   },
   {
-    "id": "short_painter",
-    "name": "Short Painter"
-  },
-  {
     "id": "novitiate_maggie",
     "name": "Novitiate Maggie"
   },
@@ -19755,24 +17023,8 @@
     "name": "Novitiate Ingrid"
   },
   {
-    "id": "novitiate_ellen",
-    "name": "Novitiate Ellen"
-  },
-  {
     "id": "everett_starr",
     "name": "Everett Starr"
-  },
-  {
-    "id": "sophia_carter",
-    "name": "Sophia Carter"
-  },
-  {
-    "id": "allison_hattley",
-    "name": "Allison Hattley"
-  },
-  {
-    "id": "fight_referee",
-    "name": "Fight Referee"
   },
   {
     "id": "nelson_niece",
@@ -19795,10 +17047,6 @@
     "name": "Chief Bernie"
   },
   {
-    "id": "sweatshirt_student",
-    "name": "Sweatshirt Student"
-  },
-  {
     "id": "esther_falb",
     "name": "Esther Falb"
   },
@@ -19811,16 +17059,8 @@
     "name": "Agent Winn"
   },
   {
-    "id": "officer_minelli",
-    "name": "Officer Minelli"
-  },
-  {
     "id": "nypd_captain_strieber",
     "name": "NYPD Captain Strieber"
-  },
-  {
-    "id": "nypd_esu_leader",
-    "name": "NYPD ESU Leader"
   },
   {
     "id": "nypd_crime_scene_tech",
@@ -19903,16 +17143,8 @@
     "name": "Agent Markham"
   },
   {
-    "id": "cardinal",
-    "name": "Cardinal"
-  },
-  {
     "id": "dr_o",
     "name": "Dr. O"
-  },
-  {
-    "id": "band_leader",
-    "name": "Band Leader"
   },
   {
     "id": "nurse_oscar",
@@ -19984,24 +17216,8 @@
     "name": "Mavis"
   },
   {
-    "id": "rafi",
-    "name": "Rafi"
-  },
-  {
-    "id": "ash",
-    "name": "Ash"
-  },
-  {
-    "id": "evan",
-    "name": "Evan"
-  },
-  {
     "id": "nutty_woman",
     "name": "Nutty Woman"
-  },
-  {
-    "id": "teary_eyed_woman",
-    "name": "Teary-Eyed Woman"
   },
   {
     "id": "track_suited_client",
@@ -20012,24 +17228,12 @@
     "name": "Marina"
   },
   {
-    "id": "groom",
-    "name": "Groom"
-  },
-  {
-    "id": "woman_in_robe",
-    "name": "Woman in Robe"
-  },
-  {
     "id": "detective_ruth_sunday",
     "name": "Detective Ruth Sunday"
   },
   {
     "id": "maximilian_max_tatum",
     "name": "Maximilian \"Max\" Tatum"
-  },
-  {
-    "id": "makayla",
-    "name": "Makayla"
   },
   {
     "id": "sheena",
@@ -20072,10 +17276,6 @@
     "name": "Ex-Military Woman"
   },
   {
-    "id": "sulky_teenager",
-    "name": "Sulky Teenager"
-  },
-  {
     "id": "nick",
     "name": "Nick"
   },
@@ -20104,20 +17304,8 @@
     "name": "Abuela"
   },
   {
-    "id": "sophie",
-    "name": "Sophie"
-  },
-  {
     "id": "justis_ambrose",
     "name": "Justis Ambrose"
-  },
-  {
-    "id": "jewelry_store_owner",
-    "name": "Jewelry Store Owner"
-  },
-  {
-    "id": "nichelle",
-    "name": "Nichelle"
   },
   {
     "id": "eric_ambrose",
@@ -20168,10 +17356,6 @@
     "name": "First A.D."
   },
   {
-    "id": "make_up_guy",
-    "name": "Make-Up Guy"
-  },
-  {
     "id": "francine",
     "name": "Francine"
   },
@@ -20184,28 +17368,12 @@
     "name": "Male Nurse"
   },
   {
-    "id": "teenage_son",
-    "name": "Teenage Son"
-  },
-  {
     "id": "trudy",
     "name": "Trudy"
   },
   {
-    "id": "swat_commander",
-    "name": "SWAT Commander"
-  },
-  {
     "id": "crack_addict",
     "name": "Crack Addict"
-  },
-  {
-    "id": "yogi",
-    "name": "Yogi"
-  },
-  {
-    "id": "tweedy_driver",
-    "name": "Tweedy Driver"
   },
   {
     "id": "undercover_cop",
@@ -20222,10 +17390,6 @@
   {
     "id": "fdny_paramedic",
     "name": "FDNY Paramedic"
-  },
-  {
-    "id": "amber",
-    "name": "Amber"
   },
   {
     "id": "dorothy_walker",
@@ -20264,10 +17428,6 @@
     "name": "Dr. Irene Bickell"
   },
   {
-    "id": "ana_silva",
-    "name": "Ana Silva"
-  },
-  {
     "id": "reid_pearson",
     "name": "Reid Pearson"
   },
@@ -20296,28 +17456,8 @@
     "name": "Peter Lyonne"
   },
   {
-    "id": "surfer",
-    "name": "Surfer"
-  },
-  {
-    "id": "screaming_child",
-    "name": "Screaming Child"
-  },
-  {
-    "id": "adrian",
-    "name": "Adrian"
-  },
-  {
-    "id": "process_server",
-    "name": "Process Server"
-  },
-  {
     "id": "clothing_rep",
     "name": "Clothing Rep"
-  },
-  {
-    "id": "andrew_brandt",
-    "name": "Andrew Brandt"
   },
   {
     "id": "doctor_purks",
@@ -20334,14 +17474,6 @@
   {
     "id": "dwayne_blaskowski",
     "name": "Dwayne Blaskowski"
-  },
-  {
-    "id": "thomas_blaskowski",
-    "name": "Thomas Blaskowski"
-  },
-  {
-    "id": "todd_white",
-    "name": "Todd White"
   },
   {
     "id": "reyna_pincer",
@@ -20376,10 +17508,6 @@
     "name": "Uniform Cop"
   },
   {
-    "id": "female_prostitute",
-    "name": "Female Prostitute"
-  },
-  {
     "id": "male_prostitute",
     "name": "Male Prostitute"
   },
@@ -20396,44 +17524,12 @@
     "name": "News Photographer"
   },
   {
-    "id": "elderly_uni",
-    "name": "Elderly Uni"
-  },
-  {
-    "id": "joby",
-    "name": "Joby"
-  },
-  {
-    "id": "mona_lee",
-    "name": "Mona Lee"
-  },
-  {
-    "id": "adoption_counselor",
-    "name": "Adoption Counselor"
-  },
-  {
-    "id": "receptionist_pavel",
-    "name": "Receptionist Pavel"
-  },
-  {
-    "id": "camerawoman",
-    "name": "Camerawoman"
-  },
-  {
-    "id": "staring_passerby",
-    "name": "Staring Passerby"
-  },
-  {
     "id": "detective_defford",
     "name": "Detective Defford"
   },
   {
     "id": "former_actress",
     "name": "Former Actress"
-  },
-  {
-    "id": "divorcee",
-    "name": "Divorcee"
   },
   {
     "id": "stage_dad",
@@ -20460,16 +17556,8 @@
     "name": "Officer Pickett"
   },
   {
-    "id": "police_officer_at_hospital",
-    "name": "Police Officer at Hospital"
-  },
-  {
     "id": "stage_mom",
     "name": "Stage Mom"
-  },
-  {
-    "id": "scary_man",
-    "name": "Scary Man"
   },
   {
     "id": "detective_imada",
@@ -20508,28 +17596,12 @@
     "name": "Nora Patseras"
   },
   {
-    "id": "male_traumatized_witness",
-    "name": "Male Traumatized Witness"
-  },
-  {
-    "id": "female_attorney",
-    "name": "Female Attorney"
-  },
-  {
     "id": "male_lookie_loo",
     "name": "Male Lookie-Loo"
   },
   {
-    "id": "nypd_court_officer",
-    "name": "NYPD Court Officer"
-  },
-  {
     "id": "mitch_yasdan",
     "name": "Mitch Yasdan"
-  },
-  {
-    "id": "devlin_hoskins",
-    "name": "Devlin Hoskins"
   },
   {
     "id": "miles",
@@ -20620,32 +17692,12 @@
     "name": "Arturo 'El Rey' Gomez III"
   },
   {
-    "id": "nigel_garrison",
-    "name": "Nigel Garrison"
-  },
-  {
-    "id": "joey_ross",
-    "name": "Joey Ross"
-  },
-  {
-    "id": "corner_kid",
-    "name": "Corner Kid"
-  },
-  {
     "id": "tiburon_one",
     "name": "Tiburon One"
   },
   {
-    "id": "donald_harrison",
-    "name": "Donald Harrison"
-  },
-  {
     "id": "drea_powell",
     "name": "Drea Powell"
-  },
-  {
-    "id": "joi",
-    "name": "Joi"
   },
   {
     "id": "d_nice",
@@ -20658,10 +17710,6 @@
   {
     "id": "elderly_neighbor",
     "name": "Elderly Neighbor"
-  },
-  {
-    "id": "skinny_grunt",
-    "name": "Skinny Grunt"
   },
   {
     "id": "black_shirt",
@@ -20680,14 +17728,6 @@
     "name": "Michael Smith"
   },
   {
-    "id": "todd_bowles",
-    "name": "Todd Bowles"
-  },
-  {
-    "id": "dj_mister_cee",
-    "name": "DJ Mister Cee"
-  },
-  {
     "id": "gary_clark_jr",
     "name": "Gary Clark Jr."
   },
@@ -20700,28 +17740,12 @@
     "name": "Mark Higgins"
   },
   {
-    "id": "c_j_powell",
-    "name": "C.J. Powell"
-  },
-  {
     "id": "mortimer_mr_fish_norris",
     "name": "Mortimer 'Mr. Fish' Norris"
   },
   {
-    "id": "geoffrey_canada",
-    "name": "Geoffrey Canada"
-  },
-  {
-    "id": "alexander_smalls",
-    "name": "Alexander Smalls"
-  },
-  {
     "id": "esperanza_spalding",
     "name": "Esperanza Spalding"
-  },
-  {
-    "id": "gideon_shaw",
-    "name": "Gideon Shaw"
   },
   {
     "id": "jerome",
@@ -20748,24 +17772,12 @@
     "name": "Yardie"
   },
   {
-    "id": "chris_murray",
-    "name": "Chris Murray"
-  },
-  {
     "id": "john_epps",
     "name": "John Epps"
   },
   {
     "id": "cara",
     "name": "Cara"
-  },
-  {
-    "id": "partier",
-    "name": "Partier"
-  },
-  {
-    "id": "technician_steve",
-    "name": "Technician Steve"
   },
   {
     "id": "ghostface_killah",
@@ -20782,14 +17794,6 @@
   {
     "id": "brendan",
     "name": "Brendan"
-  },
-  {
-    "id": "dapper_dan",
-    "name": "Dapper Dan"
-  },
-  {
-    "id": "etta_lucas",
-    "name": "Etta Lucas"
   },
   {
     "id": "stephen_marley",
@@ -20812,10 +17816,6 @@
     "name": "Gypsy Cab Styler"
   },
   {
-    "id": "patrol_cop",
-    "name": "Patrol Cop"
-  },
-  {
     "id": "goon_one",
     "name": "Goon One"
   },
@@ -20828,20 +17828,12 @@
     "name": "Torre"
   },
   {
-    "id": "young_botanist",
-    "name": "Young Botanist"
-  },
-  {
     "id": "faith_evans",
     "name": "Faith Evans"
   },
   {
     "id": "jadakiss",
     "name": "Jadakiss"
-  },
-  {
-    "id": "upscale_club_patron",
-    "name": "Upscale Club Patron"
   },
   {
     "id": "mama_mabel_stokes",
@@ -20856,56 +17848,16 @@
     "name": "Detective Tomas Ciancio"
   },
   {
-    "id": "young_mariah",
-    "name": "Young Mariah"
-  },
-  {
-    "id": "young_cornell",
-    "name": "Young Cornell"
-  },
-  {
-    "id": "younger_ben_donovan",
-    "name": "Younger Ben Donovan"
-  },
-  {
     "id": "terence_rogers",
     "name": "Terence Rogers"
-  },
-  {
-    "id": "italian_thug",
-    "name": "Italian Thug"
-  },
-  {
-    "id": "female_pastry_chef",
-    "name": "Female Pastry Chef"
   },
   {
     "id": "stephanie_aka_billie",
     "name": "Stephanie aka Billie"
   },
   {
-    "id": "stephanie_s_sister",
-    "name": "Stephanie's Sister"
-  },
-  {
-    "id": "maddah_myrie",
-    "name": "Maddah Myrie"
-  },
-  {
-    "id": "young_nigel",
-    "name": "Young Nigel"
-  },
-  {
-    "id": "young_sheldon",
-    "name": "Young Sheldon"
-  },
-  {
     "id": "patricia_wilson",
     "name": "Patricia Wilson"
-  },
-  {
-    "id": "lonnie_wilson",
-    "name": "Lonnie Wilson"
   },
   {
     "id": "aisha_axton",
@@ -20914,22 +17866,6 @@
   {
     "id": "janis",
     "name": "Janis"
-  },
-  {
-    "id": "tisha",
-    "name": "Tisha"
-  },
-  {
-    "id": "kiki",
-    "name": "Kiki"
-  },
-  {
-    "id": "hatchet_man",
-    "name": "Hatchet Man"
-  },
-  {
-    "id": "nervous_guard",
-    "name": "Nervous Guard"
   },
   {
     "id": "krs_one",
@@ -20942,10 +17878,6 @@
   {
     "id": "kalinda_porter",
     "name": "Kalinda Porter"
-  },
-  {
-    "id": "judge_amanda_garmon",
-    "name": "Judge Amanda Garmon"
   },
   {
     "id": "joel_spurlock",
@@ -20964,24 +17896,12 @@
     "name": "Jamaican Woman"
   },
   {
-    "id": "black_female_inmate",
-    "name": "Black Female Inmate"
-  },
-  {
     "id": "older_italian_female",
     "name": "Older Italian Female"
   },
   {
     "id": "larry",
     "name": "Larry"
-  },
-  {
-    "id": "a_u_s_a_colin_dunbar",
-    "name": "A.U.S.A. Colin Dunbar"
-  },
-  {
-    "id": "italian_goon",
-    "name": "Italian Goon"
   },
   {
     "id": "goon_three",
@@ -20996,10 +17916,6 @@
     "name": "Rakim"
   },
   {
-    "id": "adrian_younge",
-    "name": "Adrian Younge"
-  },
-  {
     "id": "ali_shaheed_muhammad",
     "name": "Ali Shaheed Muhammad"
   },
@@ -21008,16 +17924,8 @@
     "name": "Mob"
   },
   {
-    "id": "harlem_precinct_detective",
-    "name": "Harlem Precinct Detective"
-  },
-  {
     "id": "mary_walker",
     "name": "Mary Walker"
-  },
-  {
-    "id": "golden_tiger",
-    "name": "Golden Tiger"
   },
   {
     "id": "captain_william_pike",
@@ -21032,20 +17940,12 @@
     "name": "Mika Prada"
   },
   {
-    "id": "spokes",
-    "name": "Spokes"
-  },
-  {
     "id": "chain",
     "name": "Chain"
   },
   {
     "id": "wiz",
     "name": "Wiz"
-  },
-  {
-    "id": "diana_tsai",
-    "name": "Diana Tsai"
   },
   {
     "id": "proprietor",
@@ -21076,10 +17976,6 @@
     "name": "Mr. Ho"
   },
   {
-    "id": "hospice_nurse",
-    "name": "Hospice Nurse"
-  },
-  {
     "id": "factory_owner",
     "name": "Factory Owner"
   },
@@ -21088,28 +17984,12 @@
     "name": "Hex"
   },
   {
-    "id": "leather_coat",
-    "name": "Leather Coat"
-  },
-  {
     "id": "henry_yip",
     "name": "Henry Yip"
   },
   {
     "id": "james_wong",
     "name": "James Wong"
-  },
-  {
-    "id": "13_year_old_danny",
-    "name": "13 Year Old Danny"
-  },
-  {
-    "id": "12_year_old_danny",
-    "name": "12 Year Old Danny"
-  },
-  {
-    "id": "security_chief_liu",
-    "name": "Security Chief Liu"
   },
   {
     "id": "13_year_old_davos",
@@ -21132,10 +18012,6 @@
     "name": "Crank"
   },
   {
-    "id": "frank_choi",
-    "name": "Frank Choi"
-  },
-  {
     "id": "torx",
     "name": "Torx"
   },
@@ -21148,10 +18024,6 @@
     "name": "Avalon"
   },
   {
-    "id": "d_k",
-    "name": "D.K."
-  },
-  {
     "id": "chen_wu",
     "name": "Chen Wu"
   },
@@ -21162,14 +18034,6 @@
   {
     "id": "shady_guy",
     "name": "Shady Guy"
-  },
-  {
-    "id": "massive_dude",
-    "name": "Massive Dude"
-  },
-  {
-    "id": "ryhno",
-    "name": "Ryhno"
   },
   {
     "id": "john_pilgrim",
@@ -21200,10 +18064,6 @@
     "name": "David Schultz"
   },
   {
-    "id": "lemuel_pilgrim",
-    "name": "Lemuel Pilgrim"
-  },
-  {
     "id": "rex",
     "name": "Rex"
   },
@@ -21232,40 +18092,12 @@
     "name": "Beth Quinn"
   },
   {
-    "id": "sergei_konchevsky",
-    "name": "Sergei Konchevsky"
-  },
-  {
-    "id": "ringo",
-    "name": "Ringo"
-  },
-  {
     "id": "maid",
     "name": "Maid"
   },
   {
-    "id": "woman_in_bar",
-    "name": "Woman in Bar"
-  },
-  {
     "id": "shooter_jennings",
     "name": "Shooter Jennings"
-  },
-  {
-    "id": "theo_a_kamp",
-    "name": "Theo A. Kamp"
-  },
-  {
-    "id": "james_douglass",
-    "name": "James Douglass"
-  },
-  {
-    "id": "john_f_schreffler_jr",
-    "name": "John F. Schreffler Jr."
-  },
-  {
-    "id": "aubrey_richmond",
-    "name": "Aubrey Richmond"
   },
   {
     "id": "lieutenant_ferrara",
@@ -21278,10 +18110,6 @@
   {
     "id": "deputy_ken_ogden",
     "name": "Deputy Ken Ogden"
-  },
-  {
-    "id": "deputy_murphy",
-    "name": "Deputy Murphy"
   },
   {
     "id": "deputy_dobbs",
@@ -21320,10 +18148,6 @@
     "name": "Nikolai Poloznev"
   },
   {
-    "id": "clive",
-    "name": "Clive"
-  },
-  {
     "id": "veteran",
     "name": "Veteran"
   },
@@ -21356,24 +18180,8 @@
     "name": "Bobby"
   },
   {
-    "id": "moke",
-    "name": "Moke"
-  },
-  {
-    "id": "christopher",
-    "name": "Christopher"
-  },
-  {
-    "id": "denny",
-    "name": "Denny"
-  },
-  {
     "id": "shantel",
     "name": "Shantel"
-  },
-  {
-    "id": "lanie",
-    "name": "Lanie"
   },
   {
     "id": "rebecca_pilgrim",
@@ -21390,14 +18198,6 @@
   {
     "id": "esu_cop",
     "name": "ESU Cop"
-  },
-  {
-    "id": "hooker",
-    "name": "Hooker"
-  },
-  {
-    "id": "young_krista",
-    "name": "Young Krista"
   },
   {
     "id": "jose",
@@ -21504,10 +18304,6 @@
     "name": "Susan Ellerh"
   },
   {
-    "id": "jules",
-    "name": "Jules"
-  },
-  {
     "id": "londell_kendricks",
     "name": "Londell Kendricks"
   },
@@ -21534,10 +18330,6 @@
   {
     "id": "tokiko_minoru",
     "name": "Tokiko Minoru"
-  },
-  {
-    "id": "judith_minoru",
-    "name": "Judith Minoru"
   },
   {
     "id": "max",
@@ -21588,20 +18380,12 @@
     "name": "Morgan le Fay"
   },
   {
-    "id": "brianna",
-    "name": "Brianna"
-  },
-  {
     "id": "andre_deschaine",
     "name": "Andre Deschaine"
   },
   {
     "id": "solomon",
     "name": "Solomon"
-  },
-  {
-    "id": "state_senator_asa_henderson",
-    "name": "State Senator Asa Henderson"
   },
   {
     "id": "brett_latour",
@@ -21624,28 +18408,12 @@
     "name": "Sgt. Paulson"
   },
   {
-    "id": "board_member_i",
-    "name": "Board Member I"
-  },
-  {
-    "id": "board_member_douglass",
-    "name": "Board Member Douglass"
-  },
-  {
     "id": "board_member_reed",
     "name": "Board Member Reed"
   },
   {
     "id": "officer_bradford",
     "name": "Officer Bradford"
-  },
-  {
-    "id": "gang_member",
-    "name": "Gang Member"
-  },
-  {
-    "id": "uptown_block_king",
-    "name": "Uptown Block King"
   },
   {
     "id": "meathead",
@@ -21656,10 +18424,6 @@
     "name": "Del"
   },
   {
-    "id": "glen",
-    "name": "Glen"
-  },
-  {
     "id": "baron_samedi",
     "name": "Baron Samedi"
   },
@@ -21668,28 +18432,12 @@
     "name": "SUV Guy"
   },
   {
-    "id": "officer_newman",
-    "name": "Officer Newman"
-  },
-  {
-    "id": "money_hustle_leader",
-    "name": "Money Hustle Leader"
-  },
-  {
     "id": "patrolman",
     "name": "Patrolman"
   },
   {
     "id": "uptown_block_leader",
     "name": "Uptown Block Leader"
-  },
-  {
-    "id": "jazz_singer",
-    "name": "Jazz Singer"
-  },
-  {
-    "id": "aliza",
-    "name": "Aliza"
   },
   {
     "id": "henchman",
@@ -21732,16 +18480,8 @@
     "name": "Defense Attorney"
   },
   {
-    "id": "aaron_s_dad",
-    "name": "Aaron's Dad"
-  },
-  {
     "id": "city_worker",
     "name": "City Worker"
-  },
-  {
-    "id": "city_clerk",
-    "name": "City Clerk"
   },
   {
     "id": "delores",
@@ -21750,10 +18490,6 @@
   {
     "id": "architect",
     "name": "Architect"
-  },
-  {
-    "id": "restaurant_owner_s_wife",
-    "name": "Restaurant Owner's Wife"
   },
   {
     "id": "mr_zhang",
@@ -21852,10 +18588,6 @@
     "name": "Tua"
   },
   {
-    "id": "rebel_leader",
-    "name": "Rebel Leader"
-  },
-  {
     "id": "eldrac",
     "name": "Eldrac"
   },
@@ -21916,20 +18648,8 @@
     "name": "Queen Rynda"
   },
   {
-    "id": "outspoken_inhuman",
-    "name": "Outspoken Inhuman"
-  },
-  {
-    "id": "holo",
-    "name": "Holo"
-  },
-  {
     "id": "cowboy",
     "name": "Cowboy"
-  },
-  {
-    "id": "sammy",
-    "name": "Sammy"
   },
   {
     "id": "locus",
@@ -21958,10 +18678,6 @@
   {
     "id": "triton_mander_azur",
     "name": "Triton Mander-Azur"
-  },
-  {
-    "id": "council_member",
-    "name": "Council Member"
   },
   {
     "id": "daimon_helstrom",
@@ -22008,10 +18724,6 @@
     "name": "Alex Tilden"
   },
   {
-    "id": "auction_clerk",
-    "name": "Auction Clerk"
-  },
-  {
     "id": "wait_staff",
     "name": "Wait Staff"
   },
@@ -22049,14 +18761,6 @@
     "id": "emaciated_woman",
     "name": "Emaciated Woman",
     "aka": "Yessenia Flores"
-  },
-  {
-    "id": "naren",
-    "name": "Naren"
-  },
-  {
-    "id": "jeff",
-    "name": "Jeff"
   },
   {
     "id": "tanya",
@@ -22228,20 +18932,12 @@
     "name": "Len Sirkes"
   },
   {
-    "id": "antoine",
-    "name": "Antoine"
-  },
-  {
     "id": "charles_wallace",
     "name": "Charles Wallace"
   },
   {
     "id": "brian_jones",
     "name": "Brian Jones"
-  },
-  {
-    "id": "phillip_jones",
-    "name": "Phillip Jones"
   },
   {
     "id": "albert_thompson",
@@ -22268,10 +18964,6 @@
     "name": "Mei"
   },
   {
-    "id": "raj",
-    "name": "Raj"
-  },
-  {
     "id": "very_large_man",
     "name": "Very Large Man"
   },
@@ -22280,20 +18972,12 @@
     "name": "Doctor David Kurata"
   },
   {
-    "id": "yuliana",
-    "name": "Yuliana"
-  },
-  {
     "id": "polish_mechanic",
     "name": "Polish Mechanic"
   },
   {
     "id": "stocky_guy",
     "name": "Stocky Guy"
-  },
-  {
-    "id": "jack_denton",
-    "name": "Jack Denton"
   },
   {
     "id": "rugby",
@@ -22337,32 +19021,8 @@
     "name": "Sissy Garcia"
   },
   {
-    "id": "business_woman",
-    "name": "Business Woman"
-  },
-  {
-    "id": "tweaky",
-    "name": "Tweaky"
-  },
-  {
     "id": "serena",
     "name": "Serena"
-  },
-  {
-    "id": "prison_nurse",
-    "name": "Prison Nurse"
-  },
-  {
-    "id": "pissed_off_mom",
-    "name": "Pissed Off Mom"
-  },
-  {
-    "id": "bratty_girl",
-    "name": "Bratty Girl"
-  },
-  {
-    "id": "upset_woman",
-    "name": "Upset Woman"
   },
   {
     "id": "mrs_elizabeth_de_luca",
@@ -22371,10 +19031,6 @@
   {
     "id": "chuck",
     "name": "Chuck"
-  },
-  {
-    "id": "alva_rivera",
-    "name": "Alva Rivera"
   },
   {
     "id": "laurent_bouchard",
@@ -22393,36 +19049,12 @@
     "name": "Wendy's Lawyer"
   },
   {
-    "id": "hostage_negotiator",
-    "name": "Hostage Negotiator"
-  },
-  {
-    "id": "8_year_old_girl",
-    "name": "8 Year Old Girl"
-  },
-  {
-    "id": "young_latina_girl",
-    "name": "Young Latina Girl"
-  },
-  {
-    "id": "young_asian_boy",
-    "name": "Young Asian Boy"
-  },
-  {
-    "id": "young_caucasian_girl",
-    "name": "Young Caucasian Girl"
-  },
-  {
     "id": "mcmanus",
     "name": "McManus"
   },
   {
     "id": "male_emt",
     "name": "Male EMT"
-  },
-  {
-    "id": "female_jogger",
-    "name": "Female Jogger"
   },
   {
     "id": "old_male_dog_owner",
@@ -22449,10 +19081,6 @@
     "name": "Punk Kid"
   },
   {
-    "id": "bunny_wiles",
-    "name": "Bunny Wiles"
-  },
-  {
     "id": "frank_levin",
     "name": "Frank Levin"
   },
@@ -22463,14 +19091,6 @@
   {
     "id": "nurse_chung",
     "name": "Nurse Chung"
-  },
-  {
-    "id": "portuguese_son",
-    "name": "Portuguese Son"
-  },
-  {
-    "id": "nose_job_girl",
-    "name": "Nose Job Girl"
   },
   {
     "id": "fedex_driver",
@@ -22493,20 +19113,12 @@
     "name": "Dr. Noah Burstein"
   },
   {
-    "id": "nypd_police_officer",
-    "name": "NYPD Police Officer"
-  },
-  {
     "id": "megan_mclaren",
     "name": "Megan McLaren"
   },
   {
     "id": "raphael_saadiq",
     "name": "Raphael Saadiq"
-  },
-  {
-    "id": "lip_syncer",
-    "name": "Lip Syncer"
   },
   {
     "id": "shameek_smith",
@@ -22531,10 +19143,6 @@
   {
     "id": "chauncey",
     "name": "Chauncey"
-  },
-  {
-    "id": "mamba",
-    "name": "Mamba"
   },
   {
     "id": "domingo_colon",
@@ -22569,10 +19177,6 @@
     "name": "Keely"
   },
   {
-    "id": "video_tech",
-    "name": "Video Tech"
-  },
-  {
     "id": "firefighter",
     "name": "Firefighter"
   },
@@ -22583,18 +19187,6 @@
   {
     "id": "young_adult_cottonmouth",
     "name": "Young Adult Cottonmouth"
-  },
-  {
-    "id": "young_pop",
-    "name": "Young Pop"
-  },
-  {
-    "id": "young_adult_pop",
-    "name": "Young Adult Pop"
-  },
-  {
-    "id": "darrell_mitchell",
-    "name": "Darrell Mitchell"
   },
   {
     "id": "koko",
@@ -22613,20 +19205,12 @@
     "name": "Jidenna"
   },
   {
-    "id": "diontey",
-    "name": "Diontey"
-  },
-  {
     "id": "c_money",
     "name": "C_Money"
   },
   {
     "id": "eric_fraser",
     "name": "Eric Fraser"
-  },
-  {
-    "id": "port_security_officer",
-    "name": "Port Security Officer"
   },
   {
     "id": "mama_mabel",
@@ -22665,24 +19249,12 @@
     "name": "Juan Carlos"
   },
   {
-    "id": "garfield_fleming",
-    "name": "Garfield Fleming"
-  },
-  {
-    "id": "john_g_johnson",
-    "name": "John G. Johnson"
-  },
-  {
     "id": "dana_stryker",
     "name": "Dana Stryker"
   },
   {
     "id": "detective_dorsey",
     "name": "Detective Dorsey"
-  },
-  {
-    "id": "officer_jackie_albini",
-    "name": "Officer Jackie Albini"
   },
   {
     "id": "reverend_john_pope",
@@ -22695,10 +19267,6 @@
   {
     "id": "male_uniformed_officer",
     "name": "Male Uniformed Officer"
-  },
-  {
-    "id": "angry_teen",
-    "name": "Angry Teen"
   },
   {
     "id": "damon_boone",
@@ -22723,10 +19291,6 @@
   {
     "id": "heather_b",
     "name": "Heather B."
-  },
-  {
-    "id": "ricardo",
-    "name": "Ricardo"
   },
   {
     "id": "candace",
@@ -22777,10 +19341,6 @@
     "name": "Sharon Jones"
   },
   {
-    "id": "william_hart",
-    "name": "William Hart"
-  },
-  {
     "id": "sway_calloway",
     "name": "Sway Calloway"
   },
@@ -22817,10 +19377,6 @@
     "name": "Dapper Dog Walker"
   },
   {
-    "id": "room_service_waiter",
-    "name": "Room Service Waiter"
-  },
-  {
     "id": "extremis_soldier",
     "name": "Extremis Soldier"
   },
@@ -22855,5 +19411,22 @@
   {
     "id": "throne_room_courtier",
     "name": "Throne Room Courtier"
+  },
+  {
+    "id": "norrin_radd",
+    "name": "Norrin Radd",
+    "aka": "Silver Surfer"
+  },
+  {
+    "id": "agent_fox",
+    "name": "Agent Fox"
+  },
+  {
+    "id": "francisco",
+    "name": "Francisco"
+  },
+  {
+    "id": "lola",
+    "name": "Lola"
   }
 ]

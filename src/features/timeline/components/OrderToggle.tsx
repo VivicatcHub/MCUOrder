@@ -1,4 +1,4 @@
-import { CalendarDays, History } from "lucide-react";
+import { CalendarDays, History, Newspaper, Users } from "lucide-react";
 import type { OrderMode } from "@/domain/entities/title";
 import { cn } from "@/shared/lib/utils";
 import { FilterField } from "@/features/spotlight/components/FilterField";
@@ -25,6 +25,18 @@ const ORDERS: {
     label: "Release",
     hint: "In the order it came out",
     Icon: CalendarDays,
+  },
+  {
+    value: "critics",
+    label: "Critics",
+    hint: "Best reviewed first",
+    Icon: Newspaper,
+  },
+  {
+    value: "audience",
+    label: "Audience",
+    hint: "Best liked first",
+    Icon: Users,
   },
 ];
 

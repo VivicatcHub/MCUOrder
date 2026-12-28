@@ -1,11 +1,35 @@
-import { compareOptionalDates } from "../entities/partial-date";
+import { compareOptionalDates } from "../entities/partial-date.ts";
+import type { RatingKind } from "../entities/rating";
 import type { OrderMode, Title } from "../entities/title";
 
+const ORDER_MODES: readonly OrderMode[] = [
+  "chronological",
+  "release",
+  "critics",
+  "audience",
+];
+
 export function isOrderMode(value: unknown): value is OrderMode {
-  return value === "chronological" || value === "release";
+  return ORDER_MODES.includes(value as OrderMode);
+}
+
+/** Whose score the order follows, or null when it follows dates. */
+export function scoreOrderOf(mode: OrderMode): RatingKind | null {
+  return mode === "critics" || mode === "audience" ? mode : null;
+}
+
+/** Best first; at the same score, the one more people rated; unscored last. */
+function compareByScore(a: Title, b: Title, kind: RatingKind): number {
+  const one = a.ratings[kind];
+  const two = b.ratings[kind];
+  if (one && two)
+    return two.score - one.score || (two.count ?? 0) - (one.count ?? 0);
+  if (one) return -1;
+  return two ? 1 : 0;
 }
 
 export function sortTitles(titles: readonly Title[], mode: OrderMode): Title[] {
+  const kind = scoreOrderOf(mode);
   const sorted = [...titles];
   sorted.sort((a, b) => {
     if (mode === "chronological") {
@@ -14,6 +38,8 @@ export function sortTitles(titles: readonly Title[], mode: OrderMode): Title[] {
       const byEnd = compareOptionalDates(a.loreEnd, b.loreEnd);
       if (byEnd !== 0) return byEnd;
     } else {
+      const byScore = kind ? compareByScore(a, b, kind) : 0;
+      if (byScore !== 0) return byScore;
       const byRelease = compareOptionalDates(a.releaseDate, b.releaseDate);
       if (byRelease !== 0) return byRelease;
     }

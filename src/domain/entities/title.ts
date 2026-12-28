@@ -1,6 +1,8 @@
 import type { PartialDate } from "./partial-date";
 import type { FilmDependency } from "./dependency";
-import { compareDates, todayPartialDate } from "./partial-date";
+import type { CharacterGroupIndex } from "./character-group";
+import type { Ratings } from "./rating";
+import { todayPartialDate } from "./partial-date.ts";
 
 export type TitleId = string;
 export type CharacterId = string;
@@ -9,7 +11,17 @@ export type FranchiseId = string;
 
 export type TitleType = "movie" | "series" | "oneshot";
 
-export type OrderMode = "chronological" | "release";
+/**
+ * Where a title that is not out yet stands:
+ * - planned: official, with a release date or at least a year;
+ * - announced: official, without a date;
+ * - abandoned: cancelled or shelved, or no longer made according to the studio
+ *   or the trade press. It carries no release date;
+ * - unknown: never confirmed by the studio, or no reliable news.
+ */
+export type ReleaseStatus = "planned" | "announced" | "abandoned" | "unknown";
+
+export type OrderMode = "chronological" | "release" | "critics" | "audience";
 
 export interface Character {
   readonly id: CharacterId;
@@ -63,6 +75,10 @@ export interface Title {
   readonly id: TitleId;
   readonly title: string;
   readonly type: TitleType;
+  /** As written in the catalog. Read it through statusOf. */
+  readonly status: ReleaseStatus | null;
+  readonly statusNote: string | null;
+  readonly statusSource: string | null;
   readonly studio: string;
 
   readonly animated: boolean;
@@ -89,6 +105,8 @@ export interface Title {
   readonly poster: string | null;
 
   readonly imdbId: string | null;
+
+  readonly ratings: Ratings;
 }
 
 export interface Catalog {
@@ -100,6 +118,7 @@ export interface Catalog {
   readonly billingOverrides: readonly BillingOverride[];
   readonly dependencies: readonly FilmDependency[];
   readonly characterPortraits: readonly CharacterPortrait[];
+  readonly characterGroups: CharacterGroupIndex;
 }
 
 export function isSeries(title: Title): title is Title & { episodes: number } {
@@ -111,7 +130,25 @@ export function isUpcoming(
   now: PartialDate = todayPartialDate(),
 ): boolean {
   if (!title.releaseDate) return true;
-  return compareDates(title.releaseDate, now) > 0;
+  // "2027" or "2027-10" says nothing before the year or the month is over.
+  const { year, month, day } = title.releaseDate;
+  return year * 10000 + (month ?? 99) * 100 + (day ?? 99) > now.sortKey;
+}
+
+/** Null once the title is out, even if the catalog still carries a status. */
+export function statusOf(
+  title: Title,
+  now: PartialDate = todayPartialDate(),
+): ReleaseStatus | null {
+  if (!isUpcoming(title, now)) return null;
+  return title.status ?? "unknown";
+}
+
+export function isAbandoned(
+  title: Title,
+  now: PartialDate = todayPartialDate(),
+): boolean {
+  return title.status === "abandoned" && isUpcoming(title, now);
 }
 
 export function totalRuntimeMinutes(title: Title): number | null {

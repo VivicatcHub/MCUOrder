@@ -15,7 +15,7 @@ interface WatchedToggleProps {
 export function WatchedToggle({ value, onChange }: WatchedToggleProps) {
   return (
     <SegmentedFilter
-      label="Status"
+      label="Watched"
       icon={<Eye className="size-3.5" />}
       value={value}
       options={WATCHED_FILTERS}

@@ -51,7 +51,7 @@ export function isSpotlit(
     matchesUniverse(title, spotlight.universe) &&
     matchesWatchedFilter(isWatched, spotlight.watched) &&
     matchesRelease(title, spotlight.release) &&
-    matchesRoadTo(title.id, roadToPrerequisites)
+    matchesRoadTo(title, roadToPrerequisites)
   );
 }
 

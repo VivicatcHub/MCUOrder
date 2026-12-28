@@ -1,5 +1,5 @@
 import type { FilmDependency } from "../entities/dependency";
-import type { TitleId } from "../entities/title";
+import { isAbandoned, type Title, type TitleId } from "../entities/title.ts";
 
 export function resolveRoadToPrerequisites(
   dependencies: readonly FilmDependency[],
@@ -11,9 +11,13 @@ export function resolveRoadToPrerequisites(
   return new Set([...dependency.prerequisites, dependency.filmId]);
 }
 
+// A list of what to watch has no place for a film that will never come out.
 export function matchesRoadTo(
-  titleId: TitleId,
+  title: Title,
   prerequisites: ReadonlySet<TitleId> | null,
 ): boolean {
-  return prerequisites === null || prerequisites.has(titleId);
+  return (
+    prerequisites === null ||
+    (prerequisites.has(title.id) && !isAbandoned(title))
+  );
 }

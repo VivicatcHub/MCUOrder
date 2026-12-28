@@ -37,6 +37,9 @@ const { flags, options } = parseArgs(process.argv.slice(2), [
   "lore-start",
   "lore-end",
   "lore-note",
+  "status",
+  "status-note",
+  "status-source",
 ]);
 
 const dryRun = flags.has("dry-run");
@@ -294,10 +297,30 @@ const posterPath = seasonRecord?.poster_path ?? record.poster_path ?? null;
 const overview = seasonRecord?.overview || record.overview || "";
 const today = new Date().toISOString().slice(0, 10);
 
+// TMDB only gives dates, so a title that is not out starts from what a date
+// says: official enough to be planned, or nothing known. Check it by hand.
+const STATUSES = ["planned", "announced", "abandoned", "unknown"];
+const isOut = Boolean(releaseDate && releaseDate <= today);
+const releaseStatus =
+  options.get("status") ?? (releaseDate ? "planned" : "unknown");
+if (!STATUSES.includes(releaseStatus))
+  fail(`--status must be one of ${STATUSES.join(", ")}`);
+
 const entry = {
   id,
   title: baseTitle,
   type: kind,
+  ...(isOut
+    ? {}
+    : {
+        status: releaseStatus,
+        ...(options.has("status-note")
+          ? { statusNote: options.get("status-note") }
+          : {}),
+        ...(options.has("status-source")
+          ? { statusSource: options.get("status-source") }
+          : {}),
+      }),
   studio,
   ...(animated ? { animated: true } : {}),
   universe,
@@ -365,8 +388,7 @@ if (dryRun) {
   if (newFranchise) writeJson(paths.franchises, franchises);
 }
 
-const status =
-  entry.releaseDate && entry.releaseDate <= today ? "released" : "upcoming";
+const status = isOut ? "released" : entry.status;
 
 console.log(
   [
@@ -375,6 +397,9 @@ console.log(
     `  ${entry.type} · ${entry.studio} · ${entry.phase} · ${entry.franchiseId} #${entry.franchiseIndex}`,
     `  ${entry.releaseDate ?? "no date"} · ${status} · ${entry.imdbId ?? "no IMDb id"} · TMDB #${entry.tmdbId}`,
     entry.poster ? "" : "  no poster on TMDB — PosterArt will draw one",
+    isOut || entry.statusSource
+      ? ""
+      : "  check the status, and give its source with statusSource",
     "",
     "next: fill in loreStart / loreEnd (TMDB does not know them)" +
       (flags.has("cast")
