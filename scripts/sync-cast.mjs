@@ -230,7 +230,7 @@ function parsePart(raw) {
 
   if (segments.length === 0) return null;
   const [name, aka] = segments;
-  if (NOT_A_PART.test(name)) return null;
+  if (NOT_A_PART.test(name) || NOT_ON_SCREEN.test(name)) return null;
 
   return {
     uncredited,
@@ -248,6 +248,10 @@ const ALWAYS_PLAYS = new Map([
   [7624, "Stan Lee"],
   [3467732, "Billy Maximoff"],
 ]);
+
+// Doubles, readers and crew TMDB lists among the cast: nobody the film shows.
+const NOT_ON_SCREEN =
+  /\b(double|reader|reference|stunt coordinator|stunt rigger|movement coach)( #?\d+)?$/i;
 
 const ambiguous = [];
 const invented = [];
@@ -413,6 +417,10 @@ for (const [index, title] of targets.entries()) {
   let addedCredits = 0;
   let addedActors = 0;
 
+  // A part already credited was checked by hand: a name alone would bring back
+  // the wrong "Vanessa", "Frank" or "Sara" next to it.
+  const credited = new Set(title.cast.map((credit) => credit.actorId));
+
   for (const credit of credits) {
     if (kept >= limit) break;
     if (title.type === "series" && credit.episodes < minEpisodes) continue;
@@ -423,6 +431,10 @@ for (const [index, title] of targets.entries()) {
       /^\s*voice of\b/i.test(credit.character)
     )
       continue;
+
+    const known =
+      actorByTmdb.get(credit.tmdbId) ?? actorByName.get(normalize(credit.name));
+    if (known && credited.has(known.id)) continue;
 
     const part = parsePart(ALWAYS_PLAYS.get(credit.tmdbId) ?? credit.character);
     if (!part) continue;

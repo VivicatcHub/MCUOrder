@@ -39,6 +39,16 @@ describe("Who plays whom", () => {
     }
   });
 
+  it("credits nobody the film does not show: doubles, readers, crew", () => {
+    for (const { id, cast } of titles)
+      for (const { characterId } of cast)
+        assert.doesNotMatch(
+          nameOf.get(characterId)!,
+          /\b(double|reader|reference|stunt coordinator|stunt rigger)$/i,
+          id,
+        );
+  });
+
   it("credits a younger or older self as the character", () => {
     const age =
       /^(young adult|younger|young|teenage|teen|toddler|little|older|old|\d+[- ]year[- ]old) (.+)$/i;

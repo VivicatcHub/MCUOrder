@@ -86,8 +86,6 @@
   { "subject": "character", "id": "tall_zealot", "weight": "secondary" },
   { "subject": "character", "id": "blonde_zealot", "weight": "secondary" },
   { "subject": "character", "id": "nurse", "weight": "secondary" },
-  { "subject": "character", "id": "carnival_hot_girl", "weight": "secondary" },
-  { "subject": "character", "id": "puppeteer", "weight": "secondary" },
   { "subject": "character", "id": "the_flaming_tuba", "weight": "secondary" },
   { "subject": "character", "id": "jimmy", "weight": "secondary" },
   { "subject": "character", "id": "richie", "weight": "secondary" },
@@ -131,11 +129,6 @@
   { "subject": "character", "id": "little_boy", "weight": "secondary" },
   { "subject": "character", "id": "bus_driver", "weight": "secondary" },
   { "subject": "character", "id": "man", "weight": "secondary" },
-  {
-    "subject": "character",
-    "id": "steve_rogers_double",
-    "weight": "secondary"
-  },
   { "subject": "character", "id": "hydra_guard", "weight": "secondary" },
   { "subject": "character", "id": "fbi_agent", "weight": "secondary" },
   { "subject": "character", "id": "security_guard", "weight": "secondary" },
@@ -161,7 +154,6 @@
   { "subject": "character", "id": "traffic_warden", "weight": "secondary" },
   { "subject": "character", "id": "history_teacher", "weight": "secondary" },
   { "subject": "character", "id": "bartender", "weight": "secondary" },
-  { "subject": "character", "id": "guatemalan_trucker", "weight": "secondary" },
   { "subject": "character", "id": "pageant_emcee", "weight": "secondary" },
   { "subject": "character", "id": "jack", "weight": "secondary" },
   {
@@ -184,5 +176,8 @@
   { "subject": "character", "id": "passerby", "weight": "secondary" },
   { "subject": "character", "id": "tap_dancer", "weight": "secondary" },
   { "subject": "character", "id": "newscaster", "weight": "supporting" },
-  { "subject": "character", "id": "reporter", "weight": "supporting" }
+  { "subject": "character", "id": "reporter", "weight": "supporting" },
+  { "subject": "character", "id": "widow", "weight": "secondary" },
+  { "subject": "character", "id": "trucker", "weight": "secondary" },
+  { "subject": "character", "id": "gang_member", "weight": "secondary" }
 ]

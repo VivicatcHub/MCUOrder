@@ -225,10 +225,6 @@
     "name": "Boat Captain"
   },
   {
-    "id": "guatemalan_trucker",
-    "name": "Guatemalan Trucker"
-  },
-  {
     "id": "apache_helicopter_pilot",
     "name": "Apache Helicopter Pilot"
   },
@@ -514,10 +510,6 @@
   {
     "id": "french_prison_guard",
     "name": "French Prison Guard"
-  },
-  {
-    "id": "pepper_s_party_guest",
-    "name": "Pepper's Party Guest"
   },
   {
     "id": "prisoner",
@@ -809,10 +801,6 @@
     "name": "Tower Keeper"
   },
   {
-    "id": "steve_rogers_double",
-    "name": "Steve Rogers Double"
-  },
-  {
     "id": "nervous_recruit",
     "name": "Nervous Recruit"
   },
@@ -927,10 +915,6 @@
   {
     "id": "uso_dancer",
     "name": "USO Dancer"
-  },
-  {
-    "id": "brooklyn_tour_guide",
-    "name": "Brooklyn Tour Guide"
   },
   {
     "id": "lab_tech",
@@ -1179,10 +1163,6 @@
   {
     "id": "josh_elliott",
     "name": "Josh Elliott"
-  },
-  {
-    "id": "megan_henderson",
-    "name": "Megan Henderson"
   },
   {
     "id": "bill_maher",
@@ -1972,10 +1952,6 @@
     "name": "Mrs. Jameson"
   },
   {
-    "id": "mrs_watson",
-    "name": "Mrs. Watson"
-  },
-  {
     "id": "passenger",
     "name": "Passenger"
   },
@@ -2076,10 +2052,6 @@
     "name": "Charity Dinner Guest"
   },
   {
-    "id": "saved_londoner",
-    "name": "Saved Londoner"
-  },
-  {
     "id": "hotel_guest",
     "name": "Hotel Guest"
   },
@@ -2122,10 +2094,6 @@
   {
     "id": "mob_guy",
     "name": "Mob Guy"
-  },
-  {
-    "id": "carnival_hot_girl",
-    "name": "Carnival Hot Girl"
   },
   {
     "id": "italian_tourist",
@@ -2607,10 +2575,6 @@
     "name": "Groot"
   },
   {
-    "id": "grandpa",
-    "name": "Grandpa"
-  },
-  {
     "id": "meredith_s_mother",
     "name": "Meredith's Mother"
   },
@@ -2624,7 +2588,7 @@
   },
   {
     "id": "officier_fitzgibbon",
-    "name": "Officier Fitzgibbon"
+    "name": "Officer Fitzgibbon"
   },
   {
     "id": "bereet",
@@ -3194,10 +3158,6 @@
     "name": "Dale (Dardevil)"
   },
   {
-    "id": "dale_loki",
-    "name": "Dale (Loki)"
-  },
-  {
     "id": "hydra_buyer",
     "name": "Hydra Buyer"
   },
@@ -3346,8 +3306,7 @@
   },
   {
     "id": "josef",
-    "name": "Josef",
-    "aka": "Super Soldier #1"
+    "name": "Josef"
   },
   {
     "id": "karpov",
@@ -3711,8 +3670,7 @@
   },
   {
     "id": "malaysia_emt",
-    "name": "Malaysia EMT",
-    "aka": "Riot Host"
+    "name": "Malaysia EMT"
   },
   {
     "id": "mission_control_translator",
@@ -4489,10 +4447,6 @@
     "name": "City Hall Cheerer"
   },
   {
-    "id": "jazz_club_patron",
-    "name": "Jazz Club Patron"
-  },
-  {
     "id": "ny_firefighter",
     "name": "NY Firefighter"
   },
@@ -4673,10 +4627,6 @@
     "name": "The Flaming Tuba"
   },
   {
-    "id": "puppeteer",
-    "name": "Puppeteer"
-  },
-  {
     "id": "mantis",
     "name": "Mantis"
   },
@@ -4707,10 +4657,6 @@
   {
     "id": "orloni_peddler",
     "name": "Orloni Peddler"
-  },
-  {
-    "id": "steemie",
-    "name": "Steemie"
   },
   {
     "id": "gloob",
@@ -5604,10 +5550,6 @@
     "name": "Stryker Soldier Wilkins"
   },
   {
-    "id": "stryker_soldier_smith",
-    "name": "Stryker Soldier Smith"
-  },
-  {
     "id": "stryker_soldier",
     "name": "Stryker Soldier"
   },
@@ -5792,10 +5734,6 @@
     "name": "Travis Hudson"
   },
   {
-    "id": "james",
-    "name": "James"
-  },
-  {
     "id": "john_howlett",
     "name": "John Howlett"
   },
@@ -5971,8 +5909,7 @@
   },
   {
     "id": "2nd_german",
-    "name": "2nd German",
-    "aka": "Tailor"
+    "name": "2nd German"
   },
   {
     "id": "secretary_of_state",
@@ -6659,10 +6596,6 @@
     "name": "Fight Announcer"
   },
   {
-    "id": "defeated_blob",
-    "name": "Defeated \"Blob\""
-  },
-  {
     "id": "electric_panel_guard",
     "name": "Electric Panel Guard"
   },
@@ -7118,14 +7051,6 @@
   {
     "id": "gamora_s_mother",
     "name": "Gamora's Mother"
-  },
-  {
-    "id": "doctor_strange_double",
-    "name": "Doctor Strange Double"
-  },
-  {
-    "id": "thanos_reader",
-    "name": "Thanos Reader"
   },
   {
     "id": "street_pedestrian",
@@ -7622,22 +7547,6 @@
     "name": "New Asgard Truck Driver"
   },
   {
-    "id": "loki_reader",
-    "name": "Loki Reader"
-  },
-  {
-    "id": "alexander_pierce_reader",
-    "name": "Alexander Pierce Reader"
-  },
-  {
-    "id": "gamora_reader",
-    "name": "Gamora Reader"
-  },
-  {
-    "id": "on_set_reader",
-    "name": "On Set Reader"
-  },
-  {
     "id": "vuk",
     "name": "Vuk"
   },
@@ -7910,14 +7819,6 @@
     "name": "Kro"
   },
   {
-    "id": "time_keepers_on_set_reader",
-    "name": "Time Keepers On-Set Reader"
-  },
-  {
-    "id": "miss_minutes_on_set_reader",
-    "name": "Miss Minutes On-Set Reader"
-  },
-  {
     "id": "kid_loki",
     "name": "Kid Loki"
   },
@@ -7952,11 +7853,6 @@
   {
     "id": "dreykov",
     "name": "Dreykov"
-  },
-  {
-    "id": "antonia",
-    "name": "Antonia",
-    "aka": "Taskmaster"
   },
   {
     "id": "lerato",
@@ -8201,10 +8097,6 @@
     "name": "Detective in Bathroom"
   },
   {
-    "id": "host_pre_carnival",
-    "name": "Host Pre Carnival"
-  },
-  {
     "id": "max_irazabal",
     "name": "Max Irázabal"
   },
@@ -8279,10 +8171,6 @@
   {
     "id": "bollywood_star",
     "name": "Bollywood Star"
-  },
-  {
-    "id": "kro_on_set_reader",
-    "name": "Kro On-Set Reader"
   },
   {
     "id": "mesopotamian_young_man",
@@ -8783,10 +8671,6 @@
     "name": "London Master"
   },
   {
-    "id": "master_hamir",
-    "name": "Master Hamir"
-  },
-  {
     "id": "ariann",
     "name": "Ariann"
   },
@@ -8846,14 +8730,6 @@
   {
     "id": "bruno",
     "name": "Bruno"
-  },
-  {
-    "id": "yusuf",
-    "name": "Yusuf"
-  },
-  {
-    "id": "aamir",
-    "name": "Aamir"
   },
   {
     "id": "kamran",
@@ -8918,10 +8794,6 @@
   {
     "id": "gabe",
     "name": "Gabe"
-  },
-  {
-    "id": "mr_hillman",
-    "name": "Mr. Hillman"
   },
   {
     "id": "crying_bride",
@@ -8992,10 +8864,6 @@
     "name": "Zoe"
   },
   {
-    "id": "agent_heath",
-    "name": "Agent Heath"
-  },
-  {
     "id": "gorr",
     "name": "Gorr"
   },
@@ -9030,10 +8898,6 @@
   {
     "id": "habooska_the_horrible",
     "name": "Habooska The Horrible"
-  },
-  {
-    "id": "darryl_the_tour_guide",
-    "name": "Darryl The Tour Guide"
   },
   {
     "id": "ship_tourist",
@@ -9430,20 +9294,8 @@
     "name": "Ham Guy"
   },
   {
-    "id": "epk_interviewer",
-    "name": "EPK Interviewer"
-  },
-  {
-    "id": "on_set_she_hulk_reference",
-    "name": "On-Set She-Hulk Reference"
-  },
-  {
     "id": "savage_she_hulk",
     "name": "Savage She-Hulk"
-  },
-  {
-    "id": "riri",
-    "name": "Riri"
   },
   {
     "id": "aneka",
@@ -9646,10 +9498,6 @@
   {
     "id": "alien_world_citizen",
     "name": "Alien World Citizen"
-  },
-  {
-    "id": "janet_van_dyne_acting_double",
-    "name": "Janet Van Dyne Acting Double"
   },
   {
     "id": "n_brij",
@@ -10291,10 +10139,6 @@
     "name": "Ice Cream Vendor"
   },
   {
-    "id": "virtual_interpreter",
-    "name": "Virtual Interpreter"
-  },
-  {
     "id": "fisk_phone_goon",
     "name": "Fisk Phone Goon"
   },
@@ -10473,10 +10317,6 @@
   {
     "id": "tva_agent",
     "name": "TVA Agent"
-  },
-  {
-    "id": "juggernaut_double",
-    "name": "Juggernaut Double"
   },
   {
     "id": "jennifer_kale",
@@ -11281,18 +11121,6 @@
     "name": "Kuala Lumpur Guard"
   },
   {
-    "id": "yelena_acting_double",
-    "name": "Yelena Acting Double"
-  },
-  {
-    "id": "bob_acting_double",
-    "name": "Bob Acting Double"
-  },
-  {
-    "id": "john_walker_acting_double",
-    "name": "John Walker Acting Double"
-  },
-  {
     "id": "riri_williams",
     "name": "Riri Williams"
   },
@@ -11491,14 +11319,6 @@
   {
     "id": "new_york_family",
     "name": "New York Family"
-  },
-  {
-    "id": "sally_the_makeup_artist",
-    "name": "Sally the Makeup Artist"
-  },
-  {
-    "id": "the_thing_acting_double",
-    "name": "The Thing Acting Double"
   },
   {
     "id": "h_e_r_b_i_e_puppeteer",
@@ -11986,8 +11806,7 @@
   },
   {
     "id": "blood_bank_doctor",
-    "name": "Blood Bank Doctor",
-    "aka": "Reaper"
+    "name": "Blood Bank Doctor"
   },
   {
     "id": "blood_bank_nurse",
@@ -12412,10 +12231,6 @@
   {
     "id": "jerome_zandow",
     "name": "Jerome Zandow"
-  },
-  {
-    "id": "molly",
-    "name": "Molly"
   },
   {
     "id": "automat_customer",
@@ -12870,10 +12685,6 @@
     "name": "Robert McKensie"
   },
   {
-    "id": "prosecutor_at_jackson_trial",
-    "name": "Prosecutor at Jackson Trial"
-  },
-  {
     "id": "howard_saint",
     "name": "Howard Saint"
   },
@@ -13243,18 +13054,6 @@
   {
     "id": "egyptian_tour_guide",
     "name": "Egyptian Tour Guide"
-  },
-  {
-    "id": "stunt_coordinator",
-    "name": "Stunt Coordinator"
-  },
-  {
-    "id": "movement_coach",
-    "name": "Movement Coach"
-  },
-  {
-    "id": "stunt_rigger",
-    "name": "Stunt Rigger"
   },
   {
     "id": "tourist_in_egypt",
@@ -13786,10 +13585,6 @@
     "name": "Shirley Benson"
   },
   {
-    "id": "vanessa_marianna",
-    "name": "Vanessa Marianna"
-  },
-  {
     "id": "marci_stahl",
     "name": "Marci Stahl"
   },
@@ -14258,10 +14053,6 @@
     "name": "Sarah Lieberman"
   },
   {
-    "id": "major_schoonover",
-    "name": "Major Schoonover"
-  },
-  {
     "id": "col_morty_bennett",
     "name": "Col. Morty Bennett"
   },
@@ -14561,10 +14352,6 @@
   {
     "id": "frances",
     "name": "Frances"
-  },
-  {
-    "id": "vaughn",
-    "name": "Vaughn"
   },
   {
     "id": "earl",
@@ -15119,10 +14906,6 @@
   {
     "id": "hydra_tac_agent",
     "name": "Hydra Tac agent"
-  },
-  {
-    "id": "alisha",
-    "name": "Alisha"
   },
   {
     "id": "paula",
@@ -16513,10 +16296,6 @@
     "name": "Rahul 'Ray' Nadeem"
   },
   {
-    "id": "benjamin_dex_poindexter",
-    "name": "Benjamin 'Dex' Poindexter"
-  },
-  {
     "id": "emo_senior",
     "name": "Emo Senior"
   },
@@ -16807,11 +16586,6 @@
   {
     "id": "will_simpson",
     "name": "Will Simpson"
-  },
-  {
-    "id": "female_intern",
-    "name": "Female Intern",
-    "aka": "Nicole"
   },
   {
     "id": "maury_tuttlebaum",
@@ -17266,10 +17040,6 @@
     "name": "Auntie Ingrid"
   },
   {
-    "id": "deputy_chief_priscilla_ridley",
-    "name": "Deputy Chief Priscilla Ridley"
-  },
-  {
     "id": "rafael_scarfe",
     "name": "Rafael Scarfe"
   },
@@ -17284,10 +17054,6 @@
   {
     "id": "comanche",
     "name": "Comanche"
-  },
-  {
-    "id": "ben_donovan",
-    "name": "Ben Donovan"
   },
   {
     "id": "detective_mark_bailey",
@@ -18414,10 +18180,6 @@
     "name": "Manny"
   },
   {
-    "id": "h_o_m_e_r",
-    "name": "H.O.M.E.R."
-  },
-  {
     "id": "hope_shlottman",
     "name": "Hope Shlottman"
   },
@@ -18504,10 +18266,6 @@
   {
     "id": "justin_boden",
     "name": "Justin Boden"
-  },
-  {
-    "id": "d_a_katrina_reyes",
-    "name": "D.A. Katrina Reyes"
   },
   {
     "id": "chanise",
@@ -18755,14 +18513,6 @@
     "name": "Eric Fraser"
   },
   {
-    "id": "mama_mabel",
-    "name": "Mama Mabel"
-  },
-  {
-    "id": "uncle_pete",
-    "name": "Uncle Pete"
-  },
-  {
     "id": "sister_boy",
     "name": "Sister Boy"
   },
@@ -18840,7 +18590,7 @@
   },
   {
     "id": "inspector_priscilla_ridley",
-    "name": "Inspector Priscilla Ridley"
+    "name": "Priscilla Ridley"
   },
   {
     "id": "sergeant_jacob_jake_smith",
@@ -19002,18 +18752,6 @@
   {
     "id": "eva",
     "name": "Eva"
-  },
-  {
-    "id": "stan_lee_double",
-    "name": "Stan Lee Double"
-  },
-  {
-    "id": "ego_facial_reference",
-    "name": "Ego Facial Reference"
-  },
-  {
-    "id": "groot_reader",
-    "name": "Groot Reader"
   },
   {
     "id": "elektra_s_mother",
@@ -19225,7 +18963,7 @@
     "name": "Detective Rivera"
   },
   {
-    "id": "tailor_ms_marvel",
+    "id": "tailor",
     "name": "Tailor"
   },
   {
@@ -19435,5 +19173,966 @@
   {
     "id": "interviewer",
     "name": "Interviewer"
+  },
+  {
+    "id": "abby_miller",
+    "name": "Abby Miller"
+  },
+  {
+    "id": "alberto_rodriguez",
+    "name": "Alberto Rodriguez"
+  },
+  {
+    "id": "ben_eternals",
+    "name": "Ben (Eternals)"
+  },
+  {
+    "id": "bishop_agents_of_s_h_i_e_l_d",
+    "name": "Bishop (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "bonnie_the_first_avenger",
+    "name": "Bonnie (The First Avenger)"
+  },
+  {
+    "id": "carlos_cruz",
+    "name": "Carlos Cruz"
+  },
+  {
+    "id": "carlos_iron_fist",
+    "name": "Carlos (Iron Fist)"
+  },
+  {
+    "id": "carlos_the_falcon_and_the_winter_soldier",
+    "name": "Carlos (The Falcon and the Winter Soldier)"
+  },
+  {
+    "id": "charles_murphy",
+    "name": "Charles Murphy"
+  },
+  {
+    "id": "cindy_brand_new_day",
+    "name": "Cindy (Brand New Day)"
+  },
+  {
+    "id": "dave_inhumans",
+    "name": "Dave (Inhumans)"
+  },
+  {
+    "id": "david_kawecki",
+    "name": "David Kawecki"
+  },
+  {
+    "id": "debbie_hynes",
+    "name": "Debbie Hynes"
+  },
+  {
+    "id": "debbie_the_punisher",
+    "name": "Debbie (The Punisher)"
+  },
+  {
+    "id": "diego_agents_of_s_h_i_e_l_d",
+    "name": "Diego (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "diego_eternals",
+    "name": "Diego (Eternals)"
+  },
+  {
+    "id": "emily_ant_man",
+    "name": "Emily (Ant-Man)"
+  },
+  {
+    "id": "ernesto_luke_cage",
+    "name": "Ernesto (Luke Cage)"
+  },
+  {
+    "id": "frank_ant_man",
+    "name": "Frank (Ant-Man)"
+  },
+  {
+    "id": "gordon_the_amazing_spider_man",
+    "name": "Gordon (The Amazing Spider-Man)"
+  },
+  {
+    "id": "grace_bennett",
+    "name": "Grace Bennett"
+  },
+  {
+    "id": "grace_tyson",
+    "name": "Grace Tyson"
+  },
+  {
+    "id": "heather_she_hulk",
+    "name": "Heather (She-Hulk)"
+  },
+  {
+    "id": "heather_ironheart",
+    "name": "Heather (Ironheart)"
+  },
+  {
+    "id": "carl_hoffman",
+    "name": "Carl Hoffman"
+  },
+  {
+    "id": "holt_agents_of_s_h_i_e_l_d",
+    "name": "Holt (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "ignacio_agents_of_s_h_i_e_l_d",
+    "name": "Ignacio (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "isaac_lange",
+    "name": "Isaac Lange"
+  },
+  {
+    "id": "jack_spider_man_2",
+    "name": "Jack (Spider-Man 2)"
+  },
+  {
+    "id": "jack_iron_man_2",
+    "name": "Jack (Iron Man 2)"
+  },
+  {
+    "id": "jack_the_amazing_spider_man",
+    "name": "Jack (The Amazing Spider-Man)"
+  },
+  {
+    "id": "jack_the_punisher",
+    "name": "Jack (The Punisher)"
+  },
+  {
+    "id": "jack_venom",
+    "name": "Jack (Venom)"
+  },
+  {
+    "id": "jackson_agents_of_s_h_i_e_l_d",
+    "name": "Jackson (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "jackson_jessica_jones",
+    "name": "Jackson (Jessica Jones)"
+  },
+  {
+    "id": "jackson_wakanda_forever",
+    "name": "Jackson (Wakanda Forever)"
+  },
+  {
+    "id": "jacob_daredevil_born_again",
+    "name": "Jacob (Daredevil: Born Again)"
+  },
+  {
+    "id": "jan_agents_of_s_h_i_e_l_d",
+    "name": "Jan (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "janice_daredevil_born_again",
+    "name": "Janice (Daredevil: Born Again)"
+  },
+  {
+    "id": "javier_venom_the_last_dance",
+    "name": "Javier (Venom: The Last Dance)"
+  },
+  {
+    "id": "jeremy_deadpool",
+    "name": "Jeremy (Deadpool)"
+  },
+  {
+    "id": "jimmy_iron_man",
+    "name": "Jimmy (Iron Man)"
+  },
+  {
+    "id": "jimmy_agent_carter",
+    "name": "Jimmy (Agent Carter)"
+  },
+  {
+    "id": "john_brand_new_day",
+    "name": "John (Brand New Day)"
+  },
+  {
+    "id": "jonah_logan",
+    "name": "Jonah (Logan)"
+  },
+  {
+    "id": "jones_agents_of_s_h_i_e_l_d",
+    "name": "Jones (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "jones_dark_phoenix",
+    "name": "Jones (Dark Phoenix)"
+  },
+  {
+    "id": "jones_agatha_all_along",
+    "name": "Jones (Agatha All Along)"
+  },
+  {
+    "id": "julian_avengers_endgame",
+    "name": "Julian (Avengers: Endgame)"
+  },
+  {
+    "id": "kyle_spider_man",
+    "name": "Kyle (Spider-Man)"
+  },
+  {
+    "id": "laura_agents_of_s_h_i_e_l_d",
+    "name": "Laura (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "ying_li",
+    "name": "Ying Li"
+  },
+  {
+    "id": "lia_dewan",
+    "name": "Lia Dewan"
+  },
+  {
+    "id": "louise_fisher",
+    "name": "Louise Fisher"
+  },
+  {
+    "id": "mark_miller",
+    "name": "Mark Miller"
+  },
+  {
+    "id": "mark_daredevil",
+    "name": "Mark (Daredevil)"
+  },
+  {
+    "id": "martin_moon",
+    "name": "Martin Moon"
+  },
+  {
+    "id": "nico_thunderbolts",
+    "name": "Nico (Thunderbolts*)"
+  },
+  {
+    "id": "pete_agent_carter",
+    "name": "Pete (Agent Carter)"
+  },
+  {
+    "id": "pete_wakanda_forever",
+    "name": "Pete (Wakanda Forever)"
+  },
+  {
+    "id": "peter_hong",
+    "name": "Peter Hong"
+  },
+  {
+    "id": "priest_blade_ii",
+    "name": "Priest (Blade II)"
+  },
+  {
+    "id": "quinn_blade",
+    "name": "Quinn (Blade)"
+  },
+  {
+    "id": "randy_vale",
+    "name": "Randy Vale"
+  },
+  {
+    "id": "rebecca_iron_man_2",
+    "name": "Rebecca (Iron Man 2)"
+  },
+  {
+    "id": "richard_thor_the_dark_world",
+    "name": "Richard (Thor: The Dark World)"
+  },
+  {
+    "id": "richie_jessica_jones",
+    "name": "Richie (Jessica Jones)"
+  },
+  {
+    "id": "richie_daredevil",
+    "name": "Richie (Daredevil)"
+  },
+  {
+    "id": "ryan_morbius",
+    "name": "Ryan (Morbius)"
+  },
+  {
+    "id": "sally_jessica_jones",
+    "name": "Sally (Jessica Jones)"
+  },
+  {
+    "id": "sandra_the_defenders",
+    "name": "Sandra (The Defenders)"
+  },
+  {
+    "id": "schneider_agents_of_s_h_i_e_l_d",
+    "name": "Schneider (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "spider_captain_marvel",
+    "name": "Spider (Captain Marvel)"
+  },
+  {
+    "id": "stone_blade_trinity",
+    "name": "Stone (Blade: Trinity)"
+  },
+  {
+    "id": "stone_elektra",
+    "name": "Stone (Elektra)"
+  },
+  {
+    "id": "stu_x_men",
+    "name": "Stu (X-Men)"
+  },
+  {
+    "id": "susan_madame_web",
+    "name": "Susan (Madame Web)"
+  },
+  {
+    "id": "taylor_avengers_endgame",
+    "name": "Taylor (Avengers: Endgame)"
+  },
+  {
+    "id": "ted_inhumans",
+    "name": "Ted (Inhumans)"
+  },
+  {
+    "id": "tina_jessica_jones",
+    "name": "Tina (Jessica Jones)"
+  },
+  {
+    "id": "tiny_agents_of_s_h_i_e_l_d",
+    "name": "Tiny (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "toad_agents_of_s_h_i_e_l_d",
+    "name": "Toad (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "jigsaw_blade_ii",
+    "name": "Jigsaw (Blade II)"
+  },
+  {
+    "id": "dennis",
+    "name": "Dennis"
+  },
+  {
+    "id": "maria_logan",
+    "name": "Maria (Logan)"
+  },
+  {
+    "id": "wyatt_daredevil_born_again",
+    "name": "Wyatt (Daredevil: Born Again)"
+  },
+  {
+    "id": "mrs_chen_shang_chi",
+    "name": "Mrs. Chen (Shang-Chi)"
+  },
+  {
+    "id": "gunner_henderson",
+    "name": "Gunner Henderson"
+  },
+  {
+    "id": "gunner_agents_of_s_h_i_e_l_d",
+    "name": "Gunner (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "calvin_zabo",
+    "name": "Calvin Zabo",
+    "aka": "Mister Hyde"
+  },
+  {
+    "id": "bobby_logan",
+    "name": "Bobby (Logan)"
+  },
+  {
+    "id": "bobby_morbius",
+    "name": "Bobby (Morbius)"
+  },
+  {
+    "id": "the_russian",
+    "name": "The Russian"
+  },
+  {
+    "id": "sara_multiverse_of_madness",
+    "name": "Sara (Multiverse of Madness)"
+  },
+  {
+    "id": "sara_holiday_special",
+    "name": "Sara (Holiday Special)"
+  },
+  {
+    "id": "the_weasel",
+    "name": "The Weasel"
+  },
+  {
+    "id": "agent_miller",
+    "name": "Agent Miller"
+  },
+  {
+    "id": "agent_johnson_ssr",
+    "name": "Agent Johnson (SSR)"
+  },
+  {
+    "id": "mr_cramer",
+    "name": "Mr. Cramer"
+  },
+  {
+    "id": "captain_america_impersonator",
+    "name": "Captain America Impersonator"
+  },
+  {
+    "id": "mr_chipman",
+    "name": "Mr. Chipman"
+  },
+  {
+    "id": "mrs_cesare",
+    "name": "Mrs. Cesare"
+  },
+  {
+    "id": "agent_fisher_agents_of_s_h_i_e_l_d",
+    "name": "Agent Fisher (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "dr_ford",
+    "name": "Dr. Ford"
+  },
+  {
+    "id": "agent_ford_agents_of_s_h_i_e_l_d",
+    "name": "Agent Ford (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "mr_kwan",
+    "name": "Mr. Kwan"
+  },
+  {
+    "id": "oliver",
+    "name": "Oliver"
+  },
+  {
+    "id": "albert_iron_fist",
+    "name": "Albert (Iron Fist)"
+  },
+  {
+    "id": "alpha_moon_knight",
+    "name": "Alpha (Moon Knight)"
+  },
+  {
+    "id": "andre_runaways",
+    "name": "Andre (Runaways)"
+  },
+  {
+    "id": "caretaker",
+    "name": "Caretaker"
+  },
+  {
+    "id": "bobby_the_punisher",
+    "name": "Bobby (The Punisher)"
+  },
+  {
+    "id": "brian_iron_fist",
+    "name": "Brian (Iron Fist)"
+  },
+  {
+    "id": "bruno_agents_of_s_h_i_e_l_d",
+    "name": "Bruno (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "bryce_helstrom",
+    "name": "Bryce (Helstrom)"
+  },
+  {
+    "id": "carl_runaways",
+    "name": "Carl (Runaways)"
+  },
+  {
+    "id": "dale_holiday",
+    "name": "Dale Holiday"
+  },
+  {
+    "id": "dale_cloak_dagger",
+    "name": "Dale (Cloak & Dagger)"
+  },
+  {
+    "id": "darryl_agents_of_s_h_i_e_l_d",
+    "name": "Darryl (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "doyle_daredevil",
+    "name": "Doyle (Daredevil)"
+  },
+  {
+    "id": "graham",
+    "name": "Graham"
+  },
+  {
+    "id": "murray",
+    "name": "Murray"
+  },
+  {
+    "id": "eddie_agatha_all_along",
+    "name": "Eddie (Agatha All Along)"
+  },
+  {
+    "id": "eileen_vasquez",
+    "name": "Eileen Vasquez"
+  },
+  {
+    "id": "eric_cloak_dagger",
+    "name": "Eric (Cloak & Dagger)"
+  },
+  {
+    "id": "eric_williams",
+    "name": "Eric Williams"
+  },
+  {
+    "id": "janice_robbins",
+    "name": "Janice Robbins"
+  },
+  {
+    "id": "esther_wonder_man",
+    "name": "Esther (Wonder Man)"
+  },
+  {
+    "id": "george_daredevil",
+    "name": "George (Daredevil)"
+  },
+  {
+    "id": "gil_runaways",
+    "name": "Gil (Runaways)"
+  },
+  {
+    "id": "isaiah_agents_of_s_h_i_e_l_d",
+    "name": "Isaiah (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "ivan_banionis",
+    "name": "Ivan Banionis"
+  },
+  {
+    "id": "jake_helstrom",
+    "name": "Jake (Helstrom)"
+  },
+  {
+    "id": "jake_wonder_man",
+    "name": "Jake (Wonder Man)"
+  },
+  {
+    "id": "jerry_daredevil",
+    "name": "Jerry (Daredevil)"
+  },
+  {
+    "id": "jerry_luke_cage",
+    "name": "Jerry (Luke Cage)"
+  },
+  {
+    "id": "joe_agents_of_s_h_i_e_l_d",
+    "name": "Joe (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "kevin_helstrom",
+    "name": "Kevin (Helstrom)"
+  },
+  {
+    "id": "leland_wilson",
+    "name": "Leland Wilson"
+  },
+  {
+    "id": "lucas_agents_of_s_h_i_e_l_d",
+    "name": "Lucas (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "madeline_stanton",
+    "name": "Madeline Stanton"
+  },
+  {
+    "id": "marcus_agents_of_s_h_i_e_l_d",
+    "name": "Marcus (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "martha_williams",
+    "name": "Martha Williams"
+  },
+  {
+    "id": "megan_iron_fist",
+    "name": "Megan (Iron Fist)"
+  },
+  {
+    "id": "mikey_daredevil",
+    "name": "Mikey (Daredevil)"
+  },
+  {
+    "id": "molly_bowden",
+    "name": "Molly Bowden"
+  },
+  {
+    "id": "mouse_luke_cage",
+    "name": "Mouse (Luke Cage)"
+  },
+  {
+    "id": "o_connor_the_punisher",
+    "name": "O'Connor (The Punisher)"
+  },
+  {
+    "id": "agent_anderson",
+    "name": "Agent Anderson"
+  },
+  {
+    "id": "dr_lawrence",
+    "name": "Dr. Lawrence"
+  },
+  {
+    "id": "officer_fitzgibbon_holiday_special",
+    "name": "Officer Fitzgibbon (Holiday Special)"
+  },
+  {
+    "id": "pablo_inhumans",
+    "name": "Pablo (Inhumans)"
+  },
+  {
+    "id": "paul_ms_marvel",
+    "name": "Paul (Ms. Marvel)"
+  },
+  {
+    "id": "powell_daredevil",
+    "name": "Powell (Daredevil)"
+  },
+  {
+    "id": "rhonda_the_punisher",
+    "name": "Rhonda (The Punisher)"
+  },
+  {
+    "id": "rick_the_punisher",
+    "name": "Rick (The Punisher)"
+  },
+  {
+    "id": "sebastian_derik",
+    "name": "Sebastian Derik"
+  },
+  {
+    "id": "todd_the_punisher",
+    "name": "Todd (The Punisher)"
+  },
+  {
+    "id": "tyler_daredevil",
+    "name": "Tyler (Daredevil)"
+  },
+  {
+    "id": "vladimir_agents_of_s_h_i_e_l_d",
+    "name": "Vladimir (Agents of S.H.I.E.L.D.)"
+  },
+  {
+    "id": "wendy_conrad",
+    "name": "Wendy Conrad"
+  },
+  {
+    "id": "diaz",
+    "name": "Diaz"
+  },
+  {
+    "id": "smith",
+    "name": "Smith"
+  },
+  {
+    "id": "mrs_hillman",
+    "name": "Mrs. Hillman"
+  },
+  {
+    "id": "nicole",
+    "name": "Nicole"
+  },
+  {
+    "id": "bethany_iron_fist",
+    "name": "Bethany (Iron Fist)"
+  },
+  {
+    "id": "chad_helstrom",
+    "name": "Chad (Helstrom)"
+  },
+  {
+    "id": "chase_blade_the_series",
+    "name": "Chase (Blade: The Series)"
+  },
+  {
+    "id": "frankie_spider_noir",
+    "name": "Frankie (Spider-Noir)"
+  },
+  {
+    "id": "harvey_spider_noir",
+    "name": "Harvey (Spider-Noir)"
+  },
+  {
+    "id": "manny_helstrom",
+    "name": "Manny (Helstrom)"
+  },
+  {
+    "id": "miguel_ms_marvel",
+    "name": "Miguel (Ms. Marvel)"
+  },
+  {
+    "id": "sofia_runaways",
+    "name": "Sofia (Runaways)"
+  },
+  {
+    "id": "susanna_daredevil",
+    "name": "Susanna (Daredevil)"
+  },
+  {
+    "id": "vera_spider_noir",
+    "name": "Vera (Spider-Noir)"
+  },
+  {
+    "id": "winston_spider_noir",
+    "name": "Winston (Spider-Noir)"
+  },
+  {
+    "id": "controller",
+    "name": "Controller"
+  },
+  {
+    "id": "heckler",
+    "name": "Heckler"
+  },
+  {
+    "id": "hostess",
+    "name": "Hostess"
+  },
+  {
+    "id": "reaper",
+    "name": "Reaper"
+  },
+  {
+    "id": "dealer",
+    "name": "Dealer"
+  },
+  {
+    "id": "police_detective",
+    "name": "Police Detective"
+  },
+  {
+    "id": "police_captain",
+    "name": "Police Captain"
+  },
+  {
+    "id": "capitol_police_lieutenant",
+    "name": "Capitol Police Lieutenant"
+  },
+  {
+    "id": "xo",
+    "name": "XO"
+  },
+  {
+    "id": "hooligan",
+    "name": "Hooligan"
+  },
+  {
+    "id": "photographer",
+    "name": "Photographer"
+  },
+  {
+    "id": "cameraman",
+    "name": "Cameraman"
+  },
+  {
+    "id": "trucker",
+    "name": "Trucker"
+  },
+  {
+    "id": "dispatcher",
+    "name": "Dispatcher"
+  },
+  {
+    "id": "elderly_village_woman",
+    "name": "Elderly Village Woman"
+  },
+  {
+    "id": "party_girl",
+    "name": "Party Girl"
+  },
+  {
+    "id": "henderson",
+    "name": "Henderson"
+  },
+  {
+    "id": "translator",
+    "name": "Translator"
+  },
+  {
+    "id": "widow",
+    "name": "Widow"
+  },
+  {
+    "id": "emcee",
+    "name": "Emcee"
+  },
+  {
+    "id": "shikoba",
+    "name": "Shikoba"
+  },
+  {
+    "id": "enforcer",
+    "name": "Enforcer"
+  },
+  {
+    "id": "londoner",
+    "name": "Londoner"
+  },
+  {
+    "id": "barman",
+    "name": "Barman"
+  },
+  {
+    "id": "interpreter",
+    "name": "Interpreter"
+  },
+  {
+    "id": "gang_member",
+    "name": "Gang Member"
+  },
+  {
+    "id": "tour_guide",
+    "name": "Tour Guide"
+  },
+  {
+    "id": "carnival_girl",
+    "name": "Carnival Girl"
+  },
+  {
+    "id": "hot_girl",
+    "name": "Hot Girl"
+  },
+  {
+    "id": "dodc_tech",
+    "name": "DODC Tech"
+  },
+  {
+    "id": "bohemian_neighbor",
+    "name": "Bohemian Neighbor"
+  },
+  {
+    "id": "club_manager",
+    "name": "Club Manager"
+  },
+  {
+    "id": "club_patron",
+    "name": "Club Patron"
+  },
+  {
+    "id": "elevator_passenger",
+    "name": "Elevator Passenger"
+  },
+  {
+    "id": "train_passenger",
+    "name": "Train Passenger"
+  },
+  {
+    "id": "crime_scene_tech",
+    "name": "Crime Scene Tech"
+  },
+  {
+    "id": "party_guest",
+    "name": "Party Guest"
+  },
+  {
+    "id": "russian_woman",
+    "name": "Russian Woman"
+  },
+  {
+    "id": "makeup_artist",
+    "name": "Makeup Artist"
+  },
+  {
+    "id": "vampire_lord",
+    "name": "Vampire Lord"
+  },
+  {
+    "id": "gulag_inmate",
+    "name": "Gulag Inmate"
+  },
+  {
+    "id": "old_woman",
+    "name": "Old Woman"
+  },
+  {
+    "id": "mp_guard",
+    "name": "MP Guard"
+  },
+  {
+    "id": "san_quentin_commander",
+    "name": "San Quentin Commander"
+  },
+  {
+    "id": "demon",
+    "name": "Demon"
+  },
+  {
+    "id": "teller",
+    "name": "Teller"
+  },
+  {
+    "id": "er_doctor",
+    "name": "ER Doctor"
+  },
+  {
+    "id": "the_banker",
+    "name": "The Banker"
+  },
+  {
+    "id": "bro",
+    "name": "Bro"
+  },
+  {
+    "id": "recruit",
+    "name": "Recruit"
+  },
+  {
+    "id": "interviewee",
+    "name": "Interviewee"
+  },
+  {
+    "id": "captain_ross",
+    "name": "Captain Ross"
+  },
+  {
+    "id": "valeria_von_doom",
+    "name": "Valeria von Doom"
+  },
+  {
+    "id": "baseball_crowd_member",
+    "name": "Baseball Crowd Member"
+  },
+  {
+    "id": "scooter_kid",
+    "name": "Scooter Kid"
+  },
+  {
+    "id": "tour_bus_guide",
+    "name": "Tour Bus Guide"
+  },
+  {
+    "id": "dodc_box_agent",
+    "name": "DODC Box Agent"
+  },
+  {
+    "id": "bathhouse_attendant",
+    "name": "Bathhouse Attendant"
+  },
+  {
+    "id": "bodega_clerk",
+    "name": "Bodega Clerk"
+  },
+  {
+    "id": "balcony_girl",
+    "name": "Balcony Girl"
+  },
+  {
+    "id": "marriage_heli_pilot",
+    "name": "Marriage Heli Pilot"
+  },
+  {
+    "id": "night_driver",
+    "name": "Night Driver"
+  },
+  {
+    "id": "snow",
+    "name": "Snow"
+  },
+  {
+    "id": "web_kid",
+    "name": "Web Kid"
   }
 ]
