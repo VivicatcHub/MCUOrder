@@ -1155,7 +1155,6 @@
     "marcus_van_sciver": ["villains"],
     "vanessa_brooks": ["civilians"],
     "bethany": ["civilians"],
-    "lord_verdelet": ["villains"],
     "john_flynn": ["shield"],
     "curtis_hoyle": ["street"],
     "ma": ["underworld"],
@@ -1232,7 +1231,6 @@
     "o_banion": ["underworld"],
     "julie_castle": ["civilians"],
     "annie_castle": ["civilians"],
-    "deathbird": ["inhumans"],
     "franklin_nelson": ["street"],
     "manolis": ["law"],
     "natchios": ["civilians"],
@@ -1729,7 +1727,6 @@
     "robert_whizzer_coleman": ["street"],
     "detective_ruth_sunday": ["law"],
     "maximilian_max_tatum": ["civilians"],
-    "rina_kozlov": ["civilians"],
     "dr_karl_malus": ["villains"],
     "dr_leslie_hansen": ["civilians"],
     "vido_arocho": ["civilians"],
@@ -1893,7 +1890,6 @@
     "louise_hastings": ["civilians"],
     "gabriella_rosetti": ["civilians"],
     "chris_yen": ["civilians"],
-    "archer_cavallo": ["civilians"],
     "edward_tate": ["civilians"],
     "hock": ["civilians"],
     "liddle": ["civilians"],
@@ -1965,7 +1961,70 @@
     "zack_starr": ["civilians"],
     "anya_red_room": ["red-room"],
     "eva": ["red-room"],
-    "elektra_s_mother": ["civilians"]
+    "elektra_s_mother": ["civilians"],
+    "robbie_reyes": ["midnight-sons"],
+    "agent_davis": ["shield"],
+    "agent_o_brien": ["shield"],
+    "agent_shaw": ["shield"],
+    "agent_kim": ["shield"],
+    "agent_phelps": ["shield"],
+    "agent_crawford": ["shield"],
+    "agent_thomas": ["shield"],
+    "tom_agents_of_shield": ["shield"],
+    "hydra_officer": ["hydra"],
+    "hydra_agent": ["hydra"],
+    "hydra_doctor": ["hydra"],
+    "general_hale": ["hydra", "government"],
+    "officer_reed": ["law"],
+    "agent_alvarez": ["law"],
+    "agent_ramsey": ["law"],
+    "agent_johnson": ["law"],
+    "lieutenant_perez": ["law"],
+    "detective_rivera": ["law"],
+    "officer_daniels": ["law"],
+    "james_connors": ["law"],
+    "ray_collins": ["law"],
+    "brian_boone": ["law"],
+    "christian_blake": ["law"],
+    "detective_thompson": ["law"],
+    "chen_agents_of_shield": ["underworld"],
+    "king_iron_fist": ["underworld"],
+    "sherry_yang": ["underworld"],
+    "carlo_five_families": ["underworld"],
+    "shepard_agents_of_shield": ["villains"],
+    "charlotte_blade_the_series": ["villains"],
+    "damek": ["villains"],
+    "steppin_razor": ["villains"],
+    "council_member_inhumans": ["inhumans"],
+    "mrs_zeller": ["civilians"],
+    "lorraine_agent_carter": ["civilians"],
+    "miklos_kozlov": ["civilians"],
+    "dr_gallo": ["civilians"],
+    "emma_jessica_jones": ["civilians"],
+    "mr_lin": ["civilians"],
+    "rostam_kazemi": ["civilians"],
+    "bess_mahoney": ["civilians"],
+    "sam_chung": ["civilians"],
+    "mr_berkowitz": ["civilians"],
+    "cole_miller": ["civilians"],
+    "mr_cavallo": ["civilians"],
+    "mrs_cavallo": ["civilians"],
+    "melanie_wonder_man": ["civilians"],
+    "ruby_williams": ["civilians"],
+    "lisa_starr": ["civilians"],
+    "robert_brooks": ["civilians"],
+    "professor_caylo": ["civilians"],
+    "vanessa_blade_the_series": ["civilians"],
+    "dr_torres": ["civilians"],
+    "dr_evans": ["civilians"],
+    "mike_on_a_bike": ["civilians"],
+    "howard_walters": ["civilians"],
+    "katerina_wells": ["civilians"],
+    "simon_moorhouse": ["civilians"],
+    "fiona_guthrie": ["civilians"],
+    "violette_horton": ["civilians"],
+    "edgar_denning": ["civilians"],
+    "mister_tabb": ["civilians"]
   },
   "perTitle": {
     "blade_ii": {
@@ -2027,9 +2086,6 @@
       "hoffman": ["law"],
       "susan": ["extras"]
     },
-    "marvel_s_jessica_jones": {
-      "kayla_s_sister": ["extras"]
-    },
     "daredevil_season_2": {
       "quinn": ["extras"],
       "man_in_black_suit": ["extras"]
@@ -2059,17 +2115,8 @@
       "jonah": ["extras"],
       "bobby_drake": ["mutants"]
     },
-    "iron_fist_season_1": {
-      "hannibal_king": ["extras"]
-    },
     "spider_man_homecoming": {
       "tony_stark": ["stark"]
-    },
-    "the_defenders": {
-      "jake_berkowitz": ["extras"]
-    },
-    "inhumans": {
-      "sheila_rivera": ["extras"]
     },
     "thor_ragnarok": {
       "thor": ["asgard"]
@@ -2077,7 +2124,6 @@
     "runaways_season_1": {
       "chase": ["runaways"],
       "molly": ["runaways"],
-      "vanessa_brooks": ["extras"],
       "megan": ["extras"]
     },
     "agents_of_shield_season_5": {
@@ -2096,17 +2142,12 @@
     "avengers_infinity_war": {
       "peter_parker": ["avengers"]
     },
-    "cloak_and_dagger_season_1": {
-      "marcus_daniels": ["extras"],
-      "councilman_rockwell": ["extras"]
-    },
     "iron_fist_season_2": {
       "bethany": ["extras"]
     },
     "daredevil_season_3": {
       "dex": ["underworld"],
       "mark": ["extras"],
-      "douglas_ramsey": ["extras"],
       "o_connor": ["extras"]
     },
     "the_punisher_season_2": {
@@ -2116,9 +2157,6 @@
     },
     "captain_marvel": {
       "spider": ["extras"]
-    },
-    "cloak_and_dagger_season_2": {
-      "master_guang_bo": ["extras"]
     },
     "avengers_endgame": {
       "peter_parker": ["avengers"],
@@ -2143,9 +2181,7 @@
     },
     "agents_of_shield_season_7": {
       "gordon": ["inhumans"],
-      "li": ["inhumans"],
-      "black_tom": ["extras"],
-      "thomas_shepard": ["extras"]
+      "li": ["inhumans"]
     },
     "helstrom": {
       "andrew_henry": ["midnight-sons"]
@@ -2171,9 +2207,6 @@
     },
     "venom_let_there_be_carnage": {
       "headmaster": ["extras"]
-    },
-    "hawkeye": {
-      "sheila_rivera": ["extras"]
     },
     "moon_knight": {
       "billy": ["villains"]
@@ -2222,8 +2255,7 @@
       "charles": ["extras"]
     },
     "spider_noir_season_1": {
-      "winston": ["spider-foes"],
-      "auntie_ruby": ["civilians"]
+      "winston": ["spider-foes"]
     },
     "spider_man_brand_new_day": {
       "sara_grey": ["mutants"]

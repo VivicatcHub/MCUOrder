@@ -59,15 +59,12 @@ const wanted = titles.filter(
     (positionals.length === 0 || positionals.includes(title.id)),
 );
 
-/** "The Animated Series - Saison 1 - 5" stands for the whole run. */
-const isWholeRun = (title) => /Saisons?\s*1\s*-\s*\d+\s*$/i.test(title.title);
-
 /** The one season an entry covers, or null when it is the show as a whole. */
 function seasonFor(title) {
   if (title.type !== "series") return null;
   const named = seasonOf(title.title);
   if (named) return named;
-  // "Daredevil: Born Again" next to "Daredevil: Born Again — Season 2" is season 1.
+  // An unnumbered entry next to a "Season 2" of the same show is season 1.
   const hasLaterSeasons = titles.some(
     (other) => other.imdbId === title.imdbId && seasonOf(other.title) > 1,
   );
@@ -264,7 +261,7 @@ async function audienceOf(title) {
     airedSeasons = show.seasons.filter(
       (one) => one.season_number > 0 && one.air_date && one.air_date <= today,
     ).length;
-    if (airedSeasons > 1 && !season && !isWholeRun(title))
+    if (airedSeasons > 1 && !season)
       return { problem: `TMDB has ${airedSeasons} seasons, the title names none` };
   }
 

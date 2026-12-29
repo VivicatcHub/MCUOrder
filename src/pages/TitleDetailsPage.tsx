@@ -1,5 +1,6 @@
 import {
   Link,
+  Navigate,
   useNavigate,
   useParams,
   useSearchParams,
@@ -28,6 +29,7 @@ import {
   imdbUrl,
   isImdbGuess,
 } from "@/domain/services/external-links";
+import { FORMER_TITLES } from "@/domain/services/former-titles";
 import { sortTitles } from "@/domain/services/ordering";
 import { RELEASE_STATUS_TITLE } from "@/domain/services/release-filter";
 import { castByCharacter } from "@/domain/services/actor-filter";
@@ -96,6 +98,9 @@ export function TitleDetailsPage() {
   if (status === "loading") {
     return <BrandLoader className="h-dvh" />;
   }
+
+  const [firstSeason] = FORMER_TITLES.get(titleId) ?? [];
+  if (firstSeason) return <Navigate to={`/title/${firstSeason}`} replace />;
 
   const title = getTitle(titleId);
   if (!title || !catalog) {

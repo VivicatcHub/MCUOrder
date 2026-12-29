@@ -1,4 +1,5 @@
 import type { TitleId } from "@/domain/entities/title";
+import { withoutFormerTitles } from "@/domain/services/former-titles";
 
 const STORAGE_KEY = "marvel-order:watched:v1";
 
@@ -10,7 +11,9 @@ export const watchedStorage = {
       if (!raw) return [];
       const parsed: unknown = JSON.parse(raw);
       if (!Array.isArray(parsed)) return [];
-      return parsed.filter((id): id is string => typeof id === "string");
+      return withoutFormerTitles(
+        parsed.filter((id): id is string => typeof id === "string"),
+      );
     } catch {
       return [];
     }

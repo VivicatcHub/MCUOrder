@@ -17,40 +17,94 @@
       "fetched": "2026-12-28"
     }
   },
-  "x_men_serie": {
+  "x_men_the_animated_series_season_1": {
     "audience": {
       "source": "tmdb",
-      "score": 8.2,
-      "count": 1446,
-      "url": "https://www.themoviedb.org/tv/4574",
-      "fetched": "2026-12-28"
+      "score": 7,
+      "count": 420,
+      "url": "https://www.themoviedb.org/tv/4574/season/1",
+      "fetched": "2026-12-29"
     }
   },
-  "iron_man_serie": {
+  "x_men_the_animated_series_season_2": {
     "audience": {
       "source": "tmdb",
-      "score": 6.8,
-      "count": 127,
-      "url": "https://www.themoviedb.org/tv/3097",
-      "fetched": "2026-12-28"
+      "score": 6.2,
+      "count": 253,
+      "url": "https://www.themoviedb.org/tv/4574/season/2",
+      "fetched": "2026-12-29"
     }
   },
-  "fantastic_four": {
+  "x_men_the_animated_series_season_3": {
     "audience": {
       "source": "tmdb",
-      "score": 6.5,
-      "count": 93,
-      "url": "https://www.themoviedb.org/tv/2901",
-      "fetched": "2026-12-28"
+      "score": 6.4,
+      "count": 295,
+      "url": "https://www.themoviedb.org/tv/4574/season/3",
+      "fetched": "2026-12-29"
     }
   },
-  "spider_man_serie": {
+  "spider_man_the_animated_series_season_1": {
     "audience": {
       "source": "tmdb",
-      "score": 8.3,
-      "count": 1207,
-      "url": "https://www.themoviedb.org/tv/888",
-      "fetched": "2026-12-28"
+      "score": 7.7,
+      "count": 267,
+      "url": "https://www.themoviedb.org/tv/888/season/1",
+      "fetched": "2026-12-29"
+    }
+  },
+  "x_men_the_animated_series_season_4": {
+    "audience": {
+      "source": "tmdb",
+      "score": 6.2,
+      "count": 225,
+      "url": "https://www.themoviedb.org/tv/4574/season/4",
+      "fetched": "2026-12-29"
+    }
+  },
+  "spider_man_the_animated_series_season_2": {
+    "audience": {
+      "source": "tmdb",
+      "score": 7.5,
+      "count": 215,
+      "url": "https://www.themoviedb.org/tv/888/season/2",
+      "fetched": "2026-12-29"
+    }
+  },
+  "spider_man_the_animated_series_season_3": {
+    "audience": {
+      "source": "tmdb",
+      "score": 7.8,
+      "count": 233,
+      "url": "https://www.themoviedb.org/tv/888/season/3",
+      "fetched": "2026-12-29"
+    }
+  },
+  "x_men_the_animated_series_season_5": {
+    "audience": {
+      "source": "tmdb",
+      "score": 6.1,
+      "count": 185,
+      "url": "https://www.themoviedb.org/tv/4574/season/5",
+      "fetched": "2026-12-29"
+    }
+  },
+  "spider_man_the_animated_series_season_4": {
+    "audience": {
+      "source": "tmdb",
+      "score": 7.3,
+      "count": 148,
+      "url": "https://www.themoviedb.org/tv/888/season/4",
+      "fetched": "2026-12-29"
+    }
+  },
+  "spider_man_the_animated_series_season_5": {
+    "audience": {
+      "source": "tmdb",
+      "score": 7.4,
+      "count": 203,
+      "url": "https://www.themoviedb.org/tv/888/season/5",
+      "fetched": "2026-12-29"
     }
   },
   "blade": {
@@ -2472,14 +2526,14 @@
       "count": 97,
       "url": "https://www.rottentomatoes.com/tv/visionquest",
       "via": "https://en.wikipedia.org/wiki/VisionQuest",
-      "fetched": "2026-12-28"
+      "fetched": "2026-12-29"
     },
     "audience": {
       "source": "tmdb",
       "score": 8.1,
-      "count": 700,
+      "count": 702,
       "url": "https://www.themoviedb.org/tv/213375",
-      "fetched": "2026-12-28"
+      "fetched": "2026-12-29"
     }
   },
   "avengers_doomsday": {

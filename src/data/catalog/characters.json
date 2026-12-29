@@ -1253,10 +1253,6 @@
     "name": "Miss Elk Ridge"
   },
   {
-    "id": "pageant_judge",
-    "name": "Pageant Judge"
-  },
-  {
     "id": "gary_the_cameraman",
     "name": "Gary the Cameraman"
   },
@@ -3076,10 +3072,6 @@
     "name": "Skrull Agent"
   },
   {
-    "id": "billy_reference",
-    "name": "Billy Reference"
-  },
-  {
     "id": "sword_tactical_team",
     "name": "SWORD Tactical Team"
   },
@@ -3102,10 +3094,6 @@
   {
     "id": "sword_drone_pilot",
     "name": "SWORD Drone Pilot"
-  },
-  {
-    "id": "darcy_double",
-    "name": "Darcy Double"
   },
   {
     "id": "todd_davis",
@@ -4471,10 +4459,6 @@
   {
     "id": "er_nurse",
     "name": "ER Nurse"
-  },
-  {
-    "id": "woman_in_court",
-    "name": "Woman in Court"
   },
   {
     "id": "british_publicist",
@@ -10793,10 +10777,6 @@
     "name": "Female Serpent Mercenary"
   },
   {
-    "id": "white_house_greeter",
-    "name": "White House Greeter"
-  },
-  {
     "id": "bunker_secret_service",
     "name": "Bunker Secret Service"
   },
@@ -10967,10 +10947,6 @@
   {
     "id": "surveyor",
     "name": "Surveyor"
-  },
-  {
-    "id": "vocal_contractor",
-    "name": "Vocal Contractor"
   },
   {
     "id": "foggy_nelson",
@@ -11657,10 +11633,6 @@
     "name": "Mario Lopez"
   },
   {
-    "id": "earl_reed",
-    "name": "Earl Reed"
-  },
-  {
     "id": "leigh_pruden",
     "name": "Leigh Pruden"
   },
@@ -12176,10 +12148,6 @@
   {
     "id": "bethany",
     "name": "Bethany"
-  },
-  {
-    "id": "lord_verdelet",
-    "name": "Lord Verdelet"
   },
   {
     "id": "john_flynn",
@@ -12796,11 +12764,6 @@
   {
     "id": "general",
     "name": "General"
-  },
-  {
-    "id": "deathbird",
-    "name": "Deathbird",
-    "aka": "Council Member #1"
   },
   {
     "id": "franklin_nelson",
@@ -16907,10 +16870,6 @@
     "name": "Young Trader"
   },
   {
-    "id": "rina_kozlov",
-    "name": "Rina Kozlov"
-  },
-  {
     "id": "young_actress",
     "name": "Young Actress"
   },
@@ -18335,10 +18294,6 @@
     "name": "Chris Yen"
   },
   {
-    "id": "archer_cavallo",
-    "name": "Archer Cavallo"
-  },
-  {
     "id": "edward_tate",
     "name": "Edward Tate"
   },
@@ -18997,10 +18952,6 @@
     "name": "Hank"
   },
   {
-    "id": "colby",
-    "name": "Colby"
-  },
-  {
     "id": "bill",
     "name": "Bill"
   },
@@ -19075,5 +19026,414 @@
   {
     "id": "calypso_s_father",
     "name": "Calypso's Father"
+  },
+  {
+    "id": "carlo_mancini",
+    "name": "Carlo Mancini"
+  },
+  {
+    "id": "agent_diaz",
+    "name": "Agent Diaz"
+  },
+  {
+    "id": "mrs_zeller",
+    "name": "Mrs. Zeller"
+  },
+  {
+    "id": "englishman",
+    "name": "Englishman"
+  },
+  {
+    "id": "agent_o_brien",
+    "name": "Agent O'Brien"
+  },
+  {
+    "id": "hydra_officer",
+    "name": "Hydra Officer"
+  },
+  {
+    "id": "hydra_agent",
+    "name": "Hydra Agent"
+  },
+  {
+    "id": "hydra_doctor",
+    "name": "Hydra Doctor"
+  },
+  {
+    "id": "robbie_reyes",
+    "name": "Robbie Reyes",
+    "aka": "Ghost Rider"
+  },
+  {
+    "id": "agent_crawford",
+    "name": "Agent Crawford"
+  },
+  {
+    "id": "agent_kim",
+    "name": "Agent Kim"
+  },
+  {
+    "id": "agent_phelps",
+    "name": "Agent Phelps"
+  },
+  {
+    "id": "greeter",
+    "name": "Greeter"
+  },
+  {
+    "id": "tom_agents_of_shield",
+    "name": "Tom"
+  },
+  {
+    "id": "shepard_agents_of_shield",
+    "name": "Shepard"
+  },
+  {
+    "id": "lorraine_agent_carter",
+    "name": "Lorraine"
+  },
+  {
+    "id": "miklos_kozlov",
+    "name": "Dr. Miklos Kozlov"
+  },
+  {
+    "id": "dr_gallo",
+    "name": "Dr. Gallo"
+  },
+  {
+    "id": "emma_jessica_jones",
+    "name": "Emma"
+  },
+  {
+    "id": "mr_lin",
+    "name": "Mr. Lin"
+  },
+  {
+    "id": "contractor",
+    "name": "Contractor"
+  },
+  {
+    "id": "bride",
+    "name": "Bride"
+  },
+  {
+    "id": "judge",
+    "name": "Judge"
+  },
+  {
+    "id": "officer_reed",
+    "name": "Officer Reed"
+  },
+  {
+    "id": "star_daredevil",
+    "name": "Star"
+  },
+  {
+    "id": "rostam_kazemi",
+    "name": "Rostam Kazemi"
+  },
+  {
+    "id": "agent_alvarez",
+    "name": "Agent Alvarez"
+  },
+  {
+    "id": "agent_ramsey",
+    "name": "Agent Ramsey"
+  },
+  {
+    "id": "bess_mahoney",
+    "name": "Bess Mahoney"
+  },
+  {
+    "id": "ruby_daredevil",
+    "name": "Ruby"
+  },
+  {
+    "id": "lieutenant_perez",
+    "name": "Lieutenant Perez"
+  },
+  {
+    "id": "king_iron_fist",
+    "name": "King"
+  },
+  {
+    "id": "sam_chung",
+    "name": "Sam Chung"
+  },
+  {
+    "id": "sherry_yang",
+    "name": "Sherry Yang"
+  },
+  {
+    "id": "mr_berkowitz",
+    "name": "Mr. Berkowitz"
+  },
+  {
+    "id": "cole_miller",
+    "name": "Cole Miller"
+  },
+  {
+    "id": "rivera_inhumans",
+    "name": "Rivera"
+  },
+  {
+    "id": "council_member_inhumans",
+    "name": "Council Member"
+  },
+  {
+    "id": "mistress",
+    "name": "Mistress"
+  },
+  {
+    "id": "brooks_runaways",
+    "name": "Brooks"
+  },
+  {
+    "id": "young_bride",
+    "name": "Young Bride"
+  },
+  {
+    "id": "rockwell",
+    "name": "Rockwell"
+  },
+  {
+    "id": "buyer",
+    "name": "Buyer"
+  },
+  {
+    "id": "officer_daniels",
+    "name": "Officer Daniels"
+  },
+  {
+    "id": "bo_cloak_and_dagger",
+    "name": "Bo"
+  },
+  {
+    "id": "mr_cavallo",
+    "name": "Mr. Cavallo"
+  },
+  {
+    "id": "mrs_cavallo",
+    "name": "Mrs. Cavallo"
+  },
+  {
+    "id": "crony",
+    "name": "Crony"
+  },
+  {
+    "id": "detective_rivera",
+    "name": "Detective Rivera"
+  },
+  {
+    "id": "tailor_ms_marvel",
+    "name": "Tailor"
+  },
+  {
+    "id": "carlo_five_families",
+    "name": "Carlo"
+  },
+  {
+    "id": "court_officer",
+    "name": "Court Officer"
+  },
+  {
+    "id": "melanie_wonder_man",
+    "name": "Melanie"
+  },
+  {
+    "id": "ruby_williams",
+    "name": "Ruby Williams"
+  },
+  {
+    "id": "hank_spider_noir",
+    "name": "Hank (Spider-Noir)"
+  },
+  {
+    "id": "interrogator",
+    "name": "Interrogator"
+  },
+  {
+    "id": "vanessa_blade_the_series",
+    "name": "Vanessa (Blade: The Series)"
+  },
+  {
+    "id": "ray_collins",
+    "name": "Agent Ray Collins"
+  },
+  {
+    "id": "charlotte_blade_the_series",
+    "name": "Charlotte (Blade: The Series)"
+  },
+  {
+    "id": "lisa_starr",
+    "name": "Lisa Starr"
+  },
+  {
+    "id": "brian_boone",
+    "name": "Detective Brian Boone"
+  },
+  {
+    "id": "glynnis",
+    "name": "Glynnis"
+  },
+  {
+    "id": "mack_sorenson",
+    "name": "Mack Sorenson"
+  },
+  {
+    "id": "fritz_blade_the_series",
+    "name": "Fritz"
+  },
+  {
+    "id": "tucker_moffet",
+    "name": "Tucker Moffet"
+  },
+  {
+    "id": "damek",
+    "name": "Damek"
+  },
+  {
+    "id": "graft",
+    "name": "Graft"
+  },
+  {
+    "id": "donny_flannigan",
+    "name": "Donny Flannigan"
+  },
+  {
+    "id": "alex_blade_the_series",
+    "name": "Alex"
+  },
+  {
+    "id": "mr_taka",
+    "name": "Mr. Taka"
+  },
+  {
+    "id": "professor_caylo",
+    "name": "Professor Caylo"
+  },
+  {
+    "id": "robert_brooks",
+    "name": "Robert Brooks"
+  },
+  {
+    "id": "steppin_razor",
+    "name": "Steppin' Razor"
+  },
+  {
+    "id": "agent_shaw",
+    "name": "Agent Shaw"
+  },
+  {
+    "id": "agent_davis",
+    "name": "Agent Davis"
+  },
+  {
+    "id": "chen_agents_of_shield",
+    "name": "Chen"
+  },
+  {
+    "id": "general_hale",
+    "name": "General Hale"
+  },
+  {
+    "id": "agent_thomas",
+    "name": "Agent Thomas"
+  },
+  {
+    "id": "christian_blake",
+    "name": "Christian Blake"
+  },
+  {
+    "id": "detective_thompson",
+    "name": "Detective Thompson"
+  },
+  {
+    "id": "agent_johnson",
+    "name": "Agent Johnson"
+  },
+  {
+    "id": "victor_luke_cage",
+    "name": "Victor"
+  },
+  {
+    "id": "dr_torres",
+    "name": "Dr. Torres"
+  },
+  {
+    "id": "james_connors",
+    "name": "James Connors"
+  },
+  {
+    "id": "coach",
+    "name": "Coach"
+  },
+  {
+    "id": "mike_on_a_bike",
+    "name": "Mike on a Bike"
+  },
+  {
+    "id": "dr_evans",
+    "name": "Dr. Evans"
+  },
+  {
+    "id": "lee_helstrom",
+    "name": "Lee"
+  },
+  {
+    "id": "howard_walters",
+    "name": "Howard Walters"
+  },
+  {
+    "id": "katerina_wells",
+    "name": "Katerina Wells"
+  },
+  {
+    "id": "handler",
+    "name": "Handler"
+  },
+  {
+    "id": "simon_moorhouse",
+    "name": "Simon Moorhouse"
+  },
+  {
+    "id": "fiona_guthrie",
+    "name": "Fiona Guthrie"
+  },
+  {
+    "id": "ashford",
+    "name": "Ashford"
+  },
+  {
+    "id": "edgar_denning",
+    "name": "Edgar Denning"
+  },
+  {
+    "id": "violette_horton",
+    "name": "Violette Horton"
+  },
+  {
+    "id": "mister_tabb",
+    "name": "Mister Tabb"
+  },
+  {
+    "id": "police_superintendent",
+    "name": "Police Superintendent"
+  },
+  {
+    "id": "field_reporter",
+    "name": "Field Reporter"
+  },
+  {
+    "id": "tattooed_man",
+    "name": "Tattooed Man"
+  },
+  {
+    "id": "coat_check",
+    "name": "Coat Check"
+  },
+  {
+    "id": "interviewer",
+    "name": "Interviewer"
   }
 ]
