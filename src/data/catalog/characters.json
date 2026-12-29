@@ -5,10 +5,6 @@
     "aka": "Iron Man"
   },
   {
-    "id": "young_tony_stark",
-    "name": "Young Tony Stark"
-  },
-  {
     "id": "james_rhodes",
     "name": "James Rhodes",
     "aka": "War Machine"
@@ -549,24 +545,12 @@
     "aka": "Spider-Man"
   },
   {
-    "id": "young_peter_parker",
-    "name": "Young Peter Parker"
-  },
-  {
     "id": "thor",
     "name": "Thor"
   },
   {
-    "id": "young_thor",
-    "name": "Young Thor"
-  },
-  {
     "id": "jane_foster",
     "name": "Jane Foster"
-  },
-  {
-    "id": "young_loki",
-    "name": "Young Loki"
   },
   {
     "id": "loki",
@@ -2463,14 +2447,6 @@
     "aka": "Ant-Man"
   },
   {
-    "id": "young_scott_lang",
-    "name": "Young Scott Lang"
-  },
-  {
-    "id": "old_scott_lang",
-    "name": "Old Scott Lang"
-  },
-  {
     "id": "sue_storm",
     "name": "Sue Storm",
     "aka": "Invisible Woman"
@@ -2577,10 +2553,6 @@
     "id": "peter_quill",
     "name": "Peter Quill",
     "aka": "Star-Lord"
-  },
-  {
-    "id": "young_quill",
-    "name": "Young Quill"
   },
   {
     "id": "gamora",
@@ -2844,16 +2816,8 @@
     "aka": "Black Panther"
   },
   {
-    "id": "young_challa",
-    "name": "Young T'Challa"
-  },
-  {
     "id": "analyst",
     "name": "Analyst"
-  },
-  {
-    "id": "young_tommy",
-    "name": "Young Tommy"
   },
   {
     "id": "mr_lensherr",
@@ -3052,16 +3016,8 @@
     "name": "Tommy Maximoff"
   },
   {
-    "id": "young_wanda",
-    "name": "Young Wanda"
-  },
-  {
     "id": "med_tech",
     "name": "Med Tech"
-  },
-  {
-    "id": "young_pietro",
-    "name": "Young Pietro"
   },
   {
     "id": "toothless_old_woman",
@@ -3198,10 +3154,6 @@
   {
     "id": "dr_hank_pym",
     "name": "Dr. Hank Pym"
-  },
-  {
-    "id": "young_pym",
-    "name": "Young Pym"
   },
   {
     "id": "hope_van_dyne",
@@ -3386,11 +3338,6 @@
   {
     "id": "king_t_chaka",
     "name": "King T'Chaka",
-    "aka": "Black Panther"
-  },
-  {
-    "id": "young_t_chaka",
-    "name": "Young T'Chaka",
     "aka": "Black Panther"
   },
   {
@@ -3900,10 +3847,6 @@
   {
     "id": "dr_teddy_paine",
     "name": "Dr. Teddy Paine"
-  },
-  {
-    "id": "young_teddy_paine",
-    "name": "Younh Teddy Paine"
   },
   {
     "id": "martin",
@@ -4814,10 +4757,6 @@
     "name": "Tullk"
   },
   {
-    "id": "young_ego_facial_reference",
-    "name": "Young Ego Facial Reference"
-  },
-  {
     "id": "sovereign_chambermaid",
     "name": "Sovereign Chambermaid"
   },
@@ -5304,10 +5243,6 @@
     "name": "Driver"
   },
   {
-    "id": "young_yashida",
-    "name": "Young Yashida"
-  },
-  {
     "id": "pilot",
     "name": "Pilot"
   },
@@ -5446,10 +5381,6 @@
   {
     "id": "speaker",
     "name": "Speaker"
-  },
-  {
-    "id": "young_bob",
-    "name": "Young Bob"
   },
   {
     "id": "young_engineer",
@@ -5673,10 +5604,6 @@
     "name": "Federal Bldg. Cleaning Twin"
   },
   {
-    "id": "stryker_at_age",
-    "name": "Stryker at age"
-  },
-  {
     "id": "stryker_soldier_lyman",
     "name": "Stryker Soldier Lyman"
   },
@@ -5766,10 +5693,6 @@
   {
     "id": "lawnmower_man",
     "name": "Lawnmower Man"
-  },
-  {
-    "id": "young_angel",
-    "name": "Young Angel"
   },
   {
     "id": "dr_mccoy_s_assistant",
@@ -5887,10 +5810,6 @@
   {
     "id": "james",
     "name": "James"
-  },
-  {
-    "id": "young_victor",
-    "name": "Young Victor"
   },
   {
     "id": "john_howlett",
@@ -6044,14 +5963,6 @@
   {
     "id": "colonel_hendry",
     "name": "Colonel Hendry"
-  },
-  {
-    "id": "young_erik",
-    "name": "Young Erik"
-  },
-  {
-    "id": "young_raven",
-    "name": "Young Raven"
   },
   {
     "id": "edie_lensherr",
@@ -6664,10 +6575,6 @@
     "name": "Garbage Truck Driver"
   },
   {
-    "id": "strip_club_dj",
-    "name": "Strip Club DJ"
-  },
-  {
     "id": "no5_orange_manager",
     "name": "No5 Orange Manager"
   },
@@ -7089,10 +6996,6 @@
     "aka": "Killmonger"
   },
   {
-    "id": "young_killmonger",
-    "name": "Young Killmonger"
-  },
-  {
     "id": "nakia",
     "name": "Nakia"
   },
@@ -7241,10 +7144,6 @@
     "name": "Thanos Reader"
   },
   {
-    "id": "teenage_groot_reader",
-    "name": "Teenage Groot Reader"
-  },
-  {
     "id": "street_pedestrian",
     "name": "Street Pedestrian"
   },
@@ -7357,10 +7256,6 @@
     "name": "Branding Boy"
   },
   {
-    "id": "older_firefist",
-    "name": "Older Firefist"
-  },
-  {
     "id": "news_cameraman",
     "name": "News Cameraman"
   },
@@ -7417,10 +7312,6 @@
     "name": "Mutant Prisoner"
   },
   {
-    "id": "young_ava",
-    "name": "Young Ava Starr"
-  },
-  {
     "id": "dr_bill_foster",
     "name": "Dr. Bill Foster"
   },
@@ -7455,22 +7346,6 @@
   {
     "id": "catherine_starr",
     "name": "Catherine Starr"
-  },
-  {
-    "id": "young_hank",
-    "name": "Young Hank"
-  },
-  {
-    "id": "young_janet",
-    "name": "Young Janet"
-  },
-  {
-    "id": "young_bill",
-    "name": "Young Bill"
-  },
-  {
-    "id": "young_hope",
-    "name": "Young Hope"
   },
   {
     "id": "whale_boat_captain_daniel_goobler",
@@ -7601,10 +7476,6 @@
   {
     "id": "att_lass",
     "name": "Att-Lass"
-  },
-  {
-    "id": "young_carol",
-    "name": "Young Carol"
   },
   {
     "id": "norex",
@@ -7743,10 +7614,6 @@
     "name": "Drill Sergeant"
   },
   {
-    "id": "young_stan_lee_double",
-    "name": "Young Stan Lee Double"
-  },
-  {
     "id": "car_girl",
     "name": "Car Girl"
   },
@@ -7769,10 +7636,6 @@
   {
     "id": "new_asgard_truck_driver",
     "name": "New Asgard Truck Driver"
-  },
-  {
-    "id": "old_steve_rogers_double",
-    "name": "Old Steve Rogers Double"
   },
   {
     "id": "loki_reader",
@@ -7965,10 +7828,6 @@
     "name": "Sam's Father"
   },
   {
-    "id": "young_illyana",
-    "name": "Young Illyana"
-  },
-  {
     "id": "frozen_cheyenne",
     "name": "Frozen Cheyenne"
   },
@@ -8051,10 +7910,6 @@
     "name": "Wealthy Man"
   },
   {
-    "id": "young_slyvie",
-    "name": "Young Slyvie"
-  },
-  {
     "id": "paperwork_clerk",
     "name": "Paperwork Clerk"
   },
@@ -8113,14 +7968,6 @@
   {
     "id": "dreykov",
     "name": "Dreykov"
-  },
-  {
-    "id": "young_natasha",
-    "name": "Young Natasha"
-  },
-  {
-    "id": "young_yelena",
-    "name": "Young Yelena"
   },
   {
     "id": "antonia",
@@ -8224,14 +8071,6 @@
     "name": "Chancellor Hui"
   },
   {
-    "id": "young_shang_chi",
-    "name": "Young Shang-Chi"
-  },
-  {
-    "id": "teen_shang_chi",
-    "name": "Teen Shang-Chi"
-  },
-  {
     "id": "soo",
     "name": "Soo"
   },
@@ -8270,10 +8109,6 @@
   {
     "id": "wenwu_s_driver",
     "name": "Wenwu's Driver"
-  },
-  {
-    "id": "teen_xialing",
-    "name": "Teen Xialing"
   },
   {
     "id": "wenwu_s_guard",
@@ -8320,14 +8155,6 @@
   {
     "id": "little_simz",
     "name": "Little Simz"
-  },
-  {
-    "id": "young_cletus",
-    "name": "Young Cletus"
-  },
-  {
-    "id": "young_shirek",
-    "name": "Young Shirek"
   },
   {
     "id": "siegfried",
@@ -8542,10 +8369,6 @@
     "name": "Eleanor Bishop"
   },
   {
-    "id": "little_kate_bishop",
-    "name": "Little Kate Bishop"
-  },
-  {
     "id": "greer",
     "name": "Greer"
   },
@@ -8584,14 +8407,6 @@
   {
     "id": "karate_teacher",
     "name": "Karate Teacher"
-  },
-  {
-    "id": "little_maya",
-    "name": "Little Maya"
-  },
-  {
-    "id": "little_kazi",
-    "name": "Little Kazi"
   },
   {
     "id": "little_old_man",
@@ -8886,10 +8701,6 @@
   {
     "id": "bush_pilot",
     "name": "Bush Pilot"
-  },
-  {
-    "id": "young_michael",
-    "name": "Young Michael"
   },
   {
     "id": "ringleader_bully",
@@ -9285,10 +9096,6 @@
     "name": "Alien Woman"
   },
   {
-    "id": "teenage_thor",
-    "name": "Teenage Thor"
-  },
-  {
     "id": "grace",
     "name": "Grace"
   },
@@ -9371,10 +9178,6 @@
   {
     "id": "dancing_god",
     "name": "Dancing God"
-  },
-  {
-    "id": "young_jane",
-    "name": "Young Jane"
   },
   {
     "id": "jane_s_mother",
@@ -10177,10 +9980,6 @@
     "name": "Maria Hill's Mum"
   },
   {
-    "id": "young_skrull_gravik",
-    "name": "Young Skrull Gravik"
-  },
-  {
     "id": "skrull_soren",
     "name": "Skrull Soren"
   },
@@ -10384,10 +10183,6 @@
     "name": "Skrull Woman"
   },
   {
-    "id": "little_monica",
-    "name": "Little Monica"
-  },
-  {
     "id": "aladnean_child",
     "name": "Aladnean Child"
   },
@@ -10438,10 +10233,6 @@
   {
     "id": "tuklo",
     "name": "Tuklo"
-  },
-  {
-    "id": "young_chula",
-    "name": "Young Chula"
   },
   {
     "id": "gretchen_sarnoff",
@@ -10761,10 +10552,6 @@
     "name": "Lorna Wu"
   },
   {
-    "id": "young_lilia",
-    "name": "Young Lilia"
-  },
-  {
     "id": "lilia_s_maestra",
     "name": "Lilia's Maestra"
   },
@@ -10838,20 +10625,8 @@
     "name": "Semyon Chorney"
   },
   {
-    "id": "young_sergei",
-    "name": "Young Sergei"
-  },
-  {
     "id": "bert",
     "name": "Bert"
-  },
-  {
-    "id": "young_dmitri",
-    "name": "Young Dmitri"
-  },
-  {
-    "id": "young_calypso",
-    "name": "Young Calypso"
   },
   {
     "id": "omer_ozdemir",
@@ -10944,14 +10719,6 @@
   {
     "id": "restaurant_man",
     "name": "Restaurant Man"
-  },
-  {
-    "id": "young_calypso_mum",
-    "name": "Young Calypso Mum"
-  },
-  {
-    "id": "young_calypso_dad",
-    "name": "Young Calypso Dad"
   },
   {
     "id": "ruth_bat_seraph",
@@ -11294,10 +11061,6 @@
     "name": "Male Dancer"
   },
   {
-    "id": "young_matt",
-    "name": "Young Matt"
-  },
-  {
     "id": "bastian",
     "name": "Bastian"
   },
@@ -11496,10 +11259,6 @@
   {
     "id": "houston",
     "name": "Houston"
-  },
-  {
-    "id": "young_valentina",
-    "name": "Young Valentina"
   },
   {
     "id": "valentina_s_father",
@@ -11804,10 +11563,6 @@
   {
     "id": "frank_preminger",
     "name": "Frank Preminger"
-  },
-  {
-    "id": "young_simon",
-    "name": "Young Simon"
   },
   {
     "id": "gaffer",
@@ -12427,10 +12182,6 @@
     "name": "Bethany"
   },
   {
-    "id": "young_zack",
-    "name": "Young Zack"
-  },
-  {
     "id": "lord_verdelet",
     "name": "Lord Verdelet"
   },
@@ -12627,10 +12378,6 @@
     "name": "Wilma Cully"
   },
   {
-    "id": "teen_agnes_cully",
-    "name": "Teen Agnes Cully"
-  },
-  {
     "id": "agent_vega",
     "name": "Agent Vega"
   },
@@ -12739,10 +12486,6 @@
     "name": "Hoodlum"
   },
   {
-    "id": "man_on_bench",
-    "name": "Man on Bench"
-  },
-  {
     "id": "mike_li",
     "name": "Mike Li"
   },
@@ -12757,18 +12500,6 @@
   {
     "id": "ssr_informant",
     "name": "SSR Informant"
-  },
-  {
-    "id": "10_year_old_dottie",
-    "name": "10 Year Old Dottie"
-  },
-  {
-    "id": "10_year_old_anya",
-    "name": "10 Year Old Anya"
-  },
-  {
-    "id": "10_year_old_eva",
-    "name": "10 Year Old Eva"
   },
   {
     "id": "seth_honicky",
@@ -12859,10 +12590,6 @@
     "name": "Ground Crewman"
   },
   {
-    "id": "young_peggy",
-    "name": "Young Peggy"
-  },
-  {
     "id": "elderly_teller",
     "name": "Elderly Teller"
   },
@@ -12909,10 +12636,6 @@
   {
     "id": "mabel",
     "name": "Mabel"
-  },
-  {
-    "id": "young_agnes",
-    "name": "Young Agnes"
   },
   {
     "id": "ticket_lady",
@@ -13138,10 +12861,6 @@
   {
     "id": "boxing_referee",
     "name": "Boxing Referee"
-  },
-  {
-    "id": "old_man_at_crossing",
-    "name": "Old Man at Crossing"
   },
   {
     "id": "fisk_bodyguard",
@@ -13381,10 +13100,6 @@
     "name": "Pool Shark"
   },
   {
-    "id": "young_elektra_s_mother",
-    "name": "Young Elektra's Mother"
-  },
-  {
     "id": "first_paramedic",
     "name": "First Paramedic"
   },
@@ -13502,10 +13217,6 @@
     "name": "Lusting Model"
   },
   {
-    "id": "willie_lumpkin",
-    "name": "Willie Lumpkin"
-  },
-  {
     "id": "newsstand_pedestrian",
     "name": "Newsstand Pedestrian"
   },
@@ -13565,10 +13276,6 @@
   {
     "id": "airline_woman",
     "name": "Airline Woman"
-  },
-  {
-    "id": "rejected_wedding_guest",
-    "name": "Rejected Wedding Guest"
   },
   {
     "id": "wedding_security",
@@ -13903,10 +13610,6 @@
     "name": "Billy Koenig"
   },
   {
-    "id": "teenage_grant_ward",
-    "name": "Teenage Grant Ward"
-  },
-  {
     "id": "general_jacobs",
     "name": "General Jacobs"
   },
@@ -13971,14 +13674,6 @@
     "name": "Camper"
   },
   {
-    "id": "young_thomas_ward",
-    "name": "Young Thomas Ward"
-  },
-  {
-    "id": "young_christian_ward",
-    "name": "Young Christian Ward"
-  },
-  {
     "id": "neils",
     "name": "Neils"
   },
@@ -14029,10 +13724,6 @@
   {
     "id": "centipede_soldier",
     "name": "Centipede Soldier"
-  },
-  {
-    "id": "debonair_gentleman",
-    "name": "Debonair Gentleman"
   },
   {
     "id": "nicole_mackenzie",
@@ -14999,10 +14690,6 @@
     "name": "Evita"
   },
   {
-    "id": "young_tyrone",
-    "name": "Young Tyrone"
-  },
-  {
     "id": "delia",
     "name": "Delia"
   },
@@ -15041,10 +14728,6 @@
   {
     "id": "keg_kid",
     "name": "Keg Kid"
-  },
-  {
-    "id": "young_tandy",
-    "name": "Young Tandy"
   },
   {
     "id": "big_chief_roland_duplantier",
@@ -15595,10 +15278,6 @@
   {
     "id": "rosalind_price",
     "name": "Rosalind Price"
-  },
-  {
-    "id": "young_gideon_malick",
-    "name": "Young Gideon Malick"
   },
   {
     "id": "lash",
@@ -16155,14 +15834,6 @@
     "name": "Getty"
   },
   {
-    "id": "teenage_jasper_sitwell",
-    "name": "Teenage Jasper Sitwell"
-  },
-  {
-    "id": "teenage_von_strucker",
-    "name": "Teenage von Strucker"
-  },
-  {
     "id": "professor_steger",
     "name": "Professor Steger"
   },
@@ -16309,10 +15980,6 @@
   {
     "id": "mouse",
     "name": "Mouse"
-  },
-  {
-    "id": "12_year_old_robin",
-    "name": "12-Year-Old Robin"
   },
   {
     "id": "roughneck",
@@ -17536,10 +17203,6 @@
     "name": "Stage Dad"
   },
   {
-    "id": "young_trish",
-    "name": "Young Trish"
-  },
-  {
     "id": "officer_carl_nussbaumer",
     "name": "Officer Carl Nussbaumer"
   },
@@ -17992,14 +17655,6 @@
     "name": "James Wong"
   },
   {
-    "id": "13_year_old_davos",
-    "name": "13 Year Old Davos"
-  },
-  {
-    "id": "12_year_old_davos",
-    "name": "12 Year Old Davos"
-  },
-  {
     "id": "florist",
     "name": "Florist"
   },
@@ -18256,10 +17911,6 @@
     "name": "Initiate"
   },
   {
-    "id": "leslie_ellerh",
-    "name": "Leslie Ellerh"
-  },
-  {
     "id": "oscar_gonzalez",
     "name": "Oscar Gonzalez"
   },
@@ -18270,10 +17921,6 @@
   {
     "id": "ailing_boy",
     "name": "Ailing Boy"
-  },
-  {
-    "id": "toddler_leslie_ellerh",
-    "name": "Toddler Leslie Ellerh"
   },
   {
     "id": "mitch",
@@ -18532,10 +18179,6 @@
     "name": "Dr. Evan Declan"
   },
   {
-    "id": "young_maximus",
-    "name": "Young Maximus"
-  },
-  {
     "id": "mordis",
     "name": "Mordis"
   },
@@ -18568,10 +18211,6 @@
     "name": "Pablo"
   },
   {
-    "id": "young_crystal",
-    "name": "Young Crystal"
-  },
-  {
     "id": "makani",
     "name": "Makani"
   },
@@ -18602,10 +18241,6 @@
   {
     "id": "iridia",
     "name": "Iridia"
-  },
-  {
-    "id": "young_medusa",
-    "name": "Young Medusa"
   },
   {
     "id": "flora",
@@ -18816,10 +18451,6 @@
     "name": "Dr. Katherine Reynolds"
   },
   {
-    "id": "young_daimon",
-    "name": "Young Daimon"
-  },
-  {
     "id": "lily",
     "name": "Lily"
   },
@@ -18834,34 +18465,6 @@
   {
     "id": "h_o_m_e_r",
     "name": "H.O.M.E.R."
-  },
-  {
-    "id": "young_magneto",
-    "name": "Young Magneto"
-  },
-  {
-    "id": "man_in_fair",
-    "name": "Man in Fair"
-  },
-  {
-    "id": "man_dodging_debris",
-    "name": "Man Dodging Debris"
-  },
-  {
-    "id": "waterhose_man",
-    "name": "Waterhose Man"
-  },
-  {
-    "id": "man_in_times_square",
-    "name": "Man in Times Square"
-  },
-  {
-    "id": "school_librarian",
-    "name": "School Librarian"
-  },
-  {
-    "id": "graduation_guest",
-    "name": "Graduation Guest"
   },
   {
     "id": "hope_shlottman",
@@ -19093,10 +18696,6 @@
     "name": "Nurse Chung"
   },
   {
-    "id": "fedex_driver",
-    "name": "FedEx Driver"
-  },
-  {
     "id": "captain_betty_audrey",
     "name": "Captain Betty Audrey"
   },
@@ -19181,14 +18780,6 @@
     "name": "Firefighter"
   },
   {
-    "id": "young_cottonmouth",
-    "name": "Young Cottonmouth"
-  },
-  {
-    "id": "young_adult_cottonmouth",
-    "name": "Young Adult Cottonmouth"
-  },
-  {
     "id": "koko",
     "name": "Koko"
   },
@@ -19231,10 +18822,6 @@
   {
     "id": "amos",
     "name": "Amos"
-  },
-  {
-    "id": "teenage_carl_lucas",
-    "name": "Teenage Carl Lucas"
   },
   {
     "id": "darnell",
@@ -19297,10 +18884,6 @@
     "name": "Candace"
   },
   {
-    "id": "teenage_willis_stryker",
-    "name": "Teenage Willis Stryker"
-  },
-  {
     "id": "soledad",
     "name": "Soledad"
   },
@@ -19357,26 +18940,6 @@
     "name": "Willie Gomez"
   },
   {
-    "id": "bus_passenger",
-    "name": "Bus Passenger"
-  },
-  {
-    "id": "watcher_informant",
-    "name": "Watcher Informant"
-  },
-  {
-    "id": "thirsty_gambler",
-    "name": "Thirsty Gambler"
-  },
-  {
-    "id": "shrinking_car_owner",
-    "name": "Shrinking Car Owner"
-  },
-  {
-    "id": "dapper_dog_walker",
-    "name": "Dapper Dog Walker"
-  },
-  {
     "id": "extremis_soldier",
     "name": "Extremis Soldier"
   },
@@ -19428,5 +18991,93 @@
   {
     "id": "lola",
     "name": "Lola"
+  },
+  {
+    "id": "bob",
+    "name": "Bob"
+  },
+  {
+    "id": "hank",
+    "name": "Hank"
+  },
+  {
+    "id": "colby",
+    "name": "Colby"
+  },
+  {
+    "id": "bill",
+    "name": "Bill"
+  },
+  {
+    "id": "carol",
+    "name": "Carol"
+  },
+  {
+    "id": "michael",
+    "name": "Michael"
+  },
+  {
+    "id": "michael_ddba",
+    "name": "Michael"
+  },
+  {
+    "id": "sergei",
+    "name": "Sergei"
+  },
+  {
+    "id": "sergei_aos",
+    "name": "Sergei"
+  },
+  {
+    "id": "simon",
+    "name": "Simon"
+  },
+  {
+    "id": "zack_starr",
+    "name": "Zack Starr"
+  },
+  {
+    "id": "zack",
+    "name": "Zack"
+  },
+  {
+    "id": "gideon_malick",
+    "name": "Gideon Malick"
+  },
+  {
+    "id": "thomas_ward",
+    "name": "Thomas Ward"
+  },
+  {
+    "id": "anya_red_room",
+    "name": "Anya"
+  },
+  {
+    "id": "eva",
+    "name": "Eva"
+  },
+  {
+    "id": "stan_lee_double",
+    "name": "Stan Lee Double"
+  },
+  {
+    "id": "ego_facial_reference",
+    "name": "Ego Facial Reference"
+  },
+  {
+    "id": "groot_reader",
+    "name": "Groot Reader"
+  },
+  {
+    "id": "elektra_s_mother",
+    "name": "Elektra's Mother"
+  },
+  {
+    "id": "calypso_s_mother",
+    "name": "Calypso's Mother"
+  },
+  {
+    "id": "calypso_s_father",
+    "name": "Calypso's Father"
   }
 ]

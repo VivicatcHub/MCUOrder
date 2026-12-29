@@ -65,7 +65,9 @@ if (positionals.length > 0) {
   // Animated titles carry no cast: voice credits would put voice actors on the wall.
   targets = titles.filter((title) => !title.animated);
 } else {
-  targets = titles.filter((title) => title.cast.length === 0 && !title.animated);
+  targets = titles.filter(
+    (title) => title.cast.length === 0 && !title.animated,
+  );
   if (targets.length === 0) {
     console.log(
       "Every entry already has a cast. Name the ones to re-sync, or pass --all.",
@@ -239,6 +241,9 @@ function parsePart(raw) {
         : null,
   };
 }
+
+// Whatever his cameo is called, Stan Lee plays Stan Lee.
+const STAN_LEE = 7624;
 
 const ambiguous = [];
 const invented = [];
@@ -415,7 +420,9 @@ for (const [index, title] of targets.entries()) {
     )
       continue;
 
-    const part = parsePart(credit.character);
+    const part = parsePart(
+      credit.tmdbId === STAN_LEE ? "Stan Lee" : credit.character,
+    );
     if (!part) continue;
     if (part.uncredited && !withUncredited) continue;
 
