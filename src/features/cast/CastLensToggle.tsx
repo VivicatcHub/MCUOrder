@@ -1,5 +1,5 @@
 import { CastSwitch } from "./CastSwitch";
-import { useCastLens } from "./cast-lens";
+import { useCastLens, type CastLens } from "./cast-lens";
 
 const LENSES = [
   { id: "character", label: "Characters" },
@@ -7,16 +7,25 @@ const LENSES = [
 ] as const;
 
 /** Swaps the cast pictures between comics art and actors. */
-export function CastLensToggle({ className }: { className?: string }) {
-  const [lens, setLens] = useCastLens();
-
+export function LensSwitch({
+  lens,
+  onChange,
+}: {
+  lens: CastLens;
+  onChange: (lens: CastLens) => void;
+}) {
   return (
     <CastSwitch
       label="Show the cast as characters or actors"
       options={LENSES}
       value={lens}
-      onChange={setLens}
-      className={className}
+      onChange={onChange}
     />
   );
+}
+
+/** The same switch, on the choice every title page shares. */
+export function CastLensToggle() {
+  const [lens, setLens] = useCastLens();
+  return <LensSwitch lens={lens} onChange={setLens} />;
 }

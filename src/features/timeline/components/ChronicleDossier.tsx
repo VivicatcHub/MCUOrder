@@ -19,8 +19,8 @@ import {
 } from "@/domain/services/billing";
 import { useWatched } from "@/features/watched/hooks/watched-context";
 import { useSpotlight } from "@/features/spotlight/hooks/useSpotlight";
-import { CastLensToggle } from "@/features/cast/CastLensToggle";
-import { useCastLens } from "@/features/cast/cast-lens";
+import { LensSwitch } from "@/features/cast/CastLensToggle";
+import { usePreviewLens } from "@/features/cast/use-preview-lens";
 import { usePortraits } from "@/features/cast/use-portraits";
 import { ImageZoom } from "@/features/image-zoom/ImageZoom";
 import { RatingPanel } from "@/features/ratings/ratings";
@@ -63,7 +63,7 @@ export function ChronicleDossier({
   const status = statusOf(title);
   const hidden = isHidden(title.id);
   const { spotlight } = useSpotlight();
-  const [lens] = useCastLens();
+  const [lens, setLens] = usePreviewLens(spotlight);
   const imageFor = usePortraits();
 
   const recurring = useMemo(
@@ -201,7 +201,9 @@ export function ChronicleDossier({
             <h3 className="text-xs font-bold tracking-[0.1em] text-muted-foreground">
               Starring
             </h3>
-            {!hidden && faces.length > 0 && <CastLensToggle />}
+            {!hidden && faces.length > 0 && (
+              <LensSwitch lens={lens} onChange={setLens} />
+            )}
           </div>
           {hidden ? (
             <p className="mt-2 flex items-center gap-2 text-xs text-muted-foreground">
