@@ -9,6 +9,7 @@ import {
   type Title,
 } from "../src/domain/entities/title.ts";
 import {
+  DEFAULT_RELEASE,
   isReleaseFilter,
   matchesRelease,
   RELEASE_STATUSES,
@@ -73,6 +74,13 @@ test("matchesRelease filters by stage or by one status", () => {
   for (const status of ["planned", "announced", "abandoned"] as const)
     assert.deepEqual(kept(status), [status]);
   assert.deepEqual(kept("unknown"), ["bare"]);
+});
+
+test("the list opens on the titles that are out", () => {
+  assert.deepEqual(
+    ids(all.filter((entry) => matchesRelease(entry, DEFAULT_RELEASE))),
+    ["out"],
+  );
 });
 
 test("a status is a valid value of ?release= and belongs to Not out", () => {

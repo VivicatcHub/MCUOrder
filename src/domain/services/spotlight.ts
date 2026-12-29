@@ -3,7 +3,11 @@ import { featuresActor } from "./actor-filter";
 import { featuresCharacter } from "./character-filter";
 import { featuresPair } from "./pair-filter";
 import { matchesPhase, type PhaseFilter } from "./phase-filter";
-import { matchesRelease, type ReleaseFilter } from "./release-filter";
+import {
+  DEFAULT_RELEASE,
+  matchesRelease,
+  type ReleaseFilter,
+} from "./release-filter";
 import { matchesRoadTo } from "./road-to-filter";
 import { matchesStudio, type StudioFilter } from "./studio-filter";
 import { matchesType, type TypeFilter } from "./type-filter";
@@ -31,7 +35,7 @@ export const NO_SPOTLIGHT: Spotlight = {
   phase: "all",
   universe: "all",
   watched: "all",
-  release: "all",
+  release: DEFAULT_RELEASE,
   roadTo: null,
 };
 
@@ -64,7 +68,7 @@ export function isSpotlightActive(spotlight: Spotlight): boolean {
     spotlight.phase !== "all" ||
     spotlight.universe !== "all" ||
     spotlight.watched !== "all" ||
-    spotlight.release !== "all" ||
+    spotlight.release !== DEFAULT_RELEASE ||
     spotlight.roadTo !== null
   );
 }

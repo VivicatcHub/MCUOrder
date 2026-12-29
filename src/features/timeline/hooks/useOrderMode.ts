@@ -27,7 +27,7 @@ export function useOrderMode() {
           const params = new URLSearchParams(current);
           if (next === DEFAULT) params.delete(PARAM);
           else params.set(PARAM, next);
-          // Each order starts its own way round: best first, but oldest first.
+          // Each order starts its own way round.
           params.delete(DIRECTION_PARAM);
           return params;
         },

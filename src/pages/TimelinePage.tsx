@@ -2,6 +2,10 @@ import { useCallback, useMemo, useState } from "react";
 import { SlidersHorizontal } from "lucide-react";
 import { useCatalog } from "@/app/providers/catalog-context";
 import { sortTitles } from "@/domain/services/ordering";
+import {
+  DEFAULT_RELEASE,
+  matchesRelease,
+} from "@/domain/services/release-filter";
 import { applySpotlight } from "@/domain/services/spotlight";
 import { resolveRoadToPrerequisites } from "@/domain/services/road-to-filter";
 import type {
@@ -108,6 +112,20 @@ export function TimelinePage() {
     [ordered, spotlight, watched, roadToPrerequisites],
   );
 
+  // With nothing out to show, such as someone cast only in a film to come.
+  const hasUpcoming = useMemo(
+    () =>
+      visible.length === 0 &&
+      spotlight.release === DEFAULT_RELEASE &&
+      applySpotlight(
+        ordered,
+        { ...spotlight, release: "all" },
+        watched,
+        roadToPrerequisites,
+      ).length > 0,
+    [visible, ordered, spotlight, watched, roadToPrerequisites],
+  );
+
   const credits = useMemo(
     () =>
       catalog
@@ -123,7 +141,9 @@ export function TimelinePage() {
 
   const onSearchSelect = useCallback(
     (title: Title) => {
-      if (!visibleIds.has(title.id)) clear();
+      // A title that is not out stays off the opening list: show them all then.
+      if (!visibleIds.has(title.id))
+        clear(matchesRelease(title, DEFAULT_RELEASE) ? undefined : "all");
       setFocus({ id: title.id, at: Date.now() });
     },
     [visibleIds, clear],
@@ -273,16 +293,20 @@ export function TimelinePage() {
               <div>
                 <p className="font-medium">Nothing matches these filters.</p>
                 <p className="mt-1 text-sm text-muted-foreground">
-                  No entry satisfies every filter at once.
+                  {hasUpcoming
+                    ? "Only titles that are not out yet do."
+                    : "No entry satisfies every filter at once."}
                 </p>
-                <Button
-                  variant="outline"
-                  size="sm"
-                  className="mt-4"
-                  onClick={clear}
-                >
-                  Clear filters
-                </Button>
+                <div className="mt-4 flex flex-wrap justify-center gap-2">
+                  {hasUpcoming && (
+                    <Button size="sm" onClick={() => setRelease("all")}>
+                      Show titles not out yet
+                    </Button>
+                  )}
+                  <Button variant="outline" size="sm" onClick={() => clear()}>
+                    Clear filters
+                  </Button>
+                </div>
               </div>
             </div>
           )}

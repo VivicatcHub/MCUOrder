@@ -45,14 +45,14 @@ test("only the two directions pass from the URL", () => {
   assert.equal(isOrderDirection(null), false);
 });
 
-test("dates start oldest first and scores best first", () => {
-  assert.equal(defaultDirectionOf("release"), "ascending");
+test("releases start latest first, the story at its beginning, scores best first", () => {
+  assert.equal(defaultDirectionOf("release"), "descending");
   assert.equal(defaultDirectionOf("chronological"), "ascending");
   assert.equal(defaultDirectionOf("critics"), "descending");
   assert.equal(defaultDirectionOf("audience"), "descending");
   assert.deepEqual(
     ids(sortTitles(LIST, "release")),
-    ids(sortTitles(LIST, "release", "ascending")),
+    ids(sortTitles(LIST, "release", "descending")),
   );
 });
 

@@ -28,7 +28,7 @@ one character or actor, and tick off what you have already watched.
 ## Features
 
 - 📜 **Year by year**: every title numbered in the chosen order, grouped under its year. On wide screens, the title you point at opens on the right with its cast.
-- 🔀 **Two orders**: release date, or chronological (in-universe) order, each one ascending or descending.
+- 🔀 **Two orders**: release date, or chronological (in-universe) order, each one ascending or descending. The list opens on what is already out, latest release first; *Release: All* in the filters brings in the titles to come.
 - ⭐ **Scores**: every title shows its critics' score (the Rotten Tomatoes Tomatometer) and its audience score (TMDB), and the list can be ranked by either, best or worst first. Titles that are not out yet, or that too few people rated, show none.
 - 🧑 **Follow someone**: the faces most often in a lead part sit above the list, for characters or for actors (recasts included). The last tile searches everyone else. Characters from *Avengers: Doomsday* show their comics art, from the Marvel Database; the others show the actor who played them most.
 - 🔗 **Follow a pair**: one character as played by one actor, such as Johnny Storm by Chris Evans rather than by Joseph Quinn. A pair shows the actor; viewed full screen, it shows the actor beside the character's comics art. The link carries both, as in `?c=johnny_storm&a=chris_evans`.

@@ -22,9 +22,12 @@ export function scoreOrderOf(mode: OrderMode): RatingKind | null {
   return mode === "critics" || mode === "audience" ? mode : null;
 }
 
-/** The way each order runs until the visitor turns it: oldest first, best first. */
+/**
+ * The way each order runs until the visitor turns it: the latest release first,
+ * the story from its beginning, the best score first.
+ */
 export function defaultDirectionOf(mode: OrderMode): OrderDirection {
-  return scoreOrderOf(mode) ? "descending" : "ascending";
+  return mode === "chronological" ? "ascending" : "descending";
 }
 
 /** Best first; at the same score, the one more people rated; unscored last. */
@@ -38,8 +41,8 @@ function compareByScore(a: Title, b: Title, kind: RatingKind): number {
 }
 
 /**
- * Turned round, the list is the exact reverse, except that titles without the
- * date or the score it follows stay last.
+ * One direction is the exact reverse of the other, except that titles without
+ * the date or the score the order follows stay last.
  */
 export function sortTitles(
   titles: readonly Title[],
@@ -64,7 +67,8 @@ export function sortTitles(
       return a.franchiseIndex - b.franchiseIndex;
     return a.title.localeCompare(b.title);
   });
-  if (direction === defaultDirectionOf(mode)) return sorted;
+  // The sort above runs dates oldest first and scores best first.
+  if (direction === (kind ? "descending" : "ascending")) return sorted;
 
   const isKnown = (title: Title) =>
     kind

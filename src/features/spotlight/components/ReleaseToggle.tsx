@@ -3,6 +3,7 @@ import { STATUS_ICON } from "@/components/status-icon";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { SegmentedFilter } from "./SegmentedFilter";
 import {
+  DEFAULT_RELEASE,
   isReleaseStatus,
   RELEASE_STAGES,
   RELEASE_STAGE_LABEL,
@@ -31,7 +32,7 @@ export function ReleaseToggle({ value, onChange }: ReleaseToggleProps) {
         options={RELEASE_STAGES}
         labelFor={RELEASE_STAGE_LABEL}
         titleFor={RELEASE_STAGE_TITLE}
-        neutral="all"
+        neutral={DEFAULT_RELEASE}
         onChange={onChange}
       />
       {/* A status only means something for titles that are not out. Pressing

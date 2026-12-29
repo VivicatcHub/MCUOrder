@@ -8,6 +8,9 @@ import {
 /** One value, so "out" can never be combined with a status: ?release=planned */
 export type ReleaseFilter = "all" | "released" | "upcoming" | ReleaseStatus;
 
+/** What the list opens on, and goes back to when the filters are cleared. */
+export const DEFAULT_RELEASE: ReleaseFilter & ReleaseStage = "released";
+
 export const RELEASE_STATUSES: readonly ReleaseStatus[] = [
   "planned",
   "announced",

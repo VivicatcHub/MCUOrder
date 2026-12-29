@@ -13,6 +13,7 @@ import {
   type UniverseFilter,
 } from "@/domain/services/universe-filter";
 import {
+  DEFAULT_RELEASE,
   isReleaseFilter,
   type ReleaseFilter,
 } from "@/domain/services/release-filter";
@@ -54,7 +55,7 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
       phase,
       universe,
       watched: isWatchedFilter(rawWatched) ? rawWatched : "all",
-      release: isReleaseFilter(rawRelease) ? rawRelease : "all",
+      release: isReleaseFilter(rawRelease) ? rawRelease : DEFAULT_RELEASE,
       roadTo,
     }),
     [
@@ -194,7 +195,9 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
   const setRelease = useCallback(
     (value: ReleaseFilter) =>
       patch((params) =>
-        value === "all" ? params.delete(RELEASE) : params.set(RELEASE, value),
+        value === DEFAULT_RELEASE
+          ? params.delete(RELEASE)
+          : params.set(RELEASE, value),
       ),
     [patch],
   );
@@ -207,8 +210,9 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
     [patch],
   );
 
+  /** Back to the opening list, or to one wide enough for what must show in it. */
   const clear = useCallback(
-    () =>
+    (release: ReleaseFilter = DEFAULT_RELEASE) =>
       patch((params) => {
         params.delete(CHARACTER);
         params.delete(ACTOR);
@@ -217,7 +221,8 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
         params.delete(PHASE);
         params.delete(UNIVERSE);
         params.delete(WATCHED);
-        params.delete(RELEASE);
+        if (release === DEFAULT_RELEASE) params.delete(RELEASE);
+        else params.set(RELEASE, release);
         params.delete(ROAD_TO);
       }),
     [patch],
@@ -247,7 +252,7 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
     phase !== ALL_PHASES,
     universe !== ALL_UNIVERSES,
     spotlight.watched !== "all",
-    spotlight.release !== "all",
+    spotlight.release !== DEFAULT_RELEASE,
     roadTo !== null,
   ].filter(Boolean).length;
 
