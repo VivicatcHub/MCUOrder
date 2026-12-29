@@ -1,6 +1,11 @@
 import type { ReactNode } from "react";
 import { Eraser, X } from "lucide-react";
-import type { OrderMode, Title, TitleId } from "@/domain/entities/title";
+import type {
+  OrderDirection,
+  OrderMode,
+  Title,
+  TitleId,
+} from "@/domain/entities/title";
 import type { FilmDependency } from "@/domain/entities/dependency";
 import type { Spotlight } from "@/domain/services/spotlight";
 import type { StudioFilter } from "@/domain/services/studio-filter";
@@ -16,6 +21,7 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
+import { DirectionToggle } from "@/features/timeline/components/DirectionToggle";
 import { OrderToggle } from "@/features/timeline/components/OrderToggle";
 import { RoadToPicker } from "@/features/road-to/components/RoadToPicker";
 import { useWatched } from "@/features/watched/hooks/watched-context";
@@ -34,9 +40,11 @@ export interface FiltersPanelProps {
   dependencies: readonly FilmDependency[];
   spotlight: Spotlight;
   mode: OrderMode;
+  direction: OrderDirection;
   /** Filters set here, the face rail's pick aside. */
   activeCount: number;
   onModeChange: (mode: OrderMode) => void;
+  onDirectionChange: (direction: OrderDirection) => void;
   onStudioChange: (next: StudioFilter) => void;
   onTypeChange: (next: TypeFilter) => void;
   onPhaseChange: (next: PhaseFilter) => void;
@@ -64,8 +72,10 @@ function PanelBody({
   dependencies,
   spotlight,
   mode,
+  direction,
   activeCount,
   onModeChange,
+  onDirectionChange,
   onStudioChange,
   onTypeChange,
   onPhaseChange,
@@ -111,6 +121,11 @@ function PanelBody({
 
       <Group label="Order">
         <OrderToggle mode={mode} onChange={onModeChange} />
+        <DirectionToggle
+          mode={mode}
+          direction={direction}
+          onChange={onDirectionChange}
+        />
       </Group>
 
       <Group label="What to show">

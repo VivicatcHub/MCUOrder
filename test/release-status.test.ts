@@ -88,6 +88,8 @@ test("an abandoned title is never counted, offered next or on a road", () => {
   assert.deepEqual(watchProgress(all, isWatched), { seen: 1, total: 4 });
   assert.equal(nextToWatch([out, abandoned, announced], isWatched), 2);
   assert.equal(nextToWatch([abandoned], () => false), -1);
+  // Newest first, the list opens on titles nobody can watch yet.
+  assert.equal(nextToWatch([announced, abandoned, out], () => false), 2);
 
   const road = new Set(ids(all));
   assert.equal(matchesRoadTo(abandoned, road), false);

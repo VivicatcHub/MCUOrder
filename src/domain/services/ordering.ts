@@ -1,6 +1,6 @@
 import { compareOptionalDates } from "../entities/partial-date.ts";
 import type { RatingKind } from "../entities/rating";
-import type { OrderMode, Title } from "../entities/title";
+import type { OrderDirection, OrderMode, Title } from "../entities/title";
 
 const ORDER_MODES: readonly OrderMode[] = [
   "chronological",
@@ -13,9 +13,18 @@ export function isOrderMode(value: unknown): value is OrderMode {
   return ORDER_MODES.includes(value as OrderMode);
 }
 
+export function isOrderDirection(value: unknown): value is OrderDirection {
+  return value === "ascending" || value === "descending";
+}
+
 /** Whose score the order follows, or null when it follows dates. */
 export function scoreOrderOf(mode: OrderMode): RatingKind | null {
   return mode === "critics" || mode === "audience" ? mode : null;
+}
+
+/** The way each order runs until the visitor turns it: oldest first, best first. */
+export function defaultDirectionOf(mode: OrderMode): OrderDirection {
+  return scoreOrderOf(mode) ? "descending" : "ascending";
 }
 
 /** Best first; at the same score, the one more people rated; unscored last. */
@@ -28,7 +37,15 @@ function compareByScore(a: Title, b: Title, kind: RatingKind): number {
   return two ? 1 : 0;
 }
 
-export function sortTitles(titles: readonly Title[], mode: OrderMode): Title[] {
+/**
+ * Turned round, the list is the exact reverse, except that titles without the
+ * date or the score it follows stay last.
+ */
+export function sortTitles(
+  titles: readonly Title[],
+  mode: OrderMode,
+  direction: OrderDirection = defaultDirectionOf(mode),
+): Title[] {
   const kind = scoreOrderOf(mode);
   const sorted = [...titles];
   sorted.sort((a, b) => {
@@ -47,5 +64,15 @@ export function sortTitles(titles: readonly Title[], mode: OrderMode): Title[] {
       return a.franchiseIndex - b.franchiseIndex;
     return a.title.localeCompare(b.title);
   });
-  return sorted;
+  if (direction === defaultDirectionOf(mode)) return sorted;
+
+  const isKnown = (title: Title) =>
+    kind
+      ? title.ratings[kind] !== null
+      : (mode === "chronological" ? title.loreStart : title.releaseDate) !==
+        null;
+  return [
+    ...sorted.filter(isKnown).reverse(),
+    ...sorted.filter((title) => !isKnown(title)),
+  ];
 }

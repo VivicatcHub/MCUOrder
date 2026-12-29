@@ -4,7 +4,12 @@ import { useCatalog } from "@/app/providers/catalog-context";
 import { sortTitles } from "@/domain/services/ordering";
 import { applySpotlight } from "@/domain/services/spotlight";
 import { resolveRoadToPrerequisites } from "@/domain/services/road-to-filter";
-import type { OrderMode, Title, TitleId } from "@/domain/entities/title";
+import type {
+  OrderDirection,
+  OrderMode,
+  Title,
+  TitleId,
+} from "@/domain/entities/title";
 import {
   creditsFor,
   type SpotlightCredit,
@@ -38,16 +43,28 @@ import { useMediaQuery } from "@/shared/hooks/use-media-query";
 
 const HANDSET_QUERY = "(max-width: 767px)";
 
-const CAPTIONS: Record<OrderMode, string> = {
-  chronological: "The story, in the order it happens",
-  release: "The films, in the order they came out",
-  critics: "Best reviewed first, by Rotten Tomatoes score",
-  audience: "Best liked first, by TMDB score",
+const CAPTIONS: Record<OrderMode, Record<OrderDirection, string>> = {
+  chronological: {
+    ascending: "The story, in the order it happens",
+    descending: "The story, from its end to its beginning",
+  },
+  release: {
+    ascending: "The films, in the order they came out",
+    descending: "The films, newest first",
+  },
+  critics: {
+    ascending: "Worst reviewed first, by Rotten Tomatoes score",
+    descending: "Best reviewed first, by Rotten Tomatoes score",
+  },
+  audience: {
+    ascending: "Least liked first, by TMDB score",
+    descending: "Best liked first, by TMDB score",
+  },
 };
 
 export function TimelinePage() {
   const { status, catalog, error } = useCatalog();
-  const { mode, setMode } = useOrderMode();
+  const { mode, setMode, direction, setDirection } = useOrderMode();
   const {
     spotlight,
     setCharacter,
@@ -74,8 +91,8 @@ export function TimelinePage() {
   const handset = useMediaQuery(HANDSET_QUERY);
 
   const ordered = useMemo(
-    () => (catalog ? sortTitles(catalog.titles, mode) : []),
-    [catalog, mode],
+    () => (catalog ? sortTitles(catalog.titles, mode, direction) : []),
+    [catalog, mode, direction],
   );
 
   const roadToPrerequisites = useMemo(
@@ -124,7 +141,7 @@ export function TimelinePage() {
 
   const caption = isActive
     ? `${visible.length} of ${ordered.length} shown`
-    : CAPTIONS[mode];
+    : CAPTIONS[mode][direction];
 
   const panel: FiltersPanelProps | null = catalog
     ? {
@@ -132,8 +149,10 @@ export function TimelinePage() {
         dependencies: catalog.dependencies,
         spotlight,
         mode,
+        direction,
         activeCount: filterCount,
         onModeChange: setMode,
+        onDirectionChange: setDirection,
         onStudioChange: setStudio,
         onTypeChange: setType,
         onPhaseChange: setPhase,

@@ -23,6 +23,8 @@ export type ReleaseStatus = "planned" | "announced" | "abandoned" | "unknown";
 
 export type OrderMode = "chronological" | "release" | "critics" | "audience";
 
+export type OrderDirection = "ascending" | "descending";
+
 export interface Character {
   readonly id: CharacterId;
   readonly name: string;

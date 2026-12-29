@@ -17,25 +17,25 @@ const ORDERS: {
   {
     value: "chronological",
     label: "Lore",
-    hint: "In the order it happens",
+    hint: "By story date",
     Icon: History,
   },
   {
     value: "release",
     label: "Release",
-    hint: "In the order it came out",
+    hint: "By release date",
     Icon: CalendarDays,
   },
   {
     value: "critics",
     label: "Critics",
-    hint: "Best reviewed first",
+    hint: "By Rotten Tomatoes",
     Icon: Newspaper,
   },
   {
     value: "audience",
     label: "Audience",
-    hint: "Best liked first",
+    hint: "By TMDB score",
     Icon: Users,
   },
 ];
