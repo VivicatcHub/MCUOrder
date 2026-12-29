@@ -946,7 +946,6 @@
     "bullseye": ["underworld"],
     "haroldpool": ["x-men"],
     "zenpool": ["x-men"],
-    "teen": ["mystic-arts", "young-avengers"],
     "jennifer_kale": ["mystic-arts"],
     "alice_wu_gulliver": ["mystic-arts"],
     "mrs_hart": ["civilians"],
@@ -2206,6 +2205,7 @@
       "loki": ["tva"]
     },
     "agatha_all_along": {
+      "billy_maximoff": ["mystic-arts", "young-avengers"],
       "jones": ["civilians"]
     },
     "daredevil_born_again": {

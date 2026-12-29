@@ -10266,7 +10266,7 @@
     "synopsis": "Freed from her Westview spell, Agatha walks the Witches' Road with a teenager who is not what he says.",
     "cast": [
       { "characterId": "agatha_harkness", "actorId": "kathryn_hahn" },
-      { "characterId": "teen", "actorId": "joe_locke" },
+      { "characterId": "billy_maximoff", "actorId": "joe_locke" },
       { "characterId": "jennifer_kale", "actorId": "sasheer_zamata" },
       { "characterId": "alice_wu_gulliver", "actorId": "ali_ahn" },
       { "characterId": "mrs_hart", "actorId": "debra_jo_rupp" },

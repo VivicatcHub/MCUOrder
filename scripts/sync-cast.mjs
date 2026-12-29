@@ -242,8 +242,12 @@ function parsePart(raw) {
   };
 }
 
-// Whatever his cameo is called, Stan Lee plays Stan Lee.
-const STAN_LEE = 7624;
+// TMDB id of an actor to the one part they play, whatever the credit says:
+// Stan Lee's cameos, and Joe Locke, billed as "Teen" in Agatha All Along.
+const ALWAYS_PLAYS = new Map([
+  [7624, "Stan Lee"],
+  [3467732, "Billy Maximoff"],
+]);
 
 const ambiguous = [];
 const invented = [];
@@ -420,9 +424,7 @@ for (const [index, title] of targets.entries()) {
     )
       continue;
 
-    const part = parsePart(
-      credit.tmdbId === STAN_LEE ? "Stan Lee" : credit.character,
-    );
+    const part = parsePart(ALWAYS_PLAYS.get(credit.tmdbId) ?? credit.character);
     if (!part) continue;
     if (part.uncredited && !withUncredited) continue;
 
