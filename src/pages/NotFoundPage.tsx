@@ -1,8 +1,11 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { BrandLogo } from "@/components/brand-logo";
+import { usePageTitle } from "@/shared/hooks/use-page-title";
+import { NOT_FOUND_TITLE } from "@/shared/seo/page-title";
 
 export function NotFoundPage() {
+  usePageTitle(NOT_FOUND_TITLE);
   return (
     <div className="relative grid h-dvh place-items-center overflow-hidden p-8 text-center">
       <div

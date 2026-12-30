@@ -1,5 +1,5 @@
 import type { Title } from "../entities/title";
-import { totalRuntimeMinutes } from "../entities/title";
+import { totalRuntimeMinutes } from "../entities/title.ts";
 
 export function formatMinutes(minutes: number): string {
   const hours = Math.floor(minutes / 60);

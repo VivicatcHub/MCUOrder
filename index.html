@@ -100,7 +100,7 @@
       href="/splash/apple-splash-1620x2160.png"
       media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)"
     />
-    <title>Marvel Order — MCU &amp; Sony chronology</title>
+    <title>Marvel movies and series in order: MCU, Fox &amp; Sony | Marvel Order</title>
     <script>
       // Apply the saved theme before first paint (key: src/features/theme/theme.ts).
       (function () {
@@ -119,6 +119,12 @@
     <style>
       html.light .boot-splash {
         background: #f7f6f2;
+      }
+      /* The text the build writes for search engines, hidden by the splash. */
+      .boot-page {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
       }
       .boot-splash {
         position: fixed;
@@ -139,6 +145,17 @@
         }
       }
     </style>
+    <noscript>
+      <style>
+        .boot-splash {
+          display: none;
+        }
+        .boot-page {
+          position: static;
+          padding: 1rem;
+        }
+      </style>
+    </noscript>
   </head>
   <body>
     <div id="root">

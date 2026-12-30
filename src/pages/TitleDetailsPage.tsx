@@ -58,6 +58,8 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
 import { BrandLoader, BrandLogo } from "@/components/brand-logo";
+import { usePageTitle } from "@/shared/hooks/use-page-title";
+import { NOT_FOUND_TITLE, titlePage } from "@/shared/seo/page-title";
 import { cn } from "@/shared/lib/utils";
 import { ThemePicker } from "@/features/theme/ThemePicker";
 import type { ReactNode } from "react";
@@ -98,6 +100,11 @@ export function TitleDetailsPage() {
   const [searchParams] = useSearchParams();
   const showSupporting = searchParams.get(FULL_CAST) === "1";
 
+  const title = getTitle(titleId);
+  usePageTitle(
+    title ? titlePage(title) : status === "ready" ? NOT_FOUND_TITLE : null,
+  );
+
   if (status === "loading") {
     return <BrandLoader className="h-dvh" />;
   }
@@ -105,7 +112,6 @@ export function TitleDetailsPage() {
   const [firstSeason] = FORMER_TITLES.get(titleId) ?? [];
   if (firstSeason) return <Navigate to={`/title/${firstSeason}`} replace />;
 
-  const title = getTitle(titleId);
   if (!title || !catalog) {
     return (
       <div className="grid h-dvh place-items-center p-8 text-center">

@@ -1,4 +1,4 @@
-import { parseOptionalDate } from "@/domain/entities/partial-date";
+import { parseOptionalDate } from "../../domain/entities/partial-date.ts";
 import type {
   Actor,
   BillingOverride,
@@ -6,16 +6,16 @@ import type {
   Character,
   Franchise,
   Title,
-} from "@/domain/entities/title";
-import type { FilmDependency } from "@/domain/entities/dependency";
+} from "../../domain/entities/title.ts";
+import type { FilmDependency } from "../../domain/entities/dependency.ts";
 import {
   isCharacterGroup,
   type CharacterGroupIndex,
   type GroupTags,
-} from "@/domain/entities/character-group";
-import type { Rating } from "@/domain/entities/rating";
-import { isPlatform, type Streaming } from "@/domain/entities/streaming";
-import { characterIdsOf } from "@/domain/services/actor-filter";
+} from "../../domain/entities/character-group.ts";
+import type { Rating } from "../../domain/entities/rating.ts";
+import { isPlatform, type Streaming } from "../../domain/entities/streaming.ts";
+import { characterIdsOf } from "../../domain/services/actor-filter.ts";
 import type {
   ActorDto,
   BillingOverrideDto,

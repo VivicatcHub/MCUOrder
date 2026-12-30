@@ -3,7 +3,7 @@ import {
   compareDates,
   todayPartialDate,
   type PartialDate,
-} from "../entities/partial-date";
+} from "../entities/partial-date.ts";
 
 // Only the newest release is guarded: as soon as a newer one comes out, the
 // previous one is fair game for everyone.

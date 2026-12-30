@@ -43,6 +43,8 @@ import {
 import { useWatched } from "@/features/watched/hooks/watched-context";
 import { Button } from "@/components/ui/button";
 import { BrandLoader, BrandLogo } from "@/components/brand-logo";
+import { usePageTitle } from "@/shared/hooks/use-page-title";
+import { HOME_TITLE } from "@/shared/seo/page-title";
 import { useMediaQuery } from "@/shared/hooks/use-media-query";
 
 const HANDSET_QUERY = "(max-width: 767px)";
@@ -67,6 +69,7 @@ const CAPTIONS: Record<OrderMode, Record<OrderDirection, string>> = {
 };
 
 export function TimelinePage() {
+  usePageTitle(HOME_TITLE);
   const { status, catalog, error } = useCatalog();
   const { mode, setMode, direction, setDirection } = useOrderMode();
   const {

@@ -4,6 +4,8 @@ import { ArrowLeft } from "lucide-react";
 import { BrandLogo } from "@/components/brand-logo";
 import { Button } from "@/components/ui/button";
 import { ThemePicker } from "@/features/theme/ThemePicker";
+import { usePageTitle } from "@/shared/hooks/use-page-title";
+import { namedPage } from "@/shared/seo/page-title";
 import { cn } from "@/shared/lib/utils";
 import { EXTRAS } from "./extras";
 
@@ -46,6 +48,8 @@ export function ExtrasPage({
   footnote: ReactNode;
   children: ReactNode;
 }) {
+  usePageTitle(namedPage(title));
+
   return (
     <div className="mx-auto min-h-dvh max-w-6xl px-4 pb-16 pt-6 sm:px-6 sm:pt-8">
       <div className="flex items-center justify-between">

@@ -2,6 +2,7 @@ import path from "node:path";
 import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
+import { prerender } from "./build/prerender.ts";
 
 // `tmdbId` is only there so the catalog scripts can match on an id instead of
 // a name; it never reaches the domain. Dropping it from the bundled chunks
@@ -28,7 +29,7 @@ function stripScriptOnlyFields(): Plugin {
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [stripScriptOnlyFields(), react(), tailwindcss()],
+  plugins: [stripScriptOnlyFields(), react(), tailwindcss(), prerender()],
   resolve: {
     alias: {
       "@": path.resolve(import.meta.dirname, "./src"),

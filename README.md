@@ -124,7 +124,12 @@ cp .env.example .env   # then set TMDB_API_KEY (or TMDB_ACCESS_TOKEN)
 ## Deployment
 
 Deployed on [Vercel](https://vercel.com) with the Vite preset (`vercel.json`
-adds the SPA rewrite for `/title/:id` and long-term caching for `/assets/*`).
+serves the pages without their `.html`, redirects the entries that were split
+into seasons and caches `/assets/*` for long).
+
+The build writes one HTML file per title (`build/`), with its own title,
+description, canonical link and text for search engines, plus `sitemap.xml` and
+a `404.html` that answers every unknown address with a real 404.
 
 The feedback button opens a pre-filled GitHub issue (templates in
 `.github/ISSUE_TEMPLATE/`). To collect feedback from people without a GitHub

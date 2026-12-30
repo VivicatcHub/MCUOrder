@@ -3,7 +3,30 @@
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/title/x_men_serie",
+      "destination": "/title/x_men_the_animated_series_season_1",
+      "permanent": true
+    },
+    {
+      "source": "/title/iron_man_serie",
+      "destination": "/title/iron_man_the_animated_series_season_1",
+      "permanent": true
+    },
+    {
+      "source": "/title/fantastic_four",
+      "destination": "/title/fantastic_four_the_animated_series_season_1",
+      "permanent": true
+    },
+    {
+      "source": "/title/spider_man_serie",
+      "destination": "/title/spider_man_the_animated_series_season_1",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",
