@@ -11112,7 +11112,7 @@
   },
   {
     "id": "wonder_man",
-    "title": "Wonder Man",
+    "title": "Wonder Man — Season 1",
     "type": "series",
     "studio": "Marvel Studios",
     "universe": "Earth-616 (Sacred Timeline)",
@@ -12219,5 +12219,28 @@
     "poster": null,
     "imdbId": "tt40056197",
     "tmdbId": 1639237
+  },
+  {
+    "id": "wonder_man_season_2",
+    "title": "Wonder Man — Season 2",
+    "type": "series",
+    "status": "abandoned",
+    "statusNote": "Renewed in March 2026, then canceled in July before its writers' room opened.",
+    "statusSource": "https://au.variety.com/2026/tv/news/wonder-man-canceled-disney-season-2-renewal-39015/",
+    "studio": "Marvel Studios",
+    "universe": "Earth-616 (Sacred Timeline)",
+    "franchiseId": "wonder_man",
+    "franchiseIndex": 2,
+    "phase": null,
+    "releaseDate": null,
+    "loreStart": null,
+    "loreEnd": null,
+    "loreNote": null,
+    "runtimeMinutes": null,
+    "episodes": null,
+    "cast": [],
+    "synopsis": "The second season of Wonder Man, canceled before it was written.",
+    "poster": null,
+    "imdbId": "tt21066182"
   }
 ]
