@@ -280,7 +280,7 @@ if (imdbId && !force) {
 
 const runtime =
   kind === "movie"
-    ? (record.runtime ?? null)
+    ? record.runtime || null // 0 until TMDB knows it
     : (record.episode_run_time?.[0] ?? averageEpisode(seasonRecord) ?? null);
 
 function averageEpisode(seasonEntry) {
