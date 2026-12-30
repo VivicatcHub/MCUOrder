@@ -1,0 +1,1678 @@
+{
+  "fetched": "2026-12-30",
+  "titles": {
+    "the_punisher": {
+      "tmdb": "movie/8867",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-01023b48-d736-40f1-9a92-9272bd2a2355",
+          "in": "AR BE BO BR BZ CA CL CO CR DK DO EC FI GT HN IS JM KR LC LU MX NI NL NO PA PE PT PY SE SG SV TT UY VE"
+        }
+      }
+    },
+    "x_men_the_animated_series_season_1": {
+      "tmdb": "tv/4574",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-8eaac297-16fe-4d83-bb0f-ca0a280b8b82",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "x_men_the_animated_series_season_2": {
+      "tmdb": "tv/4574",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-8eaac297-16fe-4d83-bb0f-ca0a280b8b82",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "x_men_the_animated_series_season_3": {
+      "tmdb": "tv/4574",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-8eaac297-16fe-4d83-bb0f-ca0a280b8b82",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "iron_man_the_animated_series_season_1": {
+      "tmdb": "tv/3097",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-43eb4745-6cf3-4a05-b326-d477204304b1",
+          "in": "AD AL AR AU BA BE BG BO BR BZ CA CL CO CR DK DO EC EE ES FI GB GR GT HK HN HR HU IE IL IS JM JP KR LC LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PY RO RS SE SG SI SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "fantastic_four_the_animated_series_season_1": {
+      "tmdb": "tv/2901",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-be632e74-8ca9-43cb-9f0a-925a35bf3337",
+          "in": "AD AL AR AU BA BE BG BO BR BZ CA CL CO CR DK DO EC EE ES FI FR GB GR GT HK HN HR IE IS JM JP KR LC LT LU LV ME MK MT MX NI NL NO NZ PA PE PY RS SE SG SI SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "spider_man_the_animated_series_season_1": {
+      "tmdb": "tv/888",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/series/wp/5IOvHdSZO9kv",
+          "in": "AD AL AR AU BA BE BG BO BR BZ CA CL CO CR CZ DK DO EC EE ES FI GB GT HK HN HR HU IE IL IS JM KR LC LT LU LV ME MK MX NI NL NO NZ PA PE PL PY RS SE SG SI SK SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "x_men_the_animated_series_season_4": {
+      "tmdb": "tv/4574",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-8eaac297-16fe-4d83-bb0f-ca0a280b8b82",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "spider_man_the_animated_series_season_2": {
+      "tmdb": "tv/888",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/series/wp/5IOvHdSZO9kv",
+          "in": "AD AL AR AU BA BE BG BO BR BZ CA CL CO CR CZ DK DO EC EE ES FI GB GT HK HN HR HU IE IL IS JM KR LC LT LU LV ME MK MX NI NL NO NZ PA PE PL PY RS SE SG SI SK SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "iron_man_the_animated_series_season_2": {
+      "tmdb": "tv/3097",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-43eb4745-6cf3-4a05-b326-d477204304b1",
+          "in": "AD AL AR AU BA BE BG BO BR BZ CA CL CO CR DK DO EC EE ES FI GB GR GT HK HN HR HU IE IL IS JM JP KR LC LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PY RO RS SE SG SI SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "fantastic_four_the_animated_series_season_2": {
+      "tmdb": "tv/2901",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-be632e74-8ca9-43cb-9f0a-925a35bf3337",
+          "in": "AD AL AR AU BA BE BG BO BR BZ CA CL CO CR DK DO EC EE ES FI FR GB GR GT HK HN HR IE IS JM JP KR LC LT LU LV ME MK MT MX NI NL NO NZ PA PE PY RS SE SG SI SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "spider_man_the_animated_series_season_3": {
+      "tmdb": "tv/888",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/series/wp/5IOvHdSZO9kv",
+          "in": "AD AL AR AU BA BE BG BO BR BZ CA CL CO CR CZ DK DO EC EE ES FI GB GT HK HN HR HU IE IL IS JM KR LC LT LU LV ME MK MX NI NL NO NZ PA PE PL PY RS SE SG SI SK SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "x_men_the_animated_series_season_5": {
+      "tmdb": "tv/4574",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-8eaac297-16fe-4d83-bb0f-ca0a280b8b82",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "spider_man_the_animated_series_season_4": {
+      "tmdb": "tv/888",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/series/wp/5IOvHdSZO9kv",
+          "in": "AD AL AR AU BA BE BG BO BR BZ CA CL CO CR CZ DK DO EC EE ES FI GB GT HK HN HR HU IE IL IS JM KR LC LT LU LV ME MK MX NI NL NO NZ PA PE PL PY RS SE SG SI SK SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "spider_man_the_animated_series_season_5": {
+      "tmdb": "tv/888",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/series/wp/5IOvHdSZO9kv",
+          "in": "AD AL AR AU BA BE BG BO BR BZ CA CL CO CR CZ DK DO EC EE ES FI GB GT HK HN HR HU IE IL IS JM KR LC LT LU LV ME MK MX NI NL NO NZ PA PE PL PY RS SE SG SI SK SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "blade": {
+      "tmdb": "movie/36647",
+      "on": {
+        "netflix": {
+          "url": "https://www.netflix.com/title/5670311",
+          "in": "AG AR BB BM BO BR BS BZ CL CO CR DO EC GF GT HN JM LC MX NI PA PE PY SV TC TT UY VE"
+        },
+        "prime": {
+          "in": "GB GG GI IE"
+        },
+        "hbomax": {
+          "url": "https://www.hbomax.com/{locale}/movie/5f6959c1-de3f-4bd4-b279-dc31d9f7aa32",
+          "in": "AG AR BB BE BO BR BS BZ CL CO CR CY DO EC FJ FR GB GR GT GY HK HN ID IE IL IT JM LC MC MT MX MY NI NL PA PE PG PH PK PY SG SV TC TH TT TW UY VE"
+        }
+      }
+    },
+    "x_men": {
+      "tmdb": "movie/36657",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-e9f59c82-de76-4a18-a849-192532ff9b2d",
+          "in": "AD AL AR AT AU BA BE BG BO BR CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JP KR LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TW US UY VE"
+        }
+      }
+    },
+    "blade_ii": {
+      "tmdb": "movie/36586",
+      "on": {
+        "netflix": {
+          "url": "https://www.netflix.com/title/60022707",
+          "in": "AG AR BB BM BO BR BS BZ CL CO CR DO EC GF GT HN JM LC MX NI PA PE PY SV TC TT UY VE"
+        },
+        "prime": {
+          "in": "AG AR BB BM BO BR BS BZ CL CO CR DO EC GB GG GI GT GY HN IE JM LC MX NI PA PE PY SV TC TT UY VE"
+        },
+        "hbomax": {
+          "url": "https://www.hbomax.com/{locale}/movie/482de592-6794-4428-a94d-332e37b96ca3",
+          "in": "AG AR BB BE BO BR BS BZ CL CO CR DO EC FJ FR GT GY HK HN ID IT JM LC MC MX MY NI NL PA PE PG PH PK PY SG SV TC TH TT TW UY VE"
+        }
+      }
+    },
+    "spider_man": {
+      "tmdb": "movie/557",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-0043a9c8-7e34-44e0-8128-e9419ae58868",
+          "in": "JP KR US"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/60004481",
+          "in": "AO AZ BE BY CI CM CV DK EE FI FJ GB GG GH GI GQ HK ID IE IS KE LT LU LV MD MG ML MY MZ NE NG NL NO PH SC SE SG SN TD TH TW TZ UA UG ZA ZM ZW"
+        },
+        "prime": {
+          "in": "AG AO AR BB BM BO BR BS BZ CL CO CR DO EC GT GY HN IN JM JP LC MX NI PA PE PY SV TC TT UY VE"
+        },
+        "hbomax": {
+          "url": "https://www.hbomax.com/{locale}/movie/52c902ab-d1ff-4e18-9326-31641a07ed9a",
+          "in": "AG AL AR BA BB BG BO BR BS BZ CL CO CR CZ DO EC GT GY HN HR HU IT JM LC MD ME MK MX NI PA PE PL PY RO RS SI SK SV TC TT UY VE"
+        }
+      }
+    },
+    "daredevil_2003": {
+      "tmdb": "movie/9480",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-3a33d136-e4c1-4d07-bc6b-f9bb179e86d8",
+          "in": "AR BO BR BZ CL CO CR DO EC GT HN JM LC MX NI PA PE PY SV TT US UY VE"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/60026123",
+          "in": "AD AE AG AL AO AR AT AU AZ BA BB BE BG BH BM BO BR BS BY BZ CH CI CL CM CO CR CV CY CZ DE DK DO DZ EC EE EG ES FI FJ FR GB GF GG GH GI GQ GR GT HK HN HR HU ID IE IL IN IQ IS IT JM JO JP KE KR KW LB LC LI LT LU LV LY MA MD ME MG MK ML MT MU MX MY MZ NE NG NI NL NO NZ OM PA PE PF PH PK PL PS PT PY QA RO RS SA SC SE SG SI SK SM SN SV TD TH TN TR TT TW TZ UA UG UY VE YE ZA ZM ZW"
+        },
+        "prime": {
+          "url": "https://www.primevideo.com/detail/amzn1.dv.gti.94af6fb0-19c1-33cd-abbd-d7d6a5a8d7d1",
+          "in": "AR BO BR BZ CL CO CR EC GB GG GT GY HN IE MX NI PA PE PY SV UY VE"
+        },
+        "hbomax": {
+          "in": "GB IE"
+        }
+      }
+    },
+    "x2": {
+      "tmdb": "movie/36658",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-54748282-5bf7-496c-8db9-a9aa3b7f57ac",
+          "in": "AD AL AR AT AU BA BE BG BO BR CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JP KR LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TW US UY VE"
+        }
+      }
+    },
+    "the_punisher_2004": {
+      "tmdb": "movie/7220",
+      "on": {
+        "disney": {
+          "in": "KR"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/60034557",
+          "in": "BE EE LT LU LV NL"
+        },
+        "hbomax": {
+          "in": "AG AR BB BO BR BS BZ CL CO CR DO EC GT GY HN JM LC MX NI PA PE PY SV TC TT UY VE"
+        }
+      }
+    },
+    "spider_man_2": {
+      "tmdb": "movie/558",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-25ec8dd6-e574-45fa-9a62-97396cdfaf68",
+          "in": "JP KR US"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/60036230",
+          "in": "AZ BE BY DK EE FI FJ GB GG GI HK ID IE IN IS LT LU LV MD MY NL NO PH PK SE SG TH TW UA"
+        },
+        "prime": {
+          "in": "AO IN JP"
+        },
+        "hbomax": {
+          "in": "AG AL AR BA BB BG BO BR BS BZ CL CO CR CZ DO EC GT GY HN HR HU IT JM LC MD ME MK MX NI PA PE PL PY RO RS SI SK SV TC TT UY VE"
+        }
+      }
+    },
+    "blade_trinity": {
+      "tmdb": "movie/36648",
+      "on": {
+        "netflix": {
+          "url": "https://www.netflix.com/title/60036252",
+          "in": "AG AR BB BM BO BR BS BZ CL CO CR DO EC GF GT HN JM LC MX NI PA PE PY SV TC TT UY VE"
+        },
+        "prime": {
+          "in": "AG AR BO BR BS BZ CL CO CR DO EC GB GG GI GY HN IE JM LC MX NI PA PE PY SV TC TT UY VE"
+        },
+        "hbomax": {
+          "url": "https://www.hbomax.com/{locale}/movie/34d875d0-936a-4515-a6c4-087c1a6cb04f",
+          "in": "AG AR BB BE BO BR BS BZ CL CO CR DO EC FJ FR GT GY HK HN ID IT JM LC MC MX MY NI NL PA PE PG PH PK PY SG SV TC TH TT TW UY VE"
+        }
+      }
+    },
+    "elektra": {
+      "tmdb": "movie/9947",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-7b72f10b-85ae-41bb-bb4b-53930414c490",
+          "in": "US"
+        },
+        "prime": {
+          "url": "https://www.primevideo.com/detail/amzn1.dv.gti.44a9f7b8-7c26-9073-23b6-ab7d5f26ec91",
+          "in": "AR BO BR BZ CL CO CR EC GT GY HN MX NI PA PE PY SV UY VE"
+        }
+      }
+    },
+    "fantastic_four_2005": {
+      "tmdb": "movie/9738",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-d6592baa-0dc6-4549-a0cb-3b93a3b0e260",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "x_men_the_last_stand": {
+      "tmdb": "movie/36668",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-e0f6bbed-cea5-41c1-b787-478f21255898",
+          "in": "AD AL AR AT AU BA BE BG BO BR CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JP KR LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TW US UY VE"
+        }
+      }
+    },
+    "blade_the_series": {
+      "tmdb": "tv/4619",
+      "on": {}
+    },
+    "spider_man_3": {
+      "tmdb": "movie/559",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-5faa8ff9-91f6-4130-8357-afbe087cb8a4",
+          "in": "JP KR US"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/70047101",
+          "in": "AD AO AZ BE BY CH CI CM CV DK DZ EE FI FJ FR GB GF GG GH GI GQ HK ID IE IS KE LT LU LV MA MC MD MG ML MU MY MZ NE NG NL NO PF PH PT SC SE SG SN TD TH TN TW TZ UA UG ZA ZM ZW"
+        },
+        "prime": {
+          "in": "AO IN JP"
+        },
+        "hbomax": {
+          "in": "AG AL AR BA BB BG BO BR BS BZ CL CO CR CZ DO EC GT GY HN HR HU IT JM LC MD ME MK MX NI PA PE PL PY RO RS SI SK SV TC TT UY VE"
+        }
+      }
+    },
+    "fantastic_four_rise_of_the_silver_surfer": {
+      "tmdb": "movie/1979",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-06810fd3-a12e-4185-829b-36b3c814ce97",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "iron_man": {
+      "tmdb": "movie/1726",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-0c520152-b81f-4c20-9310-003debd1947e",
+          "in": "AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/70080038",
+          "in": "AD ES JP"
+        },
+        "prime": {
+          "in": "JP"
+        }
+      }
+    },
+    "the_incredible_hulk": {
+      "tmdb": "movie/1724",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-30d00f7b-331a-4f43-b9e1-1989d39cb1a3",
+          "in": "AL AU BA CA FR GB HU IE JP KR LU ME MK NL NZ PL RS SG US"
+        },
+        "prime": {
+          "in": "JP"
+        }
+      }
+    },
+    "punisher_war_zone": {
+      "tmdb": "movie/13056",
+      "on": {
+        "disney": {
+          "in": "KR"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/70099114",
+          "in": "BE EE LT LU LV NL NZ"
+        },
+        "prime": {
+          "in": "GB GG GI IE"
+        }
+      }
+    },
+    "x_men_origins_wolverine": {
+      "tmdb": "movie/2080",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-82480f3f-6f11-4feb-8c4e-b32c0aca2c53",
+          "in": "AD AL AR AT AU BA BE BG BO BR CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JP KR LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TW US UY VE"
+        }
+      }
+    },
+    "iron_man_2": {
+      "tmdb": "movie/10138",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-85c5529d-c053-4fa4-9957-4906eb5aedc6",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "thor": {
+      "tmdb": "movie/10195",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-479d41e3-8438-4ba4-b93d-8223220e069c",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "x_men_first_class": {
+      "tmdb": "movie/49538",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-9f9e9ae3-88d8-467b-8969-28d253cc4687",
+          "in": "AD AL AR AT AU BA BE BG BO BR CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JP KR LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TW US UY VE"
+        }
+      }
+    },
+    "captain_america_the_first_avenger": {
+      "tmdb": "movie/1771",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-8e68c43a-117c-4f4d-b217-0db106a1a614",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "marvel_one_shot_the_consultant": {
+      "tmdb": "movie/76122",
+      "on": {
+        "disney": {
+          "in": "DE US"
+        }
+      }
+    },
+    "marvel_one_shot_a_funny_thing_happened_on_the_way_to_thor_s_hammer": {
+      "tmdb": "movie/76535",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-b45838e2-aa7a-4985-923d-9fe949e40ece",
+          "in": "DE US"
+        }
+      }
+    },
+    "the_avengers": {
+      "tmdb": "movie/24428",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-3a5596d6-5133-4a8e-8d21-00e1531a4e0f",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "the_amazing_spider_man": {
+      "tmdb": "movie/1930",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-f43ffe63-2c96-4b6c-8fae-84d0d22d6466",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CH CL CO CR CZ DE DK DO EC ES FI FR GB GR GT HN HR HU IE IL IS IT JM JP KR LC LI LU ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT US UY VE"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/70208599",
+          "in": "AD AO AZ BE BY CI CM CV EE ES FJ FR GB GG GH GI GQ HK ID IE IN KE LT LU LV MD MG ML MY MZ NE NG NL PH PK PT SC SG SN TD TH TW TZ UA UG ZA ZM ZW"
+        },
+        "prime": {
+          "in": "AO IN JP NZ"
+        },
+        "hbomax": {
+          "in": "AG AL AR BA BB BG BO BR BS BZ CL CO CR CZ DO EC GT GY HN HR HU IT JM LC MD ME MK MX NI PA PE PL PY RO RS SI SK SV TC TT UY VE"
+        }
+      }
+    },
+    "marvel_one_shot_item_47": {
+      "tmdb": "movie/119569",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-2cd46937-17fe-4ada-8de4-0972f2763f1c",
+          "in": "AR AT AU BE BO BR BZ CA CH CL CO CR DE DK DO EC EE ES FI FR GB GT HK HN HU IE IS IT JM JP KR LC LI LT LU LV MX NI NL NO NZ PA PE PT PY SE SG SM SV TT TW US UY VE"
+        }
+      }
+    },
+    "iron_man_3": {
+      "tmdb": "movie/68721",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-e8569c2d-85ec-42a4-8811-b2618d494a40",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "the_wolverine": {
+      "tmdb": "movie/76170",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-0f3b4bfe-aa16-43f2-8a11-d5586c6e6c8f",
+          "in": "AD AL AR AT AU BA BE BG BO BR CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JP KR LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TW US UY VE"
+        },
+        "hbomax": {
+          "in": "US"
+        }
+      }
+    },
+    "agents_of_shield_season_1": {
+      "tmdb": "tv/1403",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-63516dff-91f8-4deb-b110-d22552f329cb",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "marvel_one_shot_agent_carter": {
+      "tmdb": "movie/211387",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-5e7f5aa1-b3ea-4cd3-983f-c5cda970fb0a",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR DE DK DO EC EE ES FI FR GB GT HK HN HR HU IE IS IT JM JP KR LC LI LT LU LV ME MK MX NI NL NO NZ PA PE PT PY RS SE SG SI SM SV TT TW US UY VE"
+        }
+      }
+    },
+    "thor_the_dark_world": {
+      "tmdb": "movie/76338",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-7c4f4e28-4152-4f64-90ec-8b7f682c33d4",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "captain_america_the_winter_soldier": {
+      "tmdb": "movie/100402",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-ef333a5c-b855-4d3e-a7d9-d9e142b6dc7d",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "the_amazing_spider_man_2": {
+      "tmdb": "movie/102382",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-c21c733a-18f4-4cdc-b1e8-1ff6b996c0a3",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CH CL CO CR CZ DE DK DO EC ES FI FR GB GR GT HN HR HU IE IL IS IT JM JP KR LC LI LU ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT US UY VE"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/70293702",
+          "in": "AD AO AZ BE BY CH CI CM CV DK DZ EE ES FI FJ FR GB GF GG GH GI GQ HK ID IE IN KE LT LU LV MA MC MD MG ML MU MY MZ NE NG NL NO PF PH PK PT SC SE SG SN TD TH TN TW TZ UA UG ZA ZM ZW"
+        },
+        "prime": {
+          "in": "IN JP"
+        },
+        "hbomax": {
+          "in": "AG AL AR BA BB BG BO BR BS BZ CL CO CR CZ DO EC GT GY HN HR HU IT JM LC MD ME MK MX NI PA PE PL PY RO RS SI SK SV TC TT UY VE"
+        }
+      }
+    },
+    "x_men_days_of_future_past": {
+      "tmdb": "movie/127585",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-5b3d1005-eb3b-41bb-8ac6-a025263d8106",
+          "in": "AD AL AR AT AU BA BE BG BO BR CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JP KR LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TW US UY VE"
+        }
+      }
+    },
+    "guardians_of_the_galaxy": {
+      "tmdb": "movie/118340",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-c9ee959b-7249-4a4c-9708-9ffd1ddb00f1",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "agents_of_shield_season_2": {
+      "tmdb": "tv/1403",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-63516dff-91f8-4deb-b110-d22552f329cb",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "marvel_s_agent_carter_season_1": {
+      "tmdb": "tv/61550",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-e4cbebda-a890-4e99-9a29-40d2162f7d46",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "daredevil_season_1": {
+      "tmdb": "tv/61889",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-b03f0bdc-ebd5-44df-a16a-1a180a88873a",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "avengers_age_of_ultron": {
+      "tmdb": "movie/99861",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-39740da6-d484-471b-8dd7-a70c6151d705",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "whih_newsfront_season_1": {
+      "tmdb": "tv/69069",
+      "on": {}
+    },
+    "ant_man": {
+      "tmdb": "movie/102899",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-af42798c-b9db-457f-b748-5e1f029c1ece",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "agents_of_shield_season_3": {
+      "tmdb": "tv/1403",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-63516dff-91f8-4deb-b110-d22552f329cb",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "marvel_s_jessica_jones": {
+      "tmdb": "tv/38472",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-6e31f304-024a-41a2-97a5-5a7ced0345a8",
+          "in": "AD AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "marvel_s_agent_carter_season_2": {
+      "tmdb": "tv/61550",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-e4cbebda-a890-4e99-9a29-40d2162f7d46",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "deadpool": {
+      "tmdb": "movie/293660",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-17854bdb-0121-4327-80a0-699fdecd1aaa",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "daredevil_season_2": {
+      "tmdb": "tv/61889",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-b03f0bdc-ebd5-44df-a16a-1a180a88873a",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "whih_newsfront_season_2": {
+      "tmdb": "tv/69069",
+      "on": {}
+    },
+    "captain_america_civil_war": {
+      "tmdb": "movie/271110",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-2fe7e94e-8b24-4a75-8fc8-969c2a16959e",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "x_men_apocalypse": {
+      "tmdb": "movie/246655",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-3ea207ed-b92e-4e71-9ce6-5c0d8afd4265",
+          "in": "AD AL AR AT AU BA BE BG BO BR CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JP KR LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TW US UY VE"
+        }
+      }
+    },
+    "team_thor": {
+      "tmdb": "movie/413279",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-abc1bb00-77b3-40e0-b1e6-dad2739f2236",
+          "in": "DE US"
+        }
+      }
+    },
+    "agents_of_shield_season_4": {
+      "tmdb": "tv/1403",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-63516dff-91f8-4deb-b110-d22552f329cb",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "marvel_s_luke_cage": {
+      "tmdb": "tv/62126",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-0e8ba0c3-47da-44d4-bab5-1c6f5d6e61a0",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "doctor_strange": {
+      "tmdb": "movie/284052",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-43a741e8-2369-4577-9bec-ef94f4aaae0b",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "agents_of_shield_slingshot": {
+      "tmdb": "tv/69088",
+      "on": {}
+    },
+    "team_thor_part_2": {
+      "tmdb": "movie/441829",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-6d346cdb-d46c-43af-b6c2-eb47c56b1426",
+          "in": "DE US"
+        }
+      }
+    },
+    "logan": {
+      "tmdb": "movie/263115",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-7c1743ec-7cd6-4da4-9e8c-b713ad4e634a",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "iron_fist_season_1": {
+      "tmdb": "tv/62127",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-d251acf8-4a1a-48d1-b3b7-d9513afeaac0",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "guardians_of_the_galaxy_vol_2": {
+      "tmdb": "movie/283995",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-9fcd7087-c151-49dc-aeb9-b2f9943fd4e6",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "spider_man_homecoming": {
+      "tmdb": "movie/315635",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-5b2b999a-045e-4d89-af52-390c257178db",
+          "in": "AD AL AT AU BA BE BG CH CZ DE DK ES FI FR GB GR HR HU IE IL IS IT JP KR LI LU ME MK MT NL NO NZ PL PT RO RS SE SG SI SK SM TR US"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/80166369",
+          "in": "AD AO AZ BE BY CH CI CM CV DK DZ EE FI FR GF GH GQ IL IN IS KE KR LT LU LV MA MC MD MG ML MU MZ NE NG NL NO PF PK SC SE SN TD TN TR TZ UA UG ZA ZM ZW"
+        },
+        "prime": {
+          "in": "AU IN JP NZ"
+        },
+        "hbomax": {
+          "url": "https://www.hbomax.com/{locale}/movie/7f004664-80b9-4a8c-a4f1-5405ff9c67a5",
+          "in": "AG AL AR BA BB BE BG BO BR BS BZ CL CO CR CZ DO EC FR GT GY HN HR HU IT JM LC MC MD ME MK MX NI PA PE PL PY RO RS SI SK SV TC TT UY VE"
+        },
+        "apple": {
+          "url": "https://tv.apple.com/movie/umc.cmc.2sbgqu6gpbevxnjjhfd4ahuvn",
+          "in": "AU CA GB IE NZ"
+        }
+      }
+    },
+    "the_defenders": {
+      "tmdb": "tv/62285",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-61687bed-4a66-4657-9252-df80ca1d1fbc",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU ID IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "inhumans": {
+      "tmdb": "tv/68716",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-f93e8212-c6c0-4a2f-a147-ad220f3481c8",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RS SE SG SI SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "thor_ragnarok": {
+      "tmdb": "movie/284053",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-766280de-0c00-4781-a388-2c85c5b4e259",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "the_punisher_season_1": {
+      "tmdb": "tv/67178",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-bbe154ae-af21-49dd-8129-90077e61c991",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "runaways_season_1": {
+      "tmdb": "tv/67466",
+      "on": {
+        "prime": {
+          "in": "GB"
+        }
+      }
+    },
+    "agents_of_shield_season_5": {
+      "tmdb": "tv/1403",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-63516dff-91f8-4deb-b110-d22552f329cb",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "black_panther": {
+      "tmdb": "movie/284054",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-8904b1b5-da2c-4ff1-b389-dc81825559fd",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "team_darryl": {
+      "tmdb": "movie/505945",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-4750ff79-de75-4660-9bee-e610ed6bcb56",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR DE DK DO EC EE ES FI FR GB GT HK HN HR HU IE IS IT JM JP KR LC LI LT LU LV ME MK MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SM SV TT TW US UY VE"
+        }
+      }
+    },
+    "jessica_jones_season_2": {
+      "tmdb": "tv/38472",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-6e31f304-024a-41a2-97a5-5a7ced0345a8",
+          "in": "AD AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "avengers_infinity_war": {
+      "tmdb": "movie/299536",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-9a136e06-852a-41bf-b71d-fa061cb43225",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "deadpool_2": {
+      "tmdb": "movie/383498",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-bdcd5a83-ad6e-428f-8c34-63a9cf695048",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        },
+        "hbomax": {
+          "in": "US"
+        }
+      }
+    },
+    "cloak_and_dagger_season_1": {
+      "tmdb": "tv/66190",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/series/wp/4mUMHeti2YCc",
+          "in": "AD AR AT AU BE BO BR BZ CA CH CL CO CR DE DK DO EC ES FI GB GT HK HN IE IS JM JP KR LC LI LU MX NI NL NO NZ PA PE PT PY SE SG SV TT TW UY VE"
+        }
+      }
+    },
+    "luke_cage_season_2": {
+      "tmdb": "tv/62126",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-0e8ba0c3-47da-44d4-bab5-1c6f5d6e61a0",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "ant_man_and_the_wasp": {
+      "tmdb": "movie/363088",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-3533ca7b-e187-4bf5-a65c-7c903cd2d4ad",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "iron_fist_season_2": {
+      "tmdb": "tv/62127",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-d251acf8-4a1a-48d1-b3b7-d9513afeaac0",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "venom": {
+      "tmdb": "movie/335983",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-bb08b525-6d07-4149-83e8-f06d2f99c293",
+          "in": "JP KR US"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/80991034",
+          "in": "AD AO CH CI CM CV DZ FR GF GH GQ IS KE KR MA MC MG ML MU MZ NE NG PF PT SC SN TD TN TZ UG ZA ZM ZW"
+        },
+        "prime": {
+          "in": "AD AO ES FR GF IN JP MC NL PF"
+        },
+        "hbomax": {
+          "in": "AG AR BB BO BR BS BZ CL CO CR DK DO EC FI GT GY HN IT JM LC MX NI NO PA PE PY SE SV TC TT UY VE"
+        }
+      }
+    },
+    "daredevil_season_3": {
+      "tmdb": "tv/61889",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-b03f0bdc-ebd5-44df-a16a-1a180a88873a",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "spider_man_into_the_spider_verse": {
+      "tmdb": "movie/324857",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-e4cd7619-7c84-4b4d-acf0-f53ca1b442a3",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CH CL CO CR CZ DE DK DO EC ES FI FR GB GR GT HN HR HU IE IL IS IT JM JP KR LC LI LU ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT UY VE"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/81002747",
+          "in": "AO AZ BE BY CA CI CM CV DK EE FI FJ GH GQ HK ID IS KE KR LT LU LV MD MG ML MY MZ NE NG NL NO PH PT SC SE SG SN TD TH TR TW TZ UA UG US ZA ZM ZW"
+        },
+        "prime": {
+          "in": "AO AU IN JP NZ"
+        },
+        "hbomax": {
+          "url": "https://www.hbomax.com/{locale}/movie/ab9d654a-7972-4fd9-9514-fb90280063c8",
+          "in": "AL BA BE BG CZ FR HR HU IT MC MD ME MK PL RO RS SI SK"
+        }
+      }
+    },
+    "runaways_season_2": {
+      "tmdb": "tv/67466",
+      "on": {
+        "prime": {
+          "in": "GB"
+        }
+      }
+    },
+    "the_punisher_season_2": {
+      "tmdb": "tv/67178",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-bbe154ae-af21-49dd-8129-90077e61c991",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "captain_marvel": {
+      "tmdb": "movie/299537",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-1e383a14-1ea6-4345-9ab8-fd37618669af",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "cloak_and_dagger_season_2": {
+      "tmdb": "tv/66190",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/series/wp/4mUMHeti2YCc",
+          "in": "AD AR AT AU BE BO BR BZ CA CH CL CO CR DE DK DO EC ES FI GB GT HK HN IE IS JM JP KR LC LI LU MX NI NL NO NZ PA PE PT PY SE SG SV TT TW UY VE"
+        }
+      }
+    },
+    "avengers_endgame": {
+      "tmdb": "movie/299534",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-b39aa962-be56-4b09-a536-98617031717f",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "agents_of_shield_season_6": {
+      "tmdb": "tv/1403",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-63516dff-91f8-4deb-b110-d22552f329cb",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "dark_phoenix": {
+      "tmdb": "movie/320288",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-180356b5-0596-4333-891f-e48c526a0803",
+          "in": "AD AR AT AU BA BE BG BO BR CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JP KR LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TW US UY VE"
+        }
+      }
+    },
+    "jessica_jones_season_3": {
+      "tmdb": "tv/38472",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-6e31f304-024a-41a2-97a5-5a7ced0345a8",
+          "in": "AD AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "spider_man_far_from_home": {
+      "tmdb": "movie/429617",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-2ca3cca0-bd2b-4934-93c0-c03d27fb249e",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CH CL CO CR CZ DE DK DO EC ES FI FR GB GR GT HN HR HU IE IL IS IT JM JP KR LC LI LU ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT US UY VE"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/81055822",
+          "in": "AD AO AZ BE BY CA CH CI CM CV DK DZ EE FI FR GF GH GQ IS IT KE KR LT LU LV MA MC MD MG ML MT MU MZ NE NG NL NO PF SC SE SM SN TD TN TR TZ UA UG ZA ZM ZW"
+        },
+        "prime": {
+          "in": "AO AU IN JP NZ"
+        },
+        "hbomax": {
+          "url": "https://www.hbomax.com/{locale}/movie/18c1a678-2056-4667-b872-f7465f60cb31",
+          "in": "AL BA BE BG CZ FR HR HU IT MC MD ME MK PL RO RS SI SK"
+        },
+        "apple": {
+          "url": "https://tv.apple.com/movie/umc.cmc.1xnsjqmhn8a93iy2vgj36w3d1",
+          "in": "AG AR AT AU AZ BE BM BO BR BS BZ CA CH CL CO CR CV CY CZ DE DK EC EE ES FI FJ GB GH GT HK HU IE IL IT JP KR LU MD MT MU MX MY MZ NI NL NO NZ PA PE PH PL PT PY SE SI SK SV TT TW UA VE ZA"
+        }
+      }
+    },
+    "peter_s_to_do_list": {
+      "tmdb": "movie/758025",
+      "on": {}
+    },
+    "runaways_season_3": {
+      "tmdb": "tv/67466",
+      "on": {
+        "prime": {
+          "in": "GB"
+        }
+      }
+    },
+    "agents_of_shield_season_7": {
+      "tmdb": "tv/1403",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-63516dff-91f8-4deb-b110-d22552f329cb",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "the_new_mutants": {
+      "tmdb": "movie/340102",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-8799f3bc-ac02-40ec-b7a2-174d51450d31",
+          "in": "AD AR AT AU BE BO BR CA CH CL CO CR DE DO EC ES FR GB GR GT HK HN IE IL JP KR LI LU MT MX NI NL NZ PA PE PY SG SV TR TW US UY VE"
+        }
+      }
+    },
+    "helstrom": {
+      "tmdb": "tv/88987",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-363e6454-0b7d-433c-b29b-d4a6059504e3",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR DE DK DO EC EE ES FI FR GB GT HK HN HR IE IL IS IT JM JP KR LC LI LT LU LV ME MK MX NI NL NO NZ PA PE PT PY RS SE SG SI SM SV TT TW UY VE"
+        }
+      }
+    },
+    "wandavision": {
+      "tmdb": "tv/85271",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-90affd1f-0851-48bc-9cab-c142d5c9c20c",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "the_falcon_and_the_winter_soldier": {
+      "tmdb": "tv/88396",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-3c08a31a-2350-4aaf-90d0-88def4c551bf",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "loki_season_1": {
+      "tmdb": "tv/84958",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "black_widow": {
+      "tmdb": "movie/497698",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-d9cd6bd1-bcf8-4a3b-8f92-0fdd4f79ac08",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "what_if": {
+      "tmdb": "tv/91363",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-fc588cfe-ff2b-4a44-abbd-d76359ce778f",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "shang_chi": {
+      "tmdb": "movie/566525",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-92243dd0-bcfe-4365-ae76-1fa3cf1a2ab9",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "venom_let_there_be_carnage": {
+      "tmdb": "movie/580489",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-7736ef97-411a-469f-b333-b2eb51eabd18",
+          "in": "JP KR US"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/81199145",
+          "in": "CH FR GB GG GI IE IN IS IT JP KR MC MT NZ PK PT SM"
+        },
+        "prime": {
+          "in": "AD AG AR BB BM BO BR BS BZ CL CO CR DO EC ES GT GY HN JM JP LC MX NI NL NZ PA PE PY SV TC TT UY VE"
+        },
+        "hbomax": {
+          "in": "IT"
+        }
+      }
+    },
+    "eternals": {
+      "tmdb": "movie/524434",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-b042efa2-6650-48fd-bf35-ea285a5a5649",
+          "in": "AD AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "hawkeye": {
+      "tmdb": "tv/88329",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-128482e8-a9bc-4289-9c0d-83a975d823f3",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "spider_man_no_way_home": {
+      "tmdb": "movie/634649",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-295fb45a-c8bb-477e-816f-b0706b4d9984",
+          "in": "AD AR AT BA BE BG BO BR BZ CH CL CO CR CZ DE DO EC ES FR GB GR GT HN HR HU IE IL IS IT JM JP KR LC LI LU ME MK MT MX NI NL PA PE PL PT PY RO RS SG SI SK SM SV TR TT US UY VE"
+        },
+        "netflix": {
+          "in": "AZ BY CY EE GR IL IS LT LV MD UA"
+        },
+        "prime": {
+          "in": "JP NZ"
+        },
+        "hbomax": {
+          "url": "https://www.hbomax.com/{locale}/movie/3caca27a-ae28-478f-8da5-d8f328986cae",
+          "in": "BE FR IT MC PL"
+        }
+      }
+    },
+    "moon_knight": {
+      "tmdb": "tv/92749",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-330062c7-20c5-45e1-b6c5-e1e096055d75",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "morbius": {
+      "tmdb": "movie/526896",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-1b3ee63f-ab74-49b8-a290-1fc9fcff807c",
+          "in": "GR MT US"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/81198933",
+          "in": "AL BA BG CZ HR HU ME MK RO RS SI SK"
+        },
+        "prime": {
+          "in": "AG AR BB BM BO BR BS BZ CL CO CR DO EC GT GY HN JM JP LC MX NI PA PE PY SV TC TT UY VE"
+        },
+        "hbomax": {
+          "in": "IT"
+        }
+      }
+    },
+    "doctor_strange_in_the_multiverse_of_madness": {
+      "tmdb": "movie/453395",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-2f51b691-b22a-42be-9c19-6bbabd2563e4",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "ms_marvel": {
+      "tmdb": "tv/92782",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-7bf8d7e6-9739-4fee-86c0-f4afc48b152c",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "thor_love_and_thunder": {
+      "tmdb": "movie/616037",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-0007d7a0-2515-411e-9294-2de6a7b8d00e",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "i_am_groot": {
+      "tmdb": "tv/232125",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-38f451b9-22df-4784-b580-4e4db4b92dba",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "she_hulk": {
+      "tmdb": "tv/92783",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-b1c3c897-b925-4236-88e4-1ceed3623a46",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "werewolf_by_night": {
+      "tmdb": "movie/894205",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-ad2fd4e8-062b-45b9-b2c5-8b8779873e48",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "black_panther_wakanda_forever": {
+      "tmdb": "movie/505642",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-86e14fdb-3841-4282-ad38-07c8c4aab4b6",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "the_guardians_of_the_galaxy_holiday_special": {
+      "tmdb": "movie/774752",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-1a15fe60-3236-4242-a699-a4e3392cf112",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "moon_girl_and_devil_dinosaur_season_1": {
+      "tmdb": "tv/92788",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-ca11edde-47ff-4740-898e-f3913afb88db",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TT TW US UY VE"
+        }
+      }
+    },
+    "ant_man_and_the_wasp_quantumania": {
+      "tmdb": "movie/640146",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-eb1453f3-48aa-4af0-85f5-8ca4916c7415",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "guardians_of_the_galaxy_vol_3": {
+      "tmdb": "movie/447365",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-820f0ded-3254-42c5-a7e4-7c044ff6dd65",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "spider_man_across_the_spider_verse": {
+      "tmdb": "movie/569094",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-70cc6534-1c7f-4462-87a4-3080c49ac9bc",
+          "in": "JP KR US"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/81594921",
+          "in": "AG AR BB BM BO BR BS BZ CA CL CO CR CU DO EC GF GT HN JM LC MX NI PA PE PY SV TC TT UY VE"
+        },
+        "prime": {
+          "in": "JP US"
+        },
+        "hbomax": {
+          "in": "AL BA BG CZ HR HU IT MD ME MK RO RS SI SK"
+        }
+      }
+    },
+    "the_spider_within": {
+      "tmdb": "movie/1106299",
+      "on": {}
+    },
+    "secret_invasion": {
+      "tmdb": "tv/114472",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-4cfe6313-7f5e-4544-af84-d31bf718f65a",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "i_am_groot_season_2": {
+      "tmdb": "tv/232125",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-38f451b9-22df-4784-b580-4e4db4b92dba",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "loki_season_2": {
+      "tmdb": "tv/84958",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "the_marvels": {
+      "tmdb": "movie/609681",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-75c90eca-8969-4edb-ac1a-7165cff2671c",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "what_if_season_2": {
+      "tmdb": "tv/91363",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-fc588cfe-ff2b-4a44-abbd-d76359ce778f",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "echo": {
+      "tmdb": "tv/122226",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-3c9aa47d-88c2-455b-a63b-4be76b666a55",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "moon_girl_and_devil_dinosaur_season_2": {
+      "tmdb": "tv/92788",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-ca11edde-47ff-4740-898e-f3913afb88db",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TT TW US UY VE"
+        }
+      }
+    },
+    "madame_web": {
+      "tmdb": "movie/634492",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-d826d88f-a61b-446a-b994-b4395f4656aa",
+          "in": "KR US"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/81762621",
+          "in": "AE AU BH CA DZ EG IQ JO KW LB LY MA NZ OM PS QA SA TN YE"
+        },
+        "prime": {
+          "in": "AD ES PT"
+        },
+        "hbomax": {
+          "in": "US"
+        }
+      }
+    },
+    "x_men_97_season_1": {
+      "tmdb": "tv/138502",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-8dc91ed4-cdca-4fab-9723-d3d42f382d34",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "deadpool_and_wolverine": {
+      "tmdb": "movie/533535",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-120ae1e6-2240-4924-a4ce-f8de6e28b0b1",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "agatha_all_along": {
+      "tmdb": "tv/138501",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-5e474669-a4a2-4b90-a928-5ae7f845090c",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "venom_the_last_dance": {
+      "tmdb": "movie/912649",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-03215a96-a521-42da-aee3-de92e9791fcf",
+          "in": "US"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/81680567",
+          "in": "AD CA CH ES GB GG GI IE IT JP MC MT RO SM US"
+        },
+        "prime": {
+          "in": "AG AR BB BM BO BR BS BZ CL CO CR DO EC GT GY HN JM LC MX NI NL PA PE PT PY SV TC TT UY VE"
+        }
+      }
+    },
+    "kraven_the_hunter": {
+      "tmdb": "movie/539972",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-f74e1711-16c2-4e79-89c4-fb487ec2e087",
+          "in": "US"
+        },
+        "netflix": {
+          "url": "https://www.netflix.com/title/81610596",
+          "in": "AD AO BE CA CH CM CV CY DK ES FI GB GG GI GR IE IS IT JP MC ML MT NE NO PT RO SC SE SM SN"
+        },
+        "prime": {
+          "in": "AG AR BB BM BO BR BS BZ CL CO CR DO EC GT GY HN JM JP LC MX NI PA PE PY SV TC TT UY VE"
+        },
+        "hbomax": {
+          "in": "NL"
+        }
+      }
+    },
+    "what_if_season_3": {
+      "tmdb": "tv/91363",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-fc588cfe-ff2b-4a44-abbd-d76359ce778f",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "your_friendly_neighborhood_spider_man_season_1": {
+      "tmdb": "tv/138503",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-b1417e49-48ad-4827-bfd6-94580ecbecd7",
+          "in": "DE US"
+        }
+      }
+    },
+    "captain_america_brave_new_world": {
+      "tmdb": "movie/822119",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-3064ac7f-ef4d-4f89-b92f-b5524da92a72",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "daredevil_born_again": {
+      "tmdb": "tv/202555",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-85e7a914-c8e6-41db-95df-c740dc2cf1b7",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "thunderbolts": {
+      "tmdb": "movie/986056",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-f51dce23-7d8f-490a-9f0c-be1b5432c2a9",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "ironheart": {
+      "tmdb": "tv/114471",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-b2b50b9a-a055-4b31-a609-8ec46f3add98",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "the_fantastic_four_first_steps": {
+      "tmdb": "movie/617126",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-2142a7a9-4c49-438d-a492-296c4e08b714",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "eyes_of_wakanda": {
+      "tmdb": "tv/241388",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-8d16eb3d-b7e5-4c43-abda-a281be4d284a",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "marvel_zombies": {
+      "tmdb": "tv/138505",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-d274138a-7c29-4ddf-9ea2-2f9d3c1a24a0",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "wonder_man": {
+      "tmdb": "tv/198178",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-555c5896-02e4-4873-8fa9-ce090dcd874b",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "daredevil_born_again_season_2": {
+      "tmdb": "tv/202555",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-85e7a914-c8e6-41db-95df-c740dc2cf1b7",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "the_punisher_one_last_kill": {
+      "tmdb": "movie/1439930",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-c5b69f75-f159-4749-873d-9a1d1a4eb878",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "spider_noir_season_1": {
+      "tmdb": "tv/220102",
+      "on": {
+        "prime": {
+          "url": "https://www.primevideo.com/detail/0TPA7F48GEJVGD8KKM1NC6QQ9Q",
+          "in": "AD AE AG AL AR AT AU AZ BA BB BE BF BG BH BM BO BR BS BZ CA CD CH CI CL CM CO CR CV CY CZ DE DK DO DZ EC EE EG ES FI FJ FR GB GF GG GH GI GQ GR GT GY HK HN HR HU ID IE IL IN IQ IS IT JM JO JP KE KR KW LB LC LI LT LU LV LY MA MC MD MG MK ML MT MW MX MY MZ NE NG NI NL NO NZ OM PA PE PF PG PH PK PL PS PT PY QA RO RS SA SC SE SG SI SK SM SN SV TC TD TH TN TR TT TW TZ UG US UY VA VE YE ZA ZM ZW"
+        }
+      }
+    },
+    "x_men_97_season_2": {
+      "tmdb": "tv/138502",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-8dc91ed4-cdca-4fab-9723-d3d42f382d34",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO RS SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "spider_man_brand_new_day": {
+      "tmdb": "movie/969681",
+      "on": {
+        "netflix": {
+          "url": "https://www.netflix.com/title/82647423",
+          "in": "AO AT AZ BE BY CH CI CM CV CY DE DK EE FI FJ GH GQ GR HK ID IL IN IS KE KR LI LT LU LV MG ML MT MU MY MZ NE NG NL NO PH PK PT SC SE SG SN TD TH TW TZ UA UG ZA ZM ZW"
+        },
+        "hbomax": {
+          "in": "AG AR BB BO BR BS BZ CL CO CR DO EC GT GY HN JM LC MX NI PA PE PY SV TC TT UY VE"
+        }
+      }
+    },
+    "vision_quest": {
+      "tmdb": "tv/213375",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-8744ec55-8d14-4631-99b4-c889a2d6013f",
+          "in": "AD AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR CZ DE DK DO EC EE ES FI FR GB GR GT HK HN HR HU IE IL IS IT JM JP KR LC LI LT LU LV ME MK MT MX NI NL NO NZ PA PE PL PT PY RO SE SG SI SK SM SV TR TT TW US UY VE"
+        }
+      }
+    },
+    "avengers_doomsday": {
+      "tmdb": "movie/1003596",
+      "on": {}
+    },
+    "marvel_one_shot_all_hail_the_king": {
+      "tmdb": "movie/253980",
+      "on": {
+        "disney": {
+          "url": "https://www.disneyplus.com/browse/entity-14988369-345c-4984-9c16-59428bd70609",
+          "in": "AL AR AT AU BA BE BG BO BR BZ CA CH CL CO CR DE DK DO EC EE ES FI FR GB GT HK HN HR HU IE IS IT JM JP KR LC LI LT LU LV ME MK MX NI NL NO NZ PA PE PL PT PY RS SE SG SI SM SV TT TW US UY VE"
+        }
+      }
+    }
+  }
+}

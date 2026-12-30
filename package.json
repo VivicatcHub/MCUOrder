@@ -15,6 +15,7 @@
     "catalog:photos": "node scripts/fetch-actor-photos.mjs",
     "catalog:imdb": "node scripts/fetch-imdb-ids.mjs",
     "catalog:ratings": "node scripts/fetch-ratings.mjs",
+    "catalog:streaming": "node scripts/fetch-streaming.mjs",
     "catalog:posters": "node scripts/download-posters.mjs",
     "catalog:prune": "node scripts/prune-no-photo.mjs",
     "catalog:sync": "npm run catalog:cast && npm run catalog:imdb && npm run catalog:photos"

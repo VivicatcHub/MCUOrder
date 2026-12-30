@@ -8,6 +8,7 @@ import type {
   CharacterPortraitDto,
   DependencyDto,
   FranchiseDto,
+  StreamingDto,
   TitleDto,
   TitleRatingsDto,
 } from "../dto/catalog-dto";
@@ -27,6 +28,7 @@ export class StaticCatalogRepository implements CatalogRepository {
       import("../catalog/character-images.json"),
       import("../catalog/character-groups.json"),
       import("../catalog/ratings.json"),
+      import("../catalog/streaming.json"),
     ]).then(
       ([
         franchises,
@@ -38,6 +40,7 @@ export class StaticCatalogRepository implements CatalogRepository {
         characterPortraits,
         characterGroups,
         ratings,
+        streaming,
       ]) =>
         toCatalog({
           franchises: franchises.default as unknown as FranchiseDto[],
@@ -52,6 +55,7 @@ export class StaticCatalogRepository implements CatalogRepository {
           characterGroups:
             characterGroups.default as unknown as CharacterGroupsDto,
           ratings: ratings.default as unknown as Record<string, TitleRatingsDto>,
+          streaming: streaming.default as unknown as StreamingDto,
         }),
     );
     return this.cache;

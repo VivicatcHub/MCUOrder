@@ -24,6 +24,7 @@ import { usePreviewLens } from "@/features/cast/use-preview-lens";
 import { usePortraits } from "@/features/cast/use-portraits";
 import { ImageZoom } from "@/features/image-zoom/ImageZoom";
 import { RatingPanel } from "@/features/ratings/ratings";
+import { WhereToWatch } from "@/features/streaming/WhereToWatch";
 import { useSpoilers } from "@/features/spoilers/hooks/spoiler-context";
 import { PosterArt } from "@/components/poster-art";
 import { PortraitAvatar } from "@/components/portrait-avatar";
@@ -62,7 +63,7 @@ export function ChronicleDossier({
   const watched = isWatched(title.id);
   const status = statusOf(title);
   const hidden = isHidden(title.id);
-  const { spotlight } = useSpotlight();
+  const { spotlight, setCountry } = useSpotlight();
   const [lens, setLens] = usePreviewLens(spotlight);
   const imageFor = usePortraits();
 
@@ -189,6 +190,18 @@ export function ChronicleDossier({
           />
           <Fact label="Phase" value={title.phase} />
         </dl>
+
+        {catalog && (
+          <WhereToWatch
+            compact
+            title={title}
+            titles={catalog.titles}
+            country={spotlight.country}
+            onCountryChange={setCountry}
+            readOn={catalog.streamingReadOn}
+            className="mt-3 border-b pb-3"
+          />
+        )}
 
         {title.synopsis && (
           <p className="mt-3 line-clamp-5 text-[13px] leading-relaxed text-muted-foreground">

@@ -81,6 +81,8 @@ export function TimelinePage() {
     setWatched,
     setRelease,
     setRoadTo,
+    setPlatforms,
+    setCountry,
     clear,
     clearFilters,
     filterCount,
@@ -180,6 +182,8 @@ export function TimelinePage() {
         onWatchedChange: setWatched,
         onReleaseChange: setRelease,
         onRoadToChange: setRoadTo,
+        onPlatformsChange: setPlatforms,
+        onCountryChange: setCountry,
         onClear: clearFilters,
         onClose: closeFilters,
       }

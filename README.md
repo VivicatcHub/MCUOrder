@@ -33,7 +33,8 @@ one character or actor, and tick off what you have already watched.
 - 🧑 **Follow someone**: the faces most often in a lead part sit above the list, for characters or for actors (recasts included). The last tile searches everyone else. Characters from *Avengers: Doomsday* show their comics art, from the Marvel Database; the others show the actor who played them most.
 - 🔗 **Follow a pair**: one character as played by one actor, such as Johnny Storm by Chris Evans rather than by Joseph Quinn. A pair shows the actor; viewed full screen, it shows the actor beside the character's comics art. The link carries both, as in `?c=johnny_storm&a=chris_evans`.
 - 🔍 **Look closer**: right-click a face or a poster (long press on a phone) and pick *View full screen*. Each cast has its own Characters / Actors switch, and whoever you follow comes first in it. In the preview beside the list, following a character shows the actors, and following an actor shows the characters.
-- 🎯 **Filters**, in a side panel that the *Filters* button shows and hides: order and its direction, type, out or not (and where a title that is not out stands), watched status, *Road to…* (what to watch before a given film), phase, studio and universe. On wide screens the panel takes the place of the title preview; on a phone it slides in from the right.
+- 🎯 **Filters**, in a side panel that the *Filters* button shows and hides: order and its direction, type, out or not (and where a title that is not out stands), watched status, streaming platform, *Road to…* (what to watch before a given film), phase, studio and universe. On wide screens the panel takes the place of the title preview; on a phone it slides in from the right.
+- 📺 **Where to watch**: every title that is out links to its page on Disney+, Netflix, Prime Video, HBO Max and Apple TV, for the country you pick (guessed from your browser at first). The *Platform* filter keeps what is on the platforms you have; its link carries the country too, as in `?on=disney-netflix&in=FR`. Subscriptions and free offers only: rentals are one link away, on TMDB.
 - 🚧 **Status** of the titles that are not out, with its source on the title page: *planned* (official, with a date or a year), *announced* (official, no date), *abandoned* (cancelled, shelved, or no longer made) or *unknown* (never confirmed by the studio). Abandoned titles are left out of the watched count and of *Watch next*.
 - 👥 **Cast by group**: on a title page, *By group* gathers the whole cast by team (Avengers, X-Men, Hydra…), the lead's team first and the extras folded away at the end. The groups are in `character-groups.json`, shared with Victor's Xmas List; whoever is not in that file is an extra.
 - 🔎 **Search** by title, franchise, phase, studio or year.
@@ -90,6 +91,7 @@ cp .env.example .env   # then set TMDB_API_KEY (or TMDB_ACCESS_TOKEN)
 | `npm run catalog:posters`                                 | download posters into `public/posters/`           |
 | `npm run catalog:prune`                                   | remove the actors without a photo (`--dry-run`)   |
 | `npm run catalog:ratings`                                 | refresh the critics' and audience scores          |
+| `npm run catalog:streaming`                               | refresh where each title streams, by country      |
 
 > [!NOTE]
 > Animated titles carry `"animated": true` in `titles.json` (`catalog:add` sets
@@ -101,6 +103,12 @@ cp .env.example .env   # then set TMDB_API_KEY (or TMDB_ACCESS_TOKEN)
 > `catalog:prune` also removes the characters nobody plays any more. The few
 > actors worth keeping without a photo are listed, with the reason, in
 > `scripts/prune-keep.json`.
+
+> [!NOTE]
+> Streaming catalogs change every month: run `catalog:streaming` now and then.
+> The links come from Wikidata; the ones it lacks are in
+> `scripts/streaming-links.json`, to fill in by hand. Without one, the button
+> opens a search on the platform, or the title's page on TMDB.
 
 > [!WARNING]
 > The in-universe dates (`loreStart` / `loreEnd`) are not a TMDB fact. The
@@ -125,7 +133,9 @@ Poster artwork, actor photos and title metadata come from
 [TMDB](https://www.themoviedb.org/). This product uses the TMDB API but is not
 endorsed or certified by TMDB. Audience scores are TMDB's;
 critics' scores are the Rotten Tomatoes Tomatometer as recorded by
-[Wikidata](https://www.wikidata.org/) and [Wikipedia](https://en.wikipedia.org/). Marvel names and characters belong to their
+[Wikidata](https://www.wikidata.org/) and [Wikipedia](https://en.wikipedia.org/).
+Streaming availability comes from [JustWatch](https://www.justwatch.com/), through
+TMDB. Marvel names and characters belong to their
 respective owners.
 
 Made by [@VivicatcHub](https://github.com/VivicatcHub) (Vivicaty).

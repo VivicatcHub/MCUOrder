@@ -21,6 +21,16 @@ import {
   isWatchedFilter,
   type WatchedFilter,
 } from "@/domain/services/watched-filter";
+import {
+  isCountryCode,
+  type CountryCode,
+  type PlatformId,
+} from "@/domain/entities/streaming";
+import {
+  parsePlatforms,
+  serializePlatforms,
+} from "@/domain/services/platform-filter";
+import { useCountry } from "@/features/streaming/use-country";
 import { spotlightStorage } from "../storage/spotlight-storage";
 
 const CHARACTER = "c";
@@ -32,6 +42,9 @@ const UNIVERSE = "universe";
 const WATCHED = "watched";
 const RELEASE = "release";
 const ROAD_TO = "road";
+const PLATFORMS = "on";
+// Only beside PLATFORMS, so that a shared link shows the same list everywhere.
+const COUNTRY = "in";
 
 export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -46,6 +59,12 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
   const rawRelease = searchParams.get(RELEASE);
   const roadTo: TitleId | null = searchParams.get(ROAD_TO) || null;
 
+  const rawPlatforms = searchParams.get(PLATFORMS);
+  const rawCountry = searchParams.get(COUNTRY);
+  const [ownCountry, setOwnCountry] = useCountry();
+  const country: CountryCode =
+    rawPlatforms && isCountryCode(rawCountry) ? rawCountry : ownCountry;
+
   const spotlight: Spotlight = useMemo(
     () => ({
       characterId,
@@ -57,6 +76,8 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
       watched: isWatchedFilter(rawWatched) ? rawWatched : "all",
       release: isReleaseFilter(rawRelease) ? rawRelease : DEFAULT_RELEASE,
       roadTo,
+      platforms: parsePlatforms(rawPlatforms),
+      country,
     }),
     [
       characterId,
@@ -68,6 +89,8 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
       rawWatched,
       rawRelease,
       roadTo,
+      rawPlatforms,
+      country,
     ],
   );
 
@@ -210,6 +233,30 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
     [patch],
   );
 
+  const setPlatforms = useCallback(
+    (platforms: readonly PlatformId[]) =>
+      patch((params) => {
+        if (platforms.length > 0) {
+          params.set(PLATFORMS, serializePlatforms(platforms));
+          params.set(COUNTRY, country);
+        } else {
+          params.delete(PLATFORMS);
+          params.delete(COUNTRY);
+        }
+      }),
+    [patch, country],
+  );
+
+  const setCountry = useCallback(
+    (next: CountryCode) => {
+      setOwnCountry(next);
+      patch((params) => {
+        if (params.has(PLATFORMS)) params.set(COUNTRY, next);
+      });
+    },
+    [patch, setOwnCountry],
+  );
+
   /** Back to the opening list, or to one wide enough for what must show in it. */
   const clear = useCallback(
     (release: ReleaseFilter = DEFAULT_RELEASE) =>
@@ -224,6 +271,8 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
         if (release === DEFAULT_RELEASE) params.delete(RELEASE);
         else params.set(RELEASE, release);
         params.delete(ROAD_TO);
+        params.delete(PLATFORMS);
+        params.delete(COUNTRY);
       }),
     [patch],
   );
@@ -240,6 +289,8 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
           WATCHED,
           RELEASE,
           ROAD_TO,
+          PLATFORMS,
+          COUNTRY,
         ])
           params.delete(key);
       }),
@@ -254,6 +305,7 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
     spotlight.watched !== "all",
     spotlight.release !== DEFAULT_RELEASE,
     roadTo !== null,
+    spotlight.platforms.length > 0,
   ].filter(Boolean).length;
 
   return {
@@ -268,6 +320,8 @@ export function useSpotlight({ persist = false }: { persist?: boolean } = {}) {
     setWatched,
     setRelease,
     setRoadTo,
+    setPlatforms,
+    setCountry,
     clear,
     clearFilters,
     filterCount,

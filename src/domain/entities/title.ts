@@ -2,6 +2,7 @@ import type { PartialDate } from "./partial-date";
 import type { FilmDependency } from "./dependency";
 import type { CharacterGroupIndex } from "./character-group";
 import type { Ratings } from "./rating";
+import type { Streaming } from "./streaming";
 import { todayPartialDate } from "./partial-date.ts";
 
 export type TitleId = string;
@@ -109,6 +110,9 @@ export interface Title {
   readonly imdbId: string | null;
 
   readonly ratings: Ratings;
+
+  /** Null until the title is out, or when it was not looked up. */
+  readonly streaming: Streaming | null;
 }
 
 export interface Catalog {
@@ -121,6 +125,8 @@ export interface Catalog {
   readonly dependencies: readonly FilmDependency[];
   readonly characterPortraits: readonly CharacterPortrait[];
   readonly characterGroups: CharacterGroupIndex;
+  /** The day the streaming offers were read, "2026-12-30". */
+  readonly streamingReadOn: string;
 }
 
 export function isSeries(title: Title): title is Title & { episodes: number } {

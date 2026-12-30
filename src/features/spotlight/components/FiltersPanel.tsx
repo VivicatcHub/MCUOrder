@@ -7,6 +7,7 @@ import type {
   TitleId,
 } from "@/domain/entities/title";
 import type { FilmDependency } from "@/domain/entities/dependency";
+import type { CountryCode, PlatformId } from "@/domain/entities/streaming";
 import type { Spotlight } from "@/domain/services/spotlight";
 import type { StudioFilter } from "@/domain/services/studio-filter";
 import type { TypeFilter } from "@/domain/services/type-filter";
@@ -28,6 +29,7 @@ import { useWatched } from "@/features/watched/hooks/watched-context";
 import { cn } from "@/shared/lib/utils";
 import { StudioPicker } from "./StudioPicker";
 import { TypeToggle } from "./TypeToggle";
+import { PlatformPicker } from "./PlatformPicker";
 import { PhasePicker } from "./PhasePicker";
 import { UniversePicker } from "./UniversePicker";
 import { WatchedToggle } from "./WatchedToggle";
@@ -52,6 +54,8 @@ export interface FiltersPanelProps {
   onWatchedChange: (next: WatchedFilter) => void;
   onReleaseChange: (next: ReleaseFilter) => void;
   onRoadToChange: (next: TitleId | null) => void;
+  onPlatformsChange: (next: readonly PlatformId[]) => void;
+  onCountryChange: (next: CountryCode) => void;
   onClear: () => void;
   onClose: () => void;
 }
@@ -83,6 +87,8 @@ function PanelBody({
   onWatchedChange,
   onReleaseChange,
   onRoadToChange,
+  onPlatformsChange,
+  onCountryChange,
   onClear,
   onClose,
   heading,
@@ -132,6 +138,16 @@ function PanelBody({
         <TypeToggle value={spotlight.type} onChange={onTypeChange} />
         <ReleaseToggle value={spotlight.release} onChange={onReleaseChange} />
         <WatchedToggle value={spotlight.watched} onChange={onWatchedChange} />
+      </Group>
+
+      <Group label="Where to watch">
+        <PlatformPicker
+          titles={titles}
+          value={spotlight.platforms}
+          country={spotlight.country}
+          onChange={onPlatformsChange}
+          onCountryChange={onCountryChange}
+        />
       </Group>
 
       <Group label="Narrow down">

@@ -93,6 +93,19 @@ export interface TitleRatingsDto {
   audience?: RatingDto;
 }
 
+export interface TitleStreamingDto {
+  /** The TMDB page, "movie/36657" or "tv/84958". */
+  tmdb: string;
+  /** By platform; `in` lists the countries, "BE FR US". */
+  on: Record<string, { url?: string; in: string }>;
+}
+
+export interface StreamingDto {
+  fetched: string;
+  /** By title id. */
+  titles: Record<string, TitleStreamingDto>;
+}
+
 export interface CatalogDto {
   franchises: FranchiseDto[];
   characters: CharacterDto[];
@@ -104,4 +117,5 @@ export interface CatalogDto {
   characterGroups: CharacterGroupsDto;
   /** By title id. */
   ratings: Record<string, TitleRatingsDto>;
+  streaming: StreamingDto;
 }

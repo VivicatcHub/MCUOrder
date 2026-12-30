@@ -14,6 +14,7 @@ import {
   type GroupTags,
 } from "@/domain/entities/character-group";
 import type { Rating } from "@/domain/entities/rating";
+import { isPlatform, type Streaming } from "@/domain/entities/streaming";
 import { characterIdsOf } from "@/domain/services/actor-filter";
 import type {
   ActorDto,
@@ -26,6 +27,7 @@ import type {
   RatingDto,
   TitleDto,
   TitleRatingsDto,
+  TitleStreamingDto,
 } from "../dto/catalog-dto";
 
 function toFranchise(dto: FranchiseDto): Franchise {
@@ -127,9 +129,25 @@ function toRating(dto: RatingDto): Rating {
   };
 }
 
+function toStreaming(dto: TitleStreamingDto): Streaming {
+  return {
+    tmdbPage: dto.tmdb,
+    offers: Object.entries(dto.on).map(([platform, offer]) => {
+      if (!isPlatform(platform))
+        throw new Error(`Unknown streaming platform "${platform}"`);
+      return {
+        platform,
+        url: offer.url ?? null,
+        countries: new Set(offer.in.split(" ")),
+      };
+    }),
+  };
+}
+
 function toTitle(
   dto: TitleDto,
   ratings: TitleRatingsDto | undefined,
+  streaming: TitleStreamingDto | undefined,
   franchises: ReadonlyMap<string, Franchise>,
   known: { characters: ReadonlySet<string>; actors: ReadonlySet<string> },
 ): Title {
@@ -180,6 +198,7 @@ function toTitle(
       critics: ratings?.critics ? toRating(ratings.critics) : null,
       audience: ratings?.audience ? toRating(ratings.audience) : null,
     },
+    streaming: streaming ? toStreaming(streaming) : null,
   };
 }
 
@@ -197,7 +216,13 @@ export function toCatalog(dto: CatalogDto): Catalog {
   };
 
   const titles = dto.titles.map((title) =>
-    toTitle(title, dto.ratings[title.id], byId, known),
+    toTitle(
+      title,
+      dto.ratings[title.id],
+      dto.streaming.titles[title.id],
+      byId,
+      known,
+    ),
   );
   const titleIds = new Set(titles.map((title) => title.id));
 
@@ -219,5 +244,6 @@ export function toCatalog(dto: CatalogDto): Catalog {
       known.characters,
       titleIds,
     ),
+    streamingReadOn: dto.streaming.fetched,
   };
 }

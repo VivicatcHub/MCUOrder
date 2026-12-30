@@ -1,0 +1,63 @@
+{
+  "the_punisher": {
+    "disney": "https://www.disneyplus.com/browse/entity-01023b48-d736-40f1-9a92-9272bd2a2355"
+  },
+  "blade": {
+    "hbomax": "https://www.hbomax.com/{locale}/movie/5f6959c1-de3f-4bd4-b279-dc31d9f7aa32"
+  },
+  "blade_ii": {
+    "hbomax": "https://www.hbomax.com/{locale}/movie/482de592-6794-4428-a94d-332e37b96ca3"
+  },
+  "spider_man": {
+    "hbomax": "https://www.hbomax.com/{locale}/movie/52c902ab-d1ff-4e18-9326-31641a07ed9a"
+  },
+  "blade_trinity": {
+    "hbomax": "https://www.hbomax.com/{locale}/movie/34d875d0-936a-4515-a6c4-087c1a6cb04f"
+  },
+  "spider_man_homecoming": {
+    "hbomax": "https://www.hbomax.com/{locale}/movie/7f004664-80b9-4a8c-a4f1-5405ff9c67a5"
+  },
+  "spider_man_into_the_spider_verse": {
+    "disney": "https://www.disneyplus.com/browse/entity-e4cd7619-7c84-4b4d-acf0-f53ca1b442a3",
+    "hbomax": "https://www.hbomax.com/{locale}/movie/ab9d654a-7972-4fd9-9514-fb90280063c8"
+  },
+  "spider_man_far_from_home": {
+    "hbomax": "https://www.hbomax.com/{locale}/movie/18c1a678-2056-4667-b872-f7465f60cb31"
+  },
+  "venom_let_there_be_carnage": {
+    "disney": "https://www.disneyplus.com/browse/entity-7736ef97-411a-469f-b333-b2eb51eabd18",
+    "netflix": "https://www.netflix.com/title/81199145"
+  },
+  "spider_man_no_way_home": {
+    "disney": "https://www.disneyplus.com/browse/entity-295fb45a-c8bb-477e-816f-b0706b4d9984",
+    "hbomax": "https://www.hbomax.com/{locale}/movie/3caca27a-ae28-478f-8da5-d8f328986cae"
+  },
+  "morbius": {
+    "disney": "https://www.disneyplus.com/browse/entity-1b3ee63f-ab74-49b8-a290-1fc9fcff807c",
+    "netflix": "https://www.netflix.com/title/81198933"
+  },
+  "moon_girl_and_devil_dinosaur_season_1": {
+    "disney": "https://www.disneyplus.com/browse/entity-ca11edde-47ff-4740-898e-f3913afb88db"
+  },
+  "spider_man_across_the_spider_verse": {
+    "disney": "https://www.disneyplus.com/browse/entity-70cc6534-1c7f-4462-87a4-3080c49ac9bc",
+    "netflix": "https://www.netflix.com/title/81594921"
+  },
+  "moon_girl_and_devil_dinosaur_season_2": {
+    "disney": "https://www.disneyplus.com/browse/entity-ca11edde-47ff-4740-898e-f3913afb88db"
+  },
+  "madame_web": {
+    "disney": "https://www.disneyplus.com/browse/entity-d826d88f-a61b-446a-b994-b4395f4656aa"
+  },
+  "venom_the_last_dance": {
+    "disney": "https://www.disneyplus.com/browse/entity-03215a96-a521-42da-aee3-de92e9791fcf",
+    "netflix": "https://www.netflix.com/title/81680567"
+  },
+  "kraven_the_hunter": {
+    "disney": "https://www.disneyplus.com/browse/entity-f74e1711-16c2-4e79-89c4-fb487ec2e087",
+    "netflix": "https://www.netflix.com/title/81610596"
+  },
+  "spider_noir_season_1": {
+    "prime": "https://www.primevideo.com/detail/0TPA7F48GEJVGD8KKM1NC6QQ9Q"
+  }
+}

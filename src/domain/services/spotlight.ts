@@ -2,7 +2,9 @@ import type { ActorId, CharacterId, Title, TitleId } from "../entities/title";
 import { featuresActor } from "./actor-filter";
 import { featuresCharacter } from "./character-filter";
 import { featuresPair } from "./pair-filter";
+import type { CountryCode, PlatformId } from "../entities/streaming";
 import { matchesPhase, type PhaseFilter } from "./phase-filter";
+import { DEFAULT_COUNTRY, matchesPlatforms } from "./platform-filter";
 import {
   DEFAULT_RELEASE,
   matchesRelease,
@@ -25,6 +27,10 @@ export interface Spotlight {
   readonly watched: WatchedFilter;
   readonly release: ReleaseFilter;
   readonly roadTo: TitleId | null;
+  /** On any of these; none means no filter. */
+  readonly platforms: readonly PlatformId[];
+  /** Where the platforms are watched from: what they carry depends on it. */
+  readonly country: CountryCode;
 }
 
 export const NO_SPOTLIGHT: Spotlight = {
@@ -37,6 +43,8 @@ export const NO_SPOTLIGHT: Spotlight = {
   watched: "all",
   release: DEFAULT_RELEASE,
   roadTo: null,
+  platforms: [],
+  country: DEFAULT_COUNTRY,
 };
 
 export function isSpotlit(
@@ -55,7 +63,8 @@ export function isSpotlit(
     matchesUniverse(title, spotlight.universe) &&
     matchesWatchedFilter(isWatched, spotlight.watched) &&
     matchesRelease(title, spotlight.release) &&
-    matchesRoadTo(title, roadToPrerequisites)
+    matchesRoadTo(title, roadToPrerequisites) &&
+    matchesPlatforms(title, spotlight.platforms, spotlight.country)
   );
 }
 
@@ -69,7 +78,8 @@ export function isSpotlightActive(spotlight: Spotlight): boolean {
     spotlight.universe !== "all" ||
     spotlight.watched !== "all" ||
     spotlight.release !== DEFAULT_RELEASE ||
-    spotlight.roadTo !== null
+    spotlight.roadTo !== null ||
+    spotlight.platforms.length > 0
   );
 }
 

@@ -52,6 +52,8 @@ import { useCastOrder } from "@/features/cast/cast-order";
 import { ImageZoom } from "@/features/image-zoom/ImageZoom";
 import { StatusBadge } from "@/components/status-badge";
 import { RatingPanel } from "@/features/ratings/ratings";
+import { WhereToWatch } from "@/features/streaming/WhereToWatch";
+import { useCountry } from "@/features/streaming/use-country";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
@@ -92,6 +94,7 @@ export function TitleDetailsPage() {
   const { isWatched, toggle } = useWatched();
   const { isHidden } = useSpoilers();
   const [castOrder] = useCastOrder();
+  const [country, setCountry] = useCountry();
   const [searchParams] = useSearchParams();
   const showSupporting = searchParams.get(FULL_CAST) === "1";
 
@@ -245,6 +248,15 @@ export function TitleDetailsPage() {
                 ratings={title.ratings}
                 large
                 className="mt-5 max-w-sm"
+              />
+
+              <WhereToWatch
+                title={title}
+                titles={catalog.titles}
+                country={country}
+                onCountryChange={setCountry}
+                readOn={catalog.streamingReadOn}
+                className="mt-5"
               />
 
               <div className="mt-5 flex flex-col gap-2 sm:flex-row">
