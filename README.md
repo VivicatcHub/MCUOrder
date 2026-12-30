@@ -84,6 +84,7 @@ cp .env.example .env   # then set TMDB_API_KEY (or TMDB_ACCESS_TOKEN)
 
 | Command                                                   | What it does                                      |
 | --------------------------------------------------------- | ------------------------------------------------- |
+| `npm run catalog:changes`                                 | list what may have changed on TMDB, write nothing |
 | `npm run catalog:new -- "<query>" <franchise> "#accent"`  | add a title, sync its cast and run the checks     |
 | `npm run catalog:add -- --query "…" --franchise <id>`     | add a title only                                  |
 | `npm run catalog:cast`                                    | fill the cast of entries that have none           |
@@ -92,6 +93,12 @@ cp .env.example .env   # then set TMDB_API_KEY (or TMDB_ACCESS_TOKEN)
 | `npm run catalog:prune`                                   | remove the actors without a photo (`--dry-run`)   |
 | `npm run catalog:ratings`                                 | refresh the critics' and audience scores          |
 | `npm run catalog:streaming`                               | refresh where each title streams, by country      |
+
+> [!NOTE]
+> `catalog:changes` is where an update starts: titles the catalog lacks, then
+> dates, runtimes and casts that differ for what is not out or came out within a
+> year. TMDB is a lead there, not a proof: check before you edit. What is left
+> out on purpose is in `scripts/left-out.json`, with the reason.
 
 > [!NOTE]
 > Animated titles carry `"animated": true` in `titles.json` (`catalog:add` sets

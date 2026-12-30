@@ -10,6 +10,7 @@
     "test": "node --test 'test/**/*.test.ts'",
     "preview": "vite preview",
     "catalog:add": "node scripts/add-title.mjs",
+    "catalog:changes": "node scripts/catalog-changes.mjs",
     "catalog:new": "bash scripts/new-title.sh",
     "catalog:cast": "node scripts/sync-cast.mjs",
     "catalog:photos": "node scripts/fetch-actor-photos.mjs",
